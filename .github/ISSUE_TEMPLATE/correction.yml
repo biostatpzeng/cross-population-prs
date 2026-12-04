@@ -1,0 +1,24 @@
+name: Report a correction or broken link
+description: Help correct data, screening rules, accessibility or software links.
+title: "[Correction] "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Affected page or exact method name
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Current behavior and proposed correction
+      description: For a screening issue, paste the guide URL with its conditions. For a visual issue, include browser and screen width.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Supporting source or reproduction steps
+      description: Cite original papers or author documentation for scientific corrections. A failed request alone is not evidence a repository is archived.
+    validations:
+      required: true

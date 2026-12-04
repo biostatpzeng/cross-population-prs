@@ -1,2 +1,5 @@
+.cache/
 node_modules/
 .DS_Store
+__pycache__/
+link-check-report.json

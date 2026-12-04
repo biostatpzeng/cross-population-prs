@@ -1,0 +1,10 @@
+{
+  "checked_at_utc": "2026-12-04T14:09:28.693150+00:00",
+  "url_count": 524,
+  "counts": {
+    "inconclusive": 138,
+    "known-unavailable": 1,
+    "ok": 385
+  },
+  "interpretation": "385 links returned successful responses; 138 were blocked, rate-limited, or otherwise inconclusive. The known pSSL source returned 404 and is not a clickable link. Inconclusive responses are not proof of broken links. This is availability checking, not validation of scientific content."
+}

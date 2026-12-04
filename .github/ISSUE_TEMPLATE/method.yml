@@ -1,0 +1,47 @@
+name: Suggest a method or benchmark
+description: Submit a traceable addition for curator review.
+title: "[Evidence suggestion] "
+body:
+  - type: markdown
+    attributes:
+      value: "The current catalog is a dated review snapshot. Suggestions are reviewed before inclusion; submission does not automatically change the 68-method scope. Do not include participant data or unpublished confidential material."
+  - type: dropdown
+    id: category
+    attributes:
+      label: Submission type
+      options:
+        - Method or variant
+        - Independent benchmark
+        - Updated software implementation
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Exact method or study name
+    validations:
+      required: true
+  - type: input
+    id: citation
+    attributes:
+      label: Original publication DOI or preprint URL
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Relevant evidence and exact location
+      description: "Report data requirements, ancestry representation, training versus tuning, and the paper section or table. For benchmarks, include cohort, phenotype, comparator and evaluation metrics."
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Author software URL and version, when available
+  - type: checkboxes
+    id: provenance
+    attributes:
+      label: Provenance
+      options:
+        - label: I have distinguished published findings from my interpretation and supplied a public source.
+          required: true

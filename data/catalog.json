@@ -60,7 +60,35 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1.0,
+        3.0
+      ],
+      "runtimeEstimate": "1–3 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "not-listed",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 3; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "ancestry-adjusted-blup",
@@ -122,7 +150,35 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1.0,
+        3.0
+      ],
+      "runtimeEstimate": "1–3 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "not-listed",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 4; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "xp-blup",
@@ -184,7 +240,35 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        5.0,
+        15.0
+      ],
+      "runtimeEstimate": "5–15 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "unconfirmed",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 5; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "multiprs",
@@ -234,7 +318,36 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        10.0,
+        60.0
+      ],
+      "runtimeEstimate": "10–60 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "score",
+        "genome"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "not-listed",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 6; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "xpa",
@@ -297,7 +410,37 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        2400.0,
+        3600.0
+      ],
+      "runtimeEstimate": "40–60 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "C++"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 7; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "xpa-plus",
@@ -360,7 +503,37 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        2700.0,
+        3900.0
+      ],
+      "runtimeEstimate": "45–65 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "C++"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 8; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "xpass",
@@ -423,7 +596,40 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        5.0,
+        20.0
+      ],
+      "runtimeEstimate": "5–20 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "ldblock"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 9; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-9",
+        "benchmark-33"
+      ],
+      "benchmarkCount": 2
     },
     {
       "id": "xpass-plus",
@@ -486,7 +692,37 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        5.0,
+        20.0
+      ],
+      "runtimeEstimate": "5–20 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "ldblock"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 10; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "xpxp",
@@ -549,7 +785,37 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1.0,
+        5.0
+      ],
+      "runtimeEstimate": "1–5 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "ldblock"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "related"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 11; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "prs-csx",
@@ -671,7 +937,60 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        90.0,
+        420.0
+      ],
+      "runtimeEstimate": "1.5–7 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score",
+        "ldblock"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 12; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-1",
+        "benchmark-2",
+        "benchmark-3",
+        "benchmark-4",
+        "benchmark-5",
+        "benchmark-6",
+        "benchmark-8",
+        "benchmark-9",
+        "benchmark-10",
+        "benchmark-11",
+        "benchmark-12",
+        "benchmark-14",
+        "benchmark-17",
+        "benchmark-18",
+        "benchmark-20",
+        "benchmark-26",
+        "benchmark-28",
+        "benchmark-30",
+        "benchmark-31",
+        "benchmark-33",
+        "benchmark-34"
+      ],
+      "benchmarkCount": 21
     },
     {
       "id": "prs-csx-auto",
@@ -793,7 +1112,48 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        180.0
+      ],
+      "runtimeEstimate": "1–3 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "ldblock"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 13; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-7",
+        "benchmark-11",
+        "benchmark-13",
+        "benchmark-14",
+        "benchmark-16",
+        "benchmark-17",
+        "benchmark-20",
+        "benchmark-23",
+        "benchmark-29",
+        "benchmark-37"
+      ],
+      "benchmarkCount": 10
     },
     {
       "id": "x-wing",
@@ -856,7 +1216,41 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        420.0,
+        2100.0
+      ],
+      "runtimeEstimate": "7–35 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "ldblock",
+        "locus"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 14; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-20",
+        "benchmark-30"
+      ],
+      "benchmarkCount": 2
     },
     {
       "id": "sdprx",
@@ -915,7 +1309,37 @@
         ]
       },
       "tuningClass": "optional",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        600.0,
+        4440.0
+      ],
+      "runtimeEstimate": "10–74 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "ldblock"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": true,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 15; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "ct-sleb",
@@ -965,7 +1389,41 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        5.0,
+        10.0
+      ],
+      "runtimeEstimate": "5–10 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "score",
+        "genome"
+      ],
+      "languages": [
+        "HTML"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 16; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-12",
+        "benchmark-17"
+      ],
+      "benchmarkCount": 2
     },
     {
       "id": "bridgeprs",
@@ -1015,7 +1473,40 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        360.0
+      ],
+      "runtimeEstimate": "1–6 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 17; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-17",
+        "benchmark-31"
+      ],
+      "benchmarkCount": 2
     },
     {
       "id": "mussel",
@@ -1143,7 +1634,38 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        240.0
+      ],
+      "runtimeEstimate": "1–4 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score",
+        "ldblock"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 18; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "prosper",
@@ -1212,7 +1734,40 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        300.0
+      ],
+      "runtimeEstimate": "1–5 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score",
+        "ldblock"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 19; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-17"
+      ],
+      "benchmarkCount": 1
     },
     {
       "id": "jointprs-auto",
@@ -1277,7 +1832,41 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        480.0
+      ],
+      "runtimeEstimate": "1–8 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "ldblock",
+        "chromosome",
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 20; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-15"
+      ],
+      "benchmarkCount": 1
     },
     {
       "id": "jointprs-meta",
@@ -1342,7 +1931,39 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        420.0
+      ],
+      "runtimeEstimate": "1–7 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "ldblock",
+        "chromosome",
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 21; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "jointprs-tune",
@@ -1407,7 +2028,40 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        480.0
+      ],
+      "runtimeEstimate": "1–8 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score",
+        "ldblock",
+        "chromosome",
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 22; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "s4-multi",
@@ -1471,7 +2125,38 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        330.0,
+        660.0
+      ],
+      "runtimeEstimate": "5.5–11 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "chromosome",
+        "genome"
+      ],
+      "languages": [
+        "C++"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 23; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "tl-multi",
@@ -1535,7 +2220,39 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        10.0,
+        60.0
+      ],
+      "runtimeEstimate": "10–60 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "ldblock"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [
+          "The no-tuning route uses pseudovalidation; target genotypes are still needed for individual scoring and testing."
+        ],
+        "source": "Table S2 row 24; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "tl-prs",
@@ -1596,7 +2313,39 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        15.0,
+        30.0
+      ],
+      "runtimeEstimate": "15–30 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "ldblock"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 25; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-20"
+      ],
+      "benchmarkCount": 1
     },
     {
       "id": "mtl-prs",
@@ -1657,7 +2406,38 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        30.0,
+        60.0
+      ],
+      "runtimeEstimate": "30–60 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "score",
+        "ldblock"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 26; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "multipoppred",
@@ -1716,7 +2496,37 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Preprint"
+      "status": "Preprint",
+      "runtimeMinutes": [
+        15.0,
+        180.0
+      ],
+      "runtimeEstimate": "15 min–3 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": true,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [
+          "Eligibility uses the target-summary-statistic variant; other variants require additional individual-level data."
+        ],
+        "source": "Table S2 row 27; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "transpgs",
@@ -1780,7 +2590,37 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        30.0,
+        240.0
+      ],
+      "runtimeEstimate": "30 min–4 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "C++"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": true,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 28; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "ptl-prs",
@@ -1840,7 +2680,37 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        25.0,
+        45.0
+      ],
+      "runtimeEstimate": "25–45 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "ldblock"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 29; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "tl-gdes",
@@ -1905,7 +2775,38 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        0.3333333333333333,
+        0.5
+      ],
+      "runtimeEstimate": "20–30 s (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "R",
+        "C"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": true,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 30; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "tl-pr",
@@ -1970,7 +2871,38 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        30.0,
+        45.0
+      ],
+      "runtimeEstimate": "30–45 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "R",
+        "C"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": true,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 31; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "pssl",
@@ -2036,7 +2968,38 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Preprint"
+      "status": "Preprint",
+      "runtimeMinutes": [
+        45.0,
+        70.0
+      ],
+      "runtimeEstimate": "45–70 min (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score",
+        "ldblock"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "unavailable",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [
+          "Target tuning is required in the original ensemble implementation; the cited code repository is unavailable in this check."
+        ],
+        "source": "Table S2 row 32; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "prana",
@@ -2196,7 +3159,37 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Preprint"
+      "status": "Preprint",
+      "runtimeMinutes": [
+        30.0,
+        240.0
+      ],
+      "runtimeEstimate": "30 min–4 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 33; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "tl-bmm",
@@ -2261,7 +3254,38 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        10.0,
+        20.0
+      ],
+      "runtimeEstimate": "10–20 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "R",
+        "C"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": true,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 34; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "impact-prioritized-prs",
@@ -2330,7 +3354,41 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        5.0,
+        30.0
+      ],
+      "runtimeEstimate": "5–30 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 35; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-9"
+      ],
+      "benchmarkCount": 1
     },
     {
       "id": "polypred",
@@ -2422,7 +3480,44 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        600.0,
+        720.0
+      ],
+      "runtimeEstimate": "10–12 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "score",
+        "genome",
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 36; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-1",
+        "benchmark-33"
+      ],
+      "benchmarkCount": 2
     },
     {
       "id": "polypred-plus",
@@ -2514,7 +3609,45 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        720.0,
+        1440.0
+      ],
+      "runtimeEstimate": "12–24 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "score",
+        "genome",
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations"
+        ],
+        "warnings": [
+          "The plus model needs target model-training data in addition to the independent tuning set."
+        ],
+        "source": "Table S2 row 37; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-1"
+      ],
+      "benchmarkCount": 1
     },
     {
       "id": "polypred-s",
@@ -2606,7 +3739,41 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        180.0,
+        360.0
+      ],
+      "runtimeEstimate": "3–6 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score",
+        "genome",
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 38; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "polypred-s-plus",
@@ -2698,7 +3865,41 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1200.0,
+        1800.0
+      ],
+      "runtimeEstimate": "20–30 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "score",
+        "genome",
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 39; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "polypred-p",
@@ -2790,7 +3991,41 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        480.0,
+        660.0
+      ],
+      "runtimeEstimate": "8–11 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "score",
+        "ldblock",
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 40; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "polypred-p-plus",
@@ -2882,7 +4117,41 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        600.0,
+        1200.0
+      ],
+      "runtimeEstimate": "10–20 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "score",
+        "ldblock",
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 41; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "ptrs",
@@ -2947,7 +4216,39 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        360.0
+      ],
+      "runtimeEstimate": "1–6 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "locus"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "eqtl"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 42; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "titr",
@@ -3007,7 +4308,39 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        300.0
+      ],
+      "runtimeEstimate": "1–5 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 43; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "hfs-plus-ldak",
@@ -3068,7 +4401,43 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        240.0,
+        1440.0
+      ],
+      "runtimeEstimate": "4–24 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "score",
+        "genome",
+        "locus"
+      ],
+      "languages": [
+        "R",
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations",
+          "haplotypes"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 44; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "sbayesrc",
@@ -3152,7 +4521,53 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        30.0,
+        120.0
+      ],
+      "runtimeEstimate": "30 min–2 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "C++"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations"
+        ],
+        "warnings": [
+          "The original model also supports source-trained transfer without target GWAS; this guide follows the multi-population input scenario in Table S2."
+        ],
+        "source": "Table S2 row 45; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-6",
+        "benchmark-20",
+        "benchmark-21",
+        "benchmark-22",
+        "benchmark-25",
+        "benchmark-27",
+        "benchmark-30",
+        "benchmark-31",
+        "benchmark-32",
+        "benchmark-35",
+        "benchmark-36"
+      ],
+      "benchmarkCount": 11
     },
     {
       "id": "prism",
@@ -3215,7 +4630,40 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Preprint"
+      "status": "Preprint",
+      "runtimeMinutes": [
+        60.0,
+        480.0
+      ],
+      "runtimeEstimate": "1–8 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "R",
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 46; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "pumas-ensemble",
@@ -3280,7 +4728,39 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        480.0
+      ],
+      "runtimeEstimate": "1–8 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [
+          "Component-score construction has separate data and compute requirements."
+        ],
+        "source": "Table S2 row 47; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "prsmix",
@@ -3348,7 +4828,43 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1.0,
+        10.0
+      ],
+      "runtimeEstimate": "1–10 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "score"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [
+          "Component-score construction has separate data and compute requirements."
+        ],
+        "source": "Table S2 row 48; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-19",
+        "benchmark-24",
+        "benchmark-34"
+      ],
+      "benchmarkCount": 3
     },
     {
       "id": "prsmix-plus",
@@ -3416,7 +4932,44 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1.0,
+        15.0
+      ],
+      "runtimeEstimate": "1–15 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "score"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "related"
+        ],
+        "warnings": [
+          "Component-score construction has separate data and compute requirements."
+        ],
+        "source": "Table S2 row 49; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [
+        "benchmark-24",
+        "benchmark-34"
+      ],
+      "benchmarkCount": 2
     },
     {
       "id": "prsxtra",
@@ -3491,7 +5044,40 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        90.0,
+        420.0
+      ],
+      "runtimeEstimate": "1.5–7 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score",
+        "ldblock"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "related"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 50; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "shaprs",
@@ -3553,7 +5139,37 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        5.0,
+        30.0
+      ],
+      "runtimeEstimate": "5–30 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [
+          "Preprocessing only: downstream PRS inputs, tuning and computation are additional."
+        ],
+        "source": "Table S2 row 51; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "map-prs",
@@ -3613,7 +5229,35 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Preprint"
+      "status": "Preprint",
+      "runtimeMinutes": [
+        1.0,
+        10.0
+      ],
+      "runtimeEstimate": "1–10 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "score"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "not-listed",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 52; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "mixprs",
@@ -3678,7 +5322,39 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        180.0,
+        1440.0
+      ],
+      "runtimeEstimate": "3–24 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "score"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [],
+        "warnings": [
+          "Component-score construction has separate data and compute requirements."
+        ],
+        "source": "Table S2 row 53; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "mixprs-plus",
@@ -3743,7 +5419,42 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        240.0,
+        2160.0
+      ],
+      "runtimeEstimate": "4–36 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "score"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations",
+          "clinical"
+        ],
+        "warnings": [
+          "Component-score construction has separate data and compute requirements."
+        ],
+        "source": "Table S2 row 54; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "aspps",
@@ -3811,7 +5522,35 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1.0,
+        10.0
+      ],
+      "runtimeEstimate": "1–10 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "locus"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "local",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 55; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "casps",
@@ -3879,7 +5618,35 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1.0,
+        10.0
+      ],
+      "runtimeEstimate": "1–10 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "score"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "local",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 56; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "ipgs",
@@ -3938,7 +5705,39 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        480.0
+      ],
+      "runtimeEstimate": "1–8 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "pooled",
+        "resources": [],
+        "warnings": [
+          "Pooled ancestry-diverse fitting is a comparator, not explicit local-ancestry effect estimation."
+        ],
+        "source": "Table S2 row 57; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "ipgs-plus-refit",
@@ -3997,7 +5796,40 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        15.0,
+        90.0
+      ],
+      "runtimeEstimate": "15–90 min (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score",
+        "genome"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "pooled",
+        "resources": [],
+        "warnings": [
+          "Pooled ancestry-diverse fitting is a comparator, not explicit local-ancestry effect estimation."
+        ],
+        "source": "Table S2 row 58; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "dendroprs",
@@ -4059,7 +5891,39 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Preprint"
+      "status": "Preprint",
+      "runtimeMinutes": [
+        60.0,
+        480.0
+      ],
+      "runtimeEstimate": "1–8 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "tree",
+        "resources": [
+          "tree"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 59; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "splendid",
@@ -4120,7 +5984,38 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        480.0,
+        2880.0
+      ],
+      "runtimeEstimate": "8–48 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "R",
+        "C++"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "continuous",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 60; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "slaprs",
@@ -4179,7 +6074,38 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Preprint"
+      "status": "Preprint",
+      "runtimeMinutes": [
+        30.0,
+        180.0
+      ],
+      "runtimeEstimate": "30 min–3 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score",
+        "locus"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "local",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 61; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "gaudi",
@@ -4255,7 +6181,39 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        2400.0
+      ],
+      "runtimeEstimate": "1–40 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "local",
+        "resources": [],
+        "warnings": [
+          "Check two-way versus multiway local-ancestry support before using a three-way admixed cohort."
+        ],
+        "source": "Table S2 row 62; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "sdpr-admix",
@@ -4315,7 +6273,40 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        60.0,
+        2100.0
+      ],
+      "runtimeEstimate": "1–35 h (planning estimate)",
+      "computeBand": "hpc",
+      "executionTags": [
+        "chromosome"
+      ],
+      "languages": [
+        "Python",
+        "C"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "local",
+        "resources": [],
+        "warnings": [
+          "Check two-way versus multiway local-ancestry support before using a three-way admixed cohort."
+        ],
+        "source": "Table S2 row 63; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "haudi",
@@ -4396,7 +6387,37 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        15.0,
+        240.0
+      ],
+      "runtimeEstimate": "15 min–4 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "local",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 64; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "combine-r",
@@ -4457,7 +6478,37 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Preprint"
+      "status": "Preprint",
+      "runtimeMinutes": [
+        1.0,
+        10.0
+      ],
+      "runtimeEstimate": "1–10 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "local",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 65; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "combine-s",
@@ -4518,7 +6569,37 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Preprint"
+      "status": "Preprint",
+      "runtimeMinutes": [
+        1.0,
+        10.0
+      ],
+      "runtimeEstimate": "1–10 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "genome"
+      ],
+      "languages": [
+        "Python"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "local",
+        "resources": [],
+        "warnings": [],
+        "source": "Table S2 row 66; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "discodivas",
@@ -4585,7 +6666,39 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1.0,
+        10.0
+      ],
+      "runtimeEstimate": "1–10 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "score"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": false,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": true,
+        "flexibleTraining": false,
+        "ancestry": "continuous",
+        "resources": [],
+        "warnings": [
+          "Ancestry-coordinate references and population-specific pretrained scores must be available and aligned."
+        ],
+        "source": "Table S2 row 67; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "prs-fhlog",
@@ -4646,7 +6759,39 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1.0,
+        10.0
+      ],
+      "runtimeEstimate": "1–10 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "score"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "family"
+        ],
+        "warnings": [
+          "A no-separate-tuning label does not remove population-specific target parameter training."
+        ],
+        "source": "Table S2 row 68; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "prs-fhliab",
@@ -4707,7 +6852,40 @@
         ]
       },
       "tuningClass": "none",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        1.0,
+        15.0
+      ],
+      "runtimeEstimate": "1–15 min (planning estimate)",
+      "computeBand": "minutes",
+      "executionTags": [
+        "score"
+      ],
+      "languages": [],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": false,
+        "optionalTuning": false,
+        "sourceIndividual": false,
+        "sourceWeights": true,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "family",
+          "prevalence"
+        ],
+        "warnings": [
+          "A no-separate-tuning label does not remove population-specific target parameter training."
+        ],
+        "source": "Table S2 row 69; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     },
     {
       "id": "rice",
@@ -4773,7 +6951,41 @@
         ]
       },
       "tuningClass": "required",
-      "status": "Journal article"
+      "status": "Journal article",
+      "runtimeMinutes": [
+        90.0,
+        180.0
+      ],
+      "runtimeEstimate": "1.5–3 h (planning estimate)",
+      "computeBand": "hours",
+      "executionTags": [
+        "score",
+        "locus"
+      ],
+      "languages": [
+        "R"
+      ],
+      "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
+      "softwareAvailability": "available",
+      "eligibility": {
+        "targetTraining": true,
+        "targetTuning": true,
+        "optionalTuning": false,
+        "sourceIndividual": true,
+        "sourceWeights": false,
+        "summaryRoute": false,
+        "flexibleTraining": false,
+        "ancestry": "discrete",
+        "resources": [
+          "annotations",
+          "rare"
+        ],
+        "warnings": [],
+        "source": "Table S2 row 70; manuscript data and tuning sections; linked implementation notes",
+        "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."
+      },
+      "benchmarkIds": [],
+      "benchmarkCount": 0
     }
   ],
   "families": [
@@ -4845,7 +7057,22 @@
       "methods": "PRS-CSx, PolyPred, PolyPred+",
       "comparators": "C+T, BayesR, SBayesR, SBayesS, LDpred, LDpred2, lassosum, MegaPRS, PolyFun, distance-weighted PRS",
       "metrics": "R²",
-      "findings": "In chromosome 22 simulations, LDpred had the highest mean R² in EAS, EUR and SAS (0.059, 0.062 and 0.069); C+T performed well in AFR (R²=0.042)."
+      "findings": "In chromosome 22 simulations, LDpred had the highest mean R² in EAS, EUR and SAS (0.059, 0.062 and 0.069); C+T performed well in AFR (R²=0.042).",
+      "id": "benchmark-1",
+      "methodIds": [
+        "prs-csx",
+        "polypred",
+        "polypred-plus"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "SAS",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2"
+      ]
     },
     {
       "year": 2022,
@@ -4857,7 +7084,19 @@
       "methods": "PRS-CSx",
       "comparators": "C+T, lassosum, empirical Bayes reweighting, linear combination of an Asian 46-variant C+T score and an empirical Bayes-reweighted 287-variant score",
       "metrics": "AUROC, OR per SD, HR per SD",
-      "findings": "In prospective validation, PRS-CSx achieved AUROC 0.635 and HR per SD 1.62. The linear combination of the C+T and empirical Bayes scores achieved 0.621 and 1.53."
+      "findings": "In prospective validation, PRS-CSx achieved AUROC 0.635 and HR per SD 1.62. The linear combination of the C+T and empirical Bayes scores achieved 0.621 and 1.53.",
+      "id": "benchmark-2",
+      "methodIds": [
+        "prs-csx"
+      ],
+      "ancestryTags": [
+        "EAS",
+        "SAS"
+      ],
+      "metricTags": [
+        "auc",
+        "association"
+      ]
     },
     {
       "year": 2023,
@@ -4869,7 +7108,19 @@
       "methods": "PRS-CSx",
       "comparators": "C+T, PRS-CS",
       "metrics": "R², Nagelkerke pseudo-R²",
-      "findings": "PRS-CS and PRS-CSx with posterior-effect meta-analysis generally led. For total behavioral problems in the admixed group, the latter had the highest point estimate among scores derived from depression GWAS."
+      "findings": "PRS-CS and PRS-CSx with posterior-effect meta-analysis generally led. For total behavioral problems in the admixed group, the latter had the highest point estimate among scores derived from depression GWAS.",
+      "id": "benchmark-3",
+      "methodIds": [
+        "prs-csx"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EUR",
+        "Admixed"
+      ],
+      "metricTags": [
+        "r2"
+      ]
     },
     {
       "year": 2023,
@@ -4881,7 +7132,19 @@
       "methods": "PRS-CSx",
       "comparators": "LDpred2, EB-PRS (empirical Bayes), weighted score of 269 independent risk variants from a multi-ancestry GWAS",
       "metrics": "AUROC, OR per SD",
-      "findings": "In the Million Veteran Program, the 269-variant weighted score versus multi-ancestry PRS-CSx achieved AUROC 0.656 versus 0.624 in AFR men and 0.694 versus 0.692 in EUR men."
+      "findings": "In the Million Veteran Program, the 269-variant weighted score versus multi-ancestry PRS-CSx achieved AUROC 0.656 versus 0.624 in AFR men and 0.694 versus 0.692 in EUR men.",
+      "id": "benchmark-4",
+      "methodIds": [
+        "prs-csx"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EUR"
+      ],
+      "metricTags": [
+        "auc",
+        "association"
+      ]
     },
     {
       "year": 2023,
@@ -4893,7 +7156,17 @@
       "methods": "PRS-CSx",
       "comparators": "C+T, LDpred2-auto",
       "metrics": "R²",
-      "findings": "Across groups, PRS-CSx using COGENT explained 6.0% of systolic and 5.8% of diastolic blood pressure variance, compared with 5.4% and 4.9% using the Million Veteran Program GWAS."
+      "findings": "Across groups, PRS-CSx using COGENT explained 6.0% of systolic and 5.8% of diastolic blood pressure variance, compared with 5.4% and 4.9% using the Million Veteran Program GWAS.",
+      "id": "benchmark-5",
+      "methodIds": [
+        "prs-csx"
+      ],
+      "ancestryTags": [
+        "Self-reported"
+      ],
+      "metricTags": [
+        "r2"
+      ]
     },
     {
       "year": 2023,
@@ -4905,7 +7178,19 @@
       "methods": "PRS-CSx, SBayesRC",
       "comparators": "C+T, PRS-CS, lassosum, LDpred-funct",
       "metrics": "R², Nagelkerke pseudo-R², AUROC",
-      "findings": "PRS-CSx achieved higher AUROC than PRS-CS for 6 of 10 diseases. In simulations with heritability of 0.3 or 0.7, SBayesRC and PRS-CS led the five single-GWAS methods."
+      "findings": "PRS-CSx achieved higher AUROC than PRS-CS for 6 of 10 diseases. In simulations with heritability of 0.3 or 0.7, SBayesRC and PRS-CS led the five single-GWAS methods.",
+      "id": "benchmark-6",
+      "methodIds": [
+        "prs-csx",
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "EAS"
+      ],
+      "metricTags": [
+        "r2",
+        "auc"
+      ]
     },
     {
       "year": 2023,
@@ -4917,7 +7202,19 @@
       "methods": "PRS-CSx-auto",
       "comparators": "C+T, PRS-CS",
       "metrics": "R²",
-      "findings": "In UK Biobank EAS analyses, PRS-CSx-auto generally led PRS-CS and C+T, although for BMI, PRS-CS using multi-ancestry meta-GWAS achieved median R² of 0.057 versus 0.055 for PRS-CSx-auto."
+      "findings": "In UK Biobank EAS analyses, PRS-CSx-auto generally led PRS-CS and C+T, although for BMI, PRS-CS using multi-ancestry meta-GWAS achieved median R² of 0.057 versus 0.055 for PRS-CSx-auto.",
+      "id": "benchmark-7",
+      "methodIds": [
+        "prs-csx-auto"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2"
+      ]
     },
     {
       "year": 2023,
@@ -4929,7 +7226,19 @@
       "methods": "PRS-CSx",
       "comparators": "Genome-wide significant SNP scores (11 Asian and 136 EUR variants), C+T (42 Asian variants), stepwise regression (209 EUR variants)",
       "metrics": "AUROC, HR per SD, Calibration (slope / E/O ratio)",
-      "findings": "PRS-CSx achieved AUROC 0.65 and HR per SD 1.68. The four single-ancestry scores achieved AUROC 0.58-0.62 and HR per SD 1.35-1.55."
+      "findings": "PRS-CSx achieved AUROC 0.65 and HR per SD 1.68. The four single-ancestry scores achieved AUROC 0.58-0.62 and HR per SD 1.35-1.55.",
+      "id": "benchmark-8",
+      "methodIds": [
+        "prs-csx"
+      ],
+      "ancestryTags": [
+        "EAS"
+      ],
+      "metricTags": [
+        "auc",
+        "calibration",
+        "association"
+      ]
     },
     {
       "year": 2024,
@@ -4941,7 +7250,22 @@
       "methods": "PRS-CSx, XPASS, IMPACT-prioritized PRS",
       "comparators": "C+T, PRS-CS, PolyFun",
       "metrics": "AUROC, Nagelkerke pseudo-R²",
-      "findings": "Across score-target ancestry pairs, mean AUROC reached 0.612 for C+T, 0.608 for PRS-CSx and 0.605 for PRS-CS."
+      "findings": "Across score-target ancestry pairs, mean AUROC reached 0.612 for C+T, 0.608 for PRS-CSx and 0.605 for PRS-CS.",
+      "id": "benchmark-9",
+      "methodIds": [
+        "prs-csx",
+        "xpass",
+        "impact-prioritized-prs"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2",
+        "auc"
+      ]
     },
     {
       "year": 2024,
@@ -4953,7 +7277,18 @@
       "methods": "PRS-CSx",
       "comparators": "LDpred2-auto",
       "metrics": "AUROC",
-      "findings": "In EUR testing, the EUR-tuned multi-ancestry PRS-CSx achieved AUROC 0.609 versus 0.608 for its EUR component (P=0.00029)."
+      "findings": "In EUR testing, the EUR-tuned multi-ancestry PRS-CSx achieved AUROC 0.609 versus 0.608 for its EUR component (P=0.00029).",
+      "id": "benchmark-10",
+      "methodIds": [
+        "prs-csx"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EUR"
+      ],
+      "metricTags": [
+        "auc"
+      ]
     },
     {
       "year": 2024,
@@ -4965,7 +7300,23 @@
       "methods": "PRS-CSx, PRS-CSx-auto",
       "comparators": "LDpred2, snpnet, previously published C+T, PRS-CS-auto and genome-wide significant SNP scores",
       "metrics": "Incremental R², AUROC, OR per SD",
-      "findings": "For type 2 diabetes in SAS participants, the published PRS-CSx-auto score achieved AUROC 0.67 versus 0.66 for the published PRS-CS-auto score."
+      "findings": "For type 2 diabetes in SAS participants, the published PRS-CSx-auto score achieved AUROC 0.67 versus 0.66 for the published PRS-CS-auto score.",
+      "id": "benchmark-11",
+      "methodIds": [
+        "prs-csx",
+        "prs-csx-auto"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "SAS",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2",
+        "auc",
+        "association"
+      ]
     },
     {
       "year": 2025,
@@ -4977,7 +7328,19 @@
       "methods": "PRS-CSx, CT-SLEB",
       "comparators": "PRS-CS, LDpred2, lassosum",
       "metrics": "AUROC, OR per SD",
-      "findings": "PRS-CSx achieved higher AUROC than CT-SLEB for 6 of 10 diseases. For type 2 diabetes in HEXA, OR per SD was 2.33 for CT-SLEB and 2.16 for PRS-CS."
+      "findings": "PRS-CSx achieved higher AUROC than CT-SLEB for 6 of 10 diseases. For type 2 diabetes in HEXA, OR per SD was 2.33 for CT-SLEB and 2.16 for PRS-CS.",
+      "id": "benchmark-12",
+      "methodIds": [
+        "prs-csx",
+        "ct-sleb"
+      ],
+      "ancestryTags": [
+        "EAS"
+      ],
+      "metricTags": [
+        "auc",
+        "association"
+      ]
     },
     {
       "year": 2025,
@@ -4989,7 +7352,19 @@
       "methods": "PRS-CSx-auto",
       "comparators": "PRS-CS-auto and LDpred2-auto (each using either ancestry-specific GWAS or multi-ancestry meta-GWAS)",
       "metrics": "R², Liability R²",
-      "findings": "Across traits, PRS-CSx-auto had 143.3%, 194.7% and 1.7% higher mean R² than ancestry-specific PRS-CS-auto in AFR, AMR and EUR, respectively. Heart failure was omitted from the AMR average."
+      "findings": "Across traits, PRS-CSx-auto had 143.3%, 194.7% and 1.7% higher mean R² than ancestry-specific PRS-CS-auto in AFR, AMR and EUR, respectively. Heart failure was omitted from the AMR average.",
+      "id": "benchmark-13",
+      "methodIds": [
+        "prs-csx-auto"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "AMR",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2"
+      ]
     },
     {
       "year": 2025,
@@ -5001,7 +7376,19 @@
       "methods": "PRS-CSx, PRS-CSx-auto",
       "comparators": "BOLT-LMM (Biobank Japan and UK Biobank), PRS-CS, genome-wide significant SNP scores (287 and 91 SNPs), C+T (183 and 280 SNPs), snpnet, LDpred",
       "metrics": "AUROC, OR per SD",
-      "findings": "For prevalent type 2 diabetes, Biobank Japan BOLT-LMM outperformed UK Biobank BOLT-LMM (AUROC 0.781 vs. 0.738, P<0.001); published PRS-CSx achieved OR per SD 2.03 vs. 1.97 for PRS-CS."
+      "findings": "For prevalent type 2 diabetes, Biobank Japan BOLT-LMM outperformed UK Biobank BOLT-LMM (AUROC 0.781 vs. 0.738, P<0.001); published PRS-CSx achieved OR per SD 2.03 vs. 1.97 for PRS-CS.",
+      "id": "benchmark-14",
+      "methodIds": [
+        "prs-csx",
+        "prs-csx-auto"
+      ],
+      "ancestryTags": [
+        "EAS"
+      ],
+      "metricTags": [
+        "auc",
+        "association"
+      ]
     },
     {
       "year": 2025,
@@ -5013,7 +7400,20 @@
       "methods": "JointPRS-auto",
       "comparators": "Weighted score of 232 independent risk variants identified by the International Multiple Sclerosis Genetics Consortium",
       "metrics": "Quintile OR, trend P value",
-      "findings": "In AFR, the highest-versus-lowest quintile OR was 3.02 (95% CI 1.00-8.95) for JointPRS-auto and 1.30 (0.88-1.95) for the 232-variant GRS."
+      "findings": "In AFR, the highest-versus-lowest quintile OR was 3.02 (95% CI 1.00-8.95) for JointPRS-auto and 1.30 (0.88-1.95) for the 232-variant GRS.",
+      "id": "benchmark-15",
+      "methodIds": [
+        "jointprs-auto"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "AMR",
+        "EUR",
+        "Admixed"
+      ],
+      "metricTags": [
+        "association"
+      ]
     },
     {
       "year": 2025,
@@ -5025,7 +7425,24 @@
       "methods": "PRS-CSx-auto",
       "comparators": "LDpred2-auto, LDpred2 using multi-ancestry GWAS, 45 other catalog scores in the primary analysis",
       "metrics": "AUROC, Brier score, Concordance (ICC / Spearman r / kappa)",
-      "findings": "In All of Us, AUROC was 0.774 for PRS-CSx-auto, 0.776 for LDpred2-auto and 0.777 for the published LDpred2 score based on multi-ancestry GWAS."
+      "findings": "In All of Us, AUROC was 0.774 for PRS-CSx-auto, 0.776 for LDpred2-auto and 0.777 for the published LDpred2 score based on multi-ancestry GWAS.",
+      "id": "benchmark-16",
+      "methodIds": [
+        "prs-csx-auto"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "SAS",
+        "AMR",
+        "EUR"
+      ],
+      "metricTags": [
+        "auc",
+        "brier",
+        "association",
+        "stability"
+      ]
     },
     {
       "year": 2025,
@@ -5037,7 +7454,23 @@
       "methods": "CT-SLEB, BridgePRS, PRS-CSx, PRS-CSx-auto, PROSPER",
       "comparators": "C+T (single-ancestry or multi-ancestry meta-GWAS), unweighted and weighted combinations of ancestry-specific C+T scores, lassosum2, PRS-CS",
       "metrics": "Incremental R², AUROC, OR per SD, HR per SD",
-      "findings": "Among multi-ancestry scores, three-ancestry PROSPER achieved the highest mean incremental R² for clinical and incident Alzheimer’s disease (0.016 and 0.038, respectively). Its clinical Alzheimer’s disease AUROC was 0.59."
+      "findings": "Among multi-ancestry scores, three-ancestry PROSPER achieved the highest mean incremental R² for clinical and incident Alzheimer’s disease (0.016 and 0.038, respectively). Its clinical Alzheimer’s disease AUROC was 0.59.",
+      "id": "benchmark-17",
+      "methodIds": [
+        "ct-sleb",
+        "bridgeprs",
+        "prs-csx",
+        "prs-csx-auto",
+        "prosper"
+      ],
+      "ancestryTags": [
+        "AMR"
+      ],
+      "metricTags": [
+        "r2",
+        "auc",
+        "association"
+      ]
     },
     {
       "year": 2025,
@@ -5049,7 +7482,17 @@
       "methods": "PRS-CSx",
       "comparators": "PRS-CS (EAS or EUR GWAS), weighted score of 19 lung cancer risk variants",
       "metrics": "Case-control PRS difference (P value)",
-      "findings": "In the entire lung cancer case-control sample, score differences yielded P=0.0041 for PRS-CSx, 0.0047 for EAS PRS-CS and 0.11 for EUR PRS-CS."
+      "findings": "In the entire lung cancer case-control sample, score differences yielded P=0.0041 for PRS-CSx, 0.0047 for EAS PRS-CS and 0.11 for EUR PRS-CS.",
+      "id": "benchmark-18",
+      "methodIds": [
+        "prs-csx"
+      ],
+      "ancestryTags": [
+        "EAS"
+      ],
+      "metricTags": [
+        "association"
+      ]
     },
     {
       "year": 2025,
@@ -5061,7 +7504,22 @@
       "methods": "PRSmix",
       "comparators": "Best published score selected per study, metaGRS (weighted combination of trait scores), wMT-SBLUP (multi-trait summary BLUP)",
       "metrics": "Nagelkerke pseudo-R², Top-decile Jaccard agreement",
-      "findings": "Relative to publication-specific best scores, PRSmix-based ChronoAdd increased median top-decile Jaccard agreement from 0.17 to 0.39 for coronary artery disease, 0.18 to 0.64 for type 2 diabetes and 0.11 to 0.46 for depression."
+      "findings": "Relative to publication-specific best scores, PRSmix-based ChronoAdd increased median top-decile Jaccard agreement from 0.17 to 0.39 for coronary artery disease, 0.18 to 0.64 for type 2 diabetes and 0.11 to 0.46 for depression.",
+      "id": "benchmark-19",
+      "methodIds": [
+        "prsmix"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "SAS",
+        "AMR",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2",
+        "stability"
+      ]
     },
     {
       "year": 2025,
@@ -5073,7 +7531,25 @@
       "methods": "PRS-CSx, PRS-CSx-auto, X-Wing, TL-PRS, SBayesRC",
       "comparators": "C+T, DBSLMM, lassosum, LDpred2, MegaPRS, PRS-CS, QuickPRS, weighted combinations of independently fitted ancestry-specific scores (including LDpred2-multi and PRS-CS-multi)",
       "metrics": "R², Runtime and peak memory",
-      "findings": "Combining independently optimized LDpred2 scores improved performance over single-population LDpred2 by 21.8% in AFR and 14.0% in EAS; X-Wing ranked lowest among multi-source methods in AFR."
+      "findings": "Combining independently optimized LDpred2 scores improved performance over single-population LDpred2 by 21.8% in AFR and 14.0% in EAS; X-Wing ranked lowest among multi-source methods in AFR.",
+      "id": "benchmark-20",
+      "methodIds": [
+        "prs-csx",
+        "prs-csx-auto",
+        "x-wing",
+        "tl-prs",
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2",
+        "association",
+        "compute"
+      ]
     },
     {
       "year": 2025,
@@ -5085,7 +7561,22 @@
       "methods": "SBayesRC",
       "comparators": "PRS-CS, LDpred2, lassosum2, C+T with best parameter setting, stacked C+T, ensemble of five PRS methods",
       "metrics": "AUROC",
-      "findings": "The five-method ensemble exceeded SBayesRC in AUROC for 23 of 30 outcomes in UK Biobank testing (P=0.005, sign test)."
+      "findings": "The five-method ensemble exceeded SBayesRC in AUROC for 23 of 30 outcomes in UK Biobank testing (P=0.005, sign test).",
+      "id": "benchmark-21",
+      "methodIds": [
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "SAS",
+        "AMR",
+        "EUR",
+        "Other / unspecified"
+      ],
+      "metricTags": [
+        "auc"
+      ]
     },
     {
       "year": 2025,
@@ -5097,7 +7588,20 @@
       "methods": "SBayesRC",
       "comparators": "stacked C+T, LDpred2, PRS-CS (2018 and 2021 GWAS), SBayesR, weighted risk-variant scores from multi-ancestry GWAS (269 and 451 variants, plus the 400-variant version excluding PSA-associated variants)",
       "metrics": "AUROC, Calibration (slope / E/O ratio)",
-      "findings": "In AFR UK Biobank participants, score-only AUROC was 0.550 for SBayesRC and 0.578 for stacked C+T."
+      "findings": "In AFR UK Biobank participants, score-only AUROC was 0.550 for SBayesRC and 0.578 for stacked C+T.",
+      "id": "benchmark-22",
+      "methodIds": [
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "SAS",
+        "EUR"
+      ],
+      "metricTags": [
+        "auc",
+        "calibration"
+      ]
     },
     {
       "year": 2025,
@@ -5109,7 +7613,21 @@
       "methods": "PRS-CSx-auto",
       "comparators": "C+T (genome-wide and sub-genome-wide significance thresholds), PRS-CS-auto",
       "metrics": "Concordance (ICC / Spearman r / kappa)",
-      "findings": "ICC was 0.352 across four scores and 0.584 for PRS-CS-auto and PRS-CSx-auto. Of participants in the PRS-CS-auto top decile, 32% were also in the PRS-CSx-auto top decile."
+      "findings": "ICC was 0.352 across four scores and 0.584 for PRS-CS-auto and PRS-CSx-auto. Of participants in the PRS-CS-auto top decile, 32% were also in the PRS-CSx-auto top decile.",
+      "id": "benchmark-23",
+      "methodIds": [
+        "prs-csx-auto"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "AMR",
+        "EUR"
+      ],
+      "metricTags": [
+        "association",
+        "stability"
+      ]
     },
     {
       "year": 2025,
@@ -5121,7 +7639,20 @@
       "methods": "PRSmix, PRSmix+",
       "comparators": "C+T and LDpred2 fitted in the study, additional previously published BMI, height and type 2 diabetes scores",
       "metrics": "Partial R², Liability R²",
-      "findings": "Among Native Hawaiians, published PRSmix-based height scores outperformed newly fitted scores. For diabetes, a EUR-trained DIAMANTE score yielded liability R² of 0.047 in Native Hawaiians versus 0.143 in EUR participants."
+      "findings": "Among Native Hawaiians, published PRSmix-based height scores outperformed newly fitted scores. For diabetes, a EUR-trained DIAMANTE score yielded liability R² of 0.047 in Native Hawaiians versus 0.143 in EUR participants.",
+      "id": "benchmark-24",
+      "methodIds": [
+        "prsmix",
+        "prsmix-plus"
+      ],
+      "ancestryTags": [
+        "EAS",
+        "EUR",
+        "Other / unspecified"
+      ],
+      "metricTags": [
+        "r2"
+      ]
     },
     {
       "year": 2026,
@@ -5133,7 +7664,23 @@
       "methods": "SBayesRC",
       "comparators": "None (internal-only vs. external-augmented SBayesRC)",
       "metrics": "Liability R², AUROC",
-      "findings": "For type 2 diabetes in EUR, SBayesRC with external plus All of Us GWAS achieved liability R² of 18.05%, versus 7.13% with internal discovery only."
+      "findings": "For type 2 diabetes in EUR, SBayesRC with external plus All of Us GWAS achieved liability R² of 18.05%, versus 7.13% with internal discovery only.",
+      "id": "benchmark-25",
+      "methodIds": [
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "SAS",
+        "AMR",
+        "EUR",
+        "Other / unspecified"
+      ],
+      "metricTags": [
+        "r2",
+        "auc"
+      ]
     },
     {
       "year": 2026,
@@ -5145,7 +7692,22 @@
       "methods": "PRS-CSx",
       "comparators": "C+T, PRS-CS-auto",
       "metrics": "Incremental R², Liability R², AUROC",
-      "findings": "Multi-ancestry PRS-CSx attenuated accuracy loss with ancestry divergence; for neutrophil count in AFR, All of Us-only training achieved R² of 0.055 vs. 0.035 for cross-biobank meta-analysis."
+      "findings": "Multi-ancestry PRS-CSx attenuated accuracy loss with ancestry divergence; for neutrophil count in AFR, All of Us-only training achieved R² of 0.055 vs. 0.035 for cross-biobank meta-analysis.",
+      "id": "benchmark-26",
+      "methodIds": [
+        "prs-csx"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "SAS",
+        "AMR",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2",
+        "auc"
+      ]
     },
     {
       "year": 2026,
@@ -5157,7 +7719,18 @@
       "methods": "SBayesRC",
       "comparators": "C+T, DBSLMM, lassosum, lassosum2, LDpred2, MegaPRS, PRS-CS, QuickPRS",
       "metrics": "Concordance (ICC / Spearman r / kappa)",
-      "findings": "Pairwise Spearman correlations across the 1,752 Alzheimer’s disease scores ranged from −0.49 to 1."
+      "findings": "Pairwise Spearman correlations across the 1,752 Alzheimer’s disease scores ranged from −0.49 to 1.",
+      "id": "benchmark-27",
+      "methodIds": [
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "Other / unspecified"
+      ],
+      "metricTags": [
+        "association",
+        "stability"
+      ]
     },
     {
       "year": 2026,
@@ -5169,7 +7742,22 @@
       "methods": "PRS-CSx",
       "comparators": "Omnigenic model (OGM), LDpred (ischemic heart disease), PRS-CS-auto (type 2 diabetes), PRS-CS (schizophrenia)",
       "metrics": "AUROC",
-      "findings": "In All of Us, multilabel omnigenic models outperformed PRS-CSx across phenotypes in EUR, EAS, SAS, AMR and Middle Eastern groups (Holm-adjusted P<0.002)."
+      "findings": "In All of Us, multilabel omnigenic models outperformed PRS-CSx across phenotypes in EUR, EAS, SAS, AMR and Middle Eastern groups (Holm-adjusted P<0.002).",
+      "id": "benchmark-28",
+      "methodIds": [
+        "prs-csx"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "SAS",
+        "AMR",
+        "EUR",
+        "Other / unspecified"
+      ],
+      "metricTags": [
+        "auc"
+      ]
     },
     {
       "year": 2026,
@@ -5181,7 +7769,20 @@
       "methods": "PRS-CSx-auto",
       "comparators": "LDpred, PRS-CS-auto, penalized regression (bigstatsr), C+T (1,289-, 393- and 338-variant scores)",
       "metrics": "Nagelkerke pseudo-R², AUROC, OR per SD",
-      "findings": "PRS-CSx-auto achieved AUROC 0.800 versus 0.798 for PRS-CS-auto (P=0.439). PRS-CS-auto had the highest OR per SD (1.81)."
+      "findings": "PRS-CSx-auto achieved AUROC 0.800 versus 0.798 for PRS-CS-auto (P=0.439). PRS-CS-auto had the highest OR per SD (1.81).",
+      "id": "benchmark-29",
+      "methodIds": [
+        "prs-csx-auto"
+      ],
+      "ancestryTags": [
+        "EUR",
+        "Other / unspecified"
+      ],
+      "metricTags": [
+        "r2",
+        "auc",
+        "association"
+      ]
     },
     {
       "year": 2026,
@@ -5193,7 +7794,23 @@
       "methods": "PRS-CSx, X-Wing, SBayesRC",
       "comparators": "C+T, lassosum2, LDpred2, LDpred2-multi (weighted ancestry-specific LDpred2 scores), MegaPRS, PRS-CS, SBayesR, SBLUP, SDPR, ensemble of PRS methods",
       "metrics": "R², Incremental R², AUROC, OR per SD, Runtime and peak memory",
-      "findings": "LDpred2-multi outperformed PRS-CSx and X-Wing for all three diseases in EUR and AFR. Mean compute cost was 1,635.06 CPU hours for PRS-CSx and 3,035.76 for X-Wing."
+      "findings": "LDpred2-multi outperformed PRS-CSx and X-Wing for all three diseases in EUR and AFR. Mean compute cost was 1,635.06 CPU hours for PRS-CSx and 3,035.76 for X-Wing.",
+      "id": "benchmark-30",
+      "methodIds": [
+        "prs-csx",
+        "x-wing",
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2",
+        "auc",
+        "association",
+        "compute"
+      ]
     },
     {
       "year": 2026,
@@ -5205,7 +7822,21 @@
       "methods": "PRS-CSx, BridgePRS, SBayesRC",
       "comparators": "C+T",
       "metrics": "AUROC, OR per SD",
-      "findings": "EUR-trained SBayesRC had the highest OR per SD (2.02). SBayesRC trained using multi-ancestry GWAS achieved the highest AUROC (0.67)."
+      "findings": "EUR-trained SBayesRC had the highest OR per SD (2.02). SBayesRC trained using multi-ancestry GWAS achieved the highest AUROC (0.67).",
+      "id": "benchmark-31",
+      "methodIds": [
+        "prs-csx",
+        "bridgeprs",
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "AMR",
+        "Admixed"
+      ],
+      "metricTags": [
+        "auc",
+        "association"
+      ]
     },
     {
       "year": 2026,
@@ -5217,7 +7848,18 @@
       "methods": "SBayesRC",
       "comparators": "C+T, PRS-CS-auto",
       "metrics": "Liability R², AUROC",
-      "findings": "SBayesRC and PRS-CS-auto outperformed C+T, achieving AUROC of approximately 0.71 and liability R² of 6-7% for bipolar disorder, versus approximately 0.59 and 2-3% for obsessive-compulsive disorder."
+      "findings": "SBayesRC and PRS-CS-auto outperformed C+T, achieving AUROC of approximately 0.71 and liability R² of 6-7% for bipolar disorder, versus approximately 0.59 and 2-3% for obsessive-compulsive disorder.",
+      "id": "benchmark-32",
+      "methodIds": [
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "SAS"
+      ],
+      "metricTags": [
+        "r2",
+        "auc"
+      ]
     },
     {
       "year": 2026,
@@ -5229,7 +7871,21 @@
       "methods": "PRS-CSx, XPASS, PolyPred",
       "comparators": "GBLUP, BOLT-LMM, weighted score using GWAS effect sizes (PLINK), C+T",
       "metrics": "R²",
-      "findings": "GBLUP and PRS-CSx led for height and BMI. C+T and PolyPred generally led for cholesterol traits with a discovery sample of 50,000."
+      "findings": "GBLUP and PRS-CSx led for height and BMI. C+T and PolyPred generally led for cholesterol traits with a discovery sample of 50,000.",
+      "id": "benchmark-33",
+      "methodIds": [
+        "prs-csx",
+        "xpass",
+        "polypred"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "SAS",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2"
+      ]
     },
     {
       "year": 2026,
@@ -5241,7 +7897,20 @@
       "methods": "PRS-CSx, PRSmix, PRSmix+",
       "comparators": "Previously published scores including metaGRS, metaPRS and RFDiseaseMetaPRS",
       "metrics": "OR per SD, Top-decile case capture",
-      "findings": "The top decile of the best-performing PRS-CSx score captured 33.1% of benchmark cases. Capture ranged from 10.8% to 33.1% across 58 scores."
+      "findings": "The top decile of the best-performing PRS-CSx score captured 33.1% of benchmark cases. Capture ranged from 10.8% to 33.1% across 58 scores.",
+      "id": "benchmark-34",
+      "methodIds": [
+        "prs-csx",
+        "prsmix",
+        "prsmix-plus"
+      ],
+      "ancestryTags": [
+        "EUR",
+        "Other / unspecified"
+      ],
+      "metricTags": [
+        "association"
+      ]
     },
     {
       "year": 2026,
@@ -5253,7 +7922,20 @@
       "methods": "SBayesRC",
       "comparators": "PRS-CS (HapMap3 or TagIt LD reference), metaGRS (19 component scores), integrative metaGRS (22 component scores)",
       "metrics": "Liability R², AUROC, OR per SD",
-      "findings": "SBayesRC achieved the highest liability R² (2.42%) in the EUR REGARDS holdout. Associations of all newly fitted scores were nonsignificant in AFR All of Us participants."
+      "findings": "SBayesRC achieved the highest liability R² (2.42%) in the EUR REGARDS holdout. Associations of all newly fitted scores were nonsignificant in AFR All of Us participants.",
+      "id": "benchmark-35",
+      "methodIds": [
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EUR"
+      ],
+      "metricTags": [
+        "r2",
+        "auc",
+        "association"
+      ]
     },
     {
       "year": 2026,
@@ -5265,7 +7947,20 @@
       "methods": "SBayesRC",
       "comparators": "stacked C+T, LDpred2, PRS-CS (2017 and 2020 GWAS), SBayesR, hard thresholding with forward stepwise regression (313 variants)",
       "metrics": "AUROC, Calibration (slope / E/O ratio)",
-      "findings": "SBayesRC achieved AUROC 0.73 in Melbourne and 0.64 in EUR UK Biobank participants. LDpred2 and both PRS-CS scores outperformed the 313-variant stepwise-regression score across all three EUR cohorts."
+      "findings": "SBayesRC achieved AUROC 0.73 in Melbourne and 0.64 in EUR UK Biobank participants. LDpred2 and both PRS-CS scores outperformed the 313-variant stepwise-regression score across all three EUR cohorts.",
+      "id": "benchmark-36",
+      "methodIds": [
+        "sbayesrc"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "SAS",
+        "EUR"
+      ],
+      "metricTags": [
+        "auc",
+        "calibration"
+      ]
     },
     {
       "year": 2026,
@@ -5277,7 +7972,20 @@
       "methods": "PRS-CSx-auto",
       "comparators": "C+T (P<5×10⁻⁸ or P<0.01), PRS-CS-auto (IGAP or cross-population GWAS)",
       "metrics": "HR per SD",
-      "findings": "In participants with low non-Finnish European ancestry similarity, HR per SD was 1.12 (95% CI 0.94-1.33) for PRS-CSx-auto and 1.27 (1.08-1.50) for genome-wide-significant C+T."
+      "findings": "In participants with low non-Finnish European ancestry similarity, HR per SD was 1.12 (95% CI 0.94-1.33) for PRS-CSx-auto and 1.27 (1.08-1.50) for genome-wide-significant C+T.",
+      "id": "benchmark-37",
+      "methodIds": [
+        "prs-csx-auto"
+      ],
+      "ancestryTags": [
+        "AFR",
+        "EAS",
+        "AMR",
+        "EUR"
+      ],
+      "metricTags": [
+        "association"
+      ]
     }
   ],
   "library": [
@@ -8363,5 +11071,86 @@
     }
   ],
   "cutoff": "2026-11-23",
-  "checked": "2026-12-04"
+  "checked": "2026-12-04",
+  "resources": {
+    "annotations": "Functional annotations / fine-mapping resources",
+    "eqtl": "Expression prediction / eQTL weights",
+    "haplotypes": "Phased haplotypes / haplotype function scores",
+    "family": "Family-history data",
+    "prevalence": "Disease-prevalence parameters",
+    "related": "Related-trait summary statistics / scores",
+    "clinical": "Clinical PRS components",
+    "rare": "Sequencing and rare-variant sets",
+    "tree": "An ancestry tree"
+  },
+  "dimensions": [
+    {
+      "id": 1,
+      "name": "Data requirements"
+    },
+    {
+      "id": 2,
+      "name": "Variant scope and additional predictors"
+    },
+    {
+      "id": 3,
+      "name": "Effect sharing and genetic correlation"
+    },
+    {
+      "id": 4,
+      "name": "LD and MAF handling"
+    },
+    {
+      "id": 5,
+      "name": "Ancestry representation"
+    },
+    {
+      "id": 6,
+      "name": "Tuning dependence"
+    },
+    {
+      "id": 7,
+      "name": "Execution unit and computational burden"
+    }
+  ],
+  "coverage": {
+    "total": 37,
+    "methods": 15,
+    "ancestries": {
+      "AFR": 23,
+      "EAS": 20,
+      "SAS": 13,
+      "EUR": 26,
+      "Admixed": 3,
+      "Self-reported": 1,
+      "AMR": 12,
+      "Other / unspecified": 7
+    },
+    "metrics": {
+      "r2": 19,
+      "auc": 22,
+      "association": 19,
+      "calibration": 3,
+      "brier": 1,
+      "stability": 4,
+      "compute": 2
+    },
+    "definition": "Counts are derived only from Table S4 coded cohort and metric fields. Categories overlap; absence of a tag is not proof the original article omitted it."
+  },
+  "reviewCitation": {
+    "title": "Methodological evaluation and guidance for selecting cross-population polygenic risk score prediction methods",
+    "authors": [
+      "Jike Qi",
+      "Chu Zheng",
+      "Xinghao Yu",
+      "Hongyan Cao",
+      "Xingjie Hao",
+      "Ping Zeng"
+    ],
+    "year": 2026,
+    "status": "Manuscript under revision, Briefings in Bioinformatics",
+    "statusSource": "Author-supplied website optimization proposal; not a published acceptance record",
+    "url": "https://biostatpzeng.github.io/cross-population-prs/"
+  },
+  "version": "2.0.0"
 }

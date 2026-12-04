@@ -1,0 +1,69 @@
+﻿Method	Target training	Target tuning	Source individual data	Source weights	Summary route	Ancestry	Required resources	Planning runtime min	Planning runtime max	Source	Notes
+Ancestry-adjusted PRS	True	False	True	False	False	discrete		1.0	3.0	Table S2 row 3; manuscript data and tuning sections; linked implementation notes	
+Ancestry-adjusted BLUP	True	False	True	False	False	discrete		1.0	3.0	Table S2 row 4; manuscript data and tuning sections; linked implementation notes	
+XP-BLUP	True	False	False	False	False	discrete		5.0	15.0	Table S2 row 5; manuscript data and tuning sections; linked implementation notes	
+MultiPRS	False	True	False	False	True	discrete		10.0	60.0	Table S2 row 6; manuscript data and tuning sections; linked implementation notes	
+XPA	True	False	True	False	False	discrete		2400.0	3600.0	Table S2 row 7; manuscript data and tuning sections; linked implementation notes	
+XPA+	True	False	True	False	False	discrete		2700.0	3900.0	Table S2 row 8; manuscript data and tuning sections; linked implementation notes	
+XPASS	False	False	False	False	True	discrete		5.0	20.0	Table S2 row 9; manuscript data and tuning sections; linked implementation notes	
+XPASS+	False	False	False	False	True	discrete		5.0	20.0	Table S2 row 10; manuscript data and tuning sections; linked implementation notes	
+XPXP	False	False	False	False	True	discrete	related	1.0	5.0	Table S2 row 11; manuscript data and tuning sections; linked implementation notes	
+PRS-CSx	False	True	False	False	True	discrete		90.0	420.0	Table S2 row 12; manuscript data and tuning sections; linked implementation notes	
+PRS-CSx-auto	False	False	False	False	True	discrete		60.0	180.0	Table S2 row 13; manuscript data and tuning sections; linked implementation notes	
+X-Wing	False	False	False	False	True	discrete		420.0	2100.0	Table S2 row 14; manuscript data and tuning sections; linked implementation notes	
+SDPRX	False	False	False	False	True	discrete		600.0	4440.0	Table S2 row 15; manuscript data and tuning sections; linked implementation notes	
+CT-SLEB	False	True	False	False	True	discrete		5.0	10.0	Table S2 row 16; manuscript data and tuning sections; linked implementation notes	
+BridgePRS	False	True	False	False	True	discrete		60.0	360.0	Table S2 row 17; manuscript data and tuning sections; linked implementation notes	
+MUSSEL	False	True	False	False	True	discrete		60.0	240.0	Table S2 row 18; manuscript data and tuning sections; linked implementation notes	
+PROSPER	False	True	False	False	True	discrete		60.0	300.0	Table S2 row 19; manuscript data and tuning sections; linked implementation notes	
+JointPRS-auto	False	False	False	False	True	discrete		60.0	480.0	Table S2 row 20; manuscript data and tuning sections; linked implementation notes	
+JointPRS-meta	False	True	False	False	True	discrete		60.0	420.0	Table S2 row 21; manuscript data and tuning sections; linked implementation notes	
+JointPRS-tune	False	True	False	False	True	discrete		60.0	480.0	Table S2 row 22; manuscript data and tuning sections; linked implementation notes	
+S4-Multi	False	True	False	False	True	discrete		330.0	660.0	Table S2 row 23; manuscript data and tuning sections; linked implementation notes	
+TL-Multi	False	False	False	False	True	discrete		10.0	60.0	Table S2 row 24; manuscript data and tuning sections; linked implementation notes	The no-tuning route uses pseudovalidation; target genotypes are still needed for individual scoring and testing.
+TL-PRS	False	True	False	True	True	discrete		15.0	30.0	Table S2 row 25; manuscript data and tuning sections; linked implementation notes	
+MTL-PRS	False	True	False	True	True	discrete		30.0	60.0	Table S2 row 26; manuscript data and tuning sections; linked implementation notes	
+MultiPopPred	False	True	False	False	True	discrete		15.0	180.0	Table S2 row 27; manuscript data and tuning sections; linked implementation notes	Eligibility uses the target-summary-statistic variant; other variants require additional individual-level data.
+transPGS	False	False	False	False	True	discrete		30.0	240.0	Table S2 row 28; manuscript data and tuning sections; linked implementation notes	
+PTL-PRS	False	False	False	True	True	discrete		25.0	45.0	Table S2 row 29; manuscript data and tuning sections; linked implementation notes	
+TL-GDES	False	True	False	True	True	discrete		0.3333333333333333	0.5	Table S2 row 30; manuscript data and tuning sections; linked implementation notes	
+TL-PR	False	True	False	True	True	discrete		30.0	45.0	Table S2 row 31; manuscript data and tuning sections; linked implementation notes	
+pSSL	False	True	False	False	True	discrete		45.0	70.0	Table S2 row 32; manuscript data and tuning sections; linked implementation notes	Target tuning is required in the original ensemble implementation; the cited code repository is unavailable in this check.
+PRANA	True	True	False	True	False	discrete		30.0	240.0	Table S2 row 33; manuscript data and tuning sections; linked implementation notes	
+TL-BMM	False	False	False	True	True	discrete		10.0	20.0	Table S2 row 34; manuscript data and tuning sections; linked implementation notes	
+IMPACT-prioritized PRS	False	True	False	False	True	discrete	annotations	5.0	30.0	Table S2 row 35; manuscript data and tuning sections; linked implementation notes	
+PolyPred	False	True	True	False	False	discrete	annotations	600.0	720.0	Table S2 row 36; manuscript data and tuning sections; linked implementation notes	
+PolyPred+	True	True	True	False	False	discrete	annotations	720.0	1440.0	Table S2 row 37; manuscript data and tuning sections; linked implementation notes	The plus model needs target model-training data in addition to the independent tuning set.
+PolyPred-S	False	True	False	False	True	discrete	annotations	180.0	360.0	Table S2 row 38; manuscript data and tuning sections; linked implementation notes	
+PolyPred-S+	False	True	False	False	True	discrete	annotations	1200.0	1800.0	Table S2 row 39; manuscript data and tuning sections; linked implementation notes	
+PolyPred-P	False	True	False	False	True	discrete	annotations	480.0	660.0	Table S2 row 40; manuscript data and tuning sections; linked implementation notes	
+PolyPred-P+	False	True	False	False	True	discrete	annotations	600.0	1200.0	Table S2 row 41; manuscript data and tuning sections; linked implementation notes	
+PTRS	False	True	True	False	False	discrete	eqtl	60.0	360.0	Table S2 row 42; manuscript data and tuning sections; linked implementation notes	
+TITR	False	True	False	False	True	discrete	annotations	60.0	300.0	Table S2 row 43; manuscript data and tuning sections; linked implementation notes	
+HFS+LDAK	False	True	False	False	True	discrete	annotations, haplotypes	240.0	1440.0	Table S2 row 44; manuscript data and tuning sections; linked implementation notes	
+SBayesRC	False	False	False	False	True	discrete	annotations	30.0	120.0	Table S2 row 45; manuscript data and tuning sections; linked implementation notes	The original model also supports source-trained transfer without target GWAS; this guide follows the multi-population input scenario in Table S2.
+PRISM	False	True	False	False	True	discrete	annotations	60.0	480.0	Table S2 row 46; manuscript data and tuning sections; linked implementation notes	
+PUMAS-ensemble	False	False	False	True	True	discrete		60.0	480.0	Table S2 row 47; manuscript data and tuning sections; linked implementation notes	Component-score construction has separate data and compute requirements.
+PRSmix	False	True	False	True	True	discrete		1.0	10.0	Table S2 row 48; manuscript data and tuning sections; linked implementation notes	Component-score construction has separate data and compute requirements.
+PRSmix+	False	True	False	True	True	discrete	related	1.0	15.0	Table S2 row 49; manuscript data and tuning sections; linked implementation notes	Component-score construction has separate data and compute requirements.
+PRSxtra	False	True	False	False	True	discrete	related	90.0	420.0	Table S2 row 50; manuscript data and tuning sections; linked implementation notes	
+shaPRS	False	False	False	False	True	discrete		5.0	30.0	Table S2 row 51; manuscript data and tuning sections; linked implementation notes	Preprocessing only: downstream PRS inputs, tuning and computation are additional.
+MAP-PRS	False	True	False	True	True	discrete		1.0	10.0	Table S2 row 52; manuscript data and tuning sections; linked implementation notes	
+MIXPRS	False	False	False	True	True	discrete		180.0	1440.0	Table S2 row 53; manuscript data and tuning sections; linked implementation notes	Component-score construction has separate data and compute requirements.
+MIXPRS+	False	False	False	True	True	discrete	annotations, clinical	240.0	2160.0	Table S2 row 54; manuscript data and tuning sections; linked implementation notes	Component-score construction has separate data and compute requirements.
+aspPS	False	False	False	True	True	local		1.0	10.0	Table S2 row 55; manuscript data and tuning sections; linked implementation notes	
+casPS	False	False	False	True	True	local		1.0	10.0	Table S2 row 56; manuscript data and tuning sections; linked implementation notes	
+iPGS	True	False	True	False	False	pooled		60.0	480.0	Table S2 row 57; manuscript data and tuning sections; linked implementation notes	Pooled ancestry-diverse fitting is a comparator, not explicit local-ancestry effect estimation.
+iPGS+refit	True	True	True	False	False	pooled		15.0	90.0	Table S2 row 58; manuscript data and tuning sections; linked implementation notes	Pooled ancestry-diverse fitting is a comparator, not explicit local-ancestry effect estimation.
+DendroPRS	True	True	True	False	False	tree	tree	60.0	480.0	Table S2 row 59; manuscript data and tuning sections; linked implementation notes	
+SPLENDID	True	True	True	False	False	continuous		480.0	2880.0	Table S2 row 60; manuscript data and tuning sections; linked implementation notes	
+slaPRS	False	True	False	False	True	local		30.0	180.0	Table S2 row 61; manuscript data and tuning sections; linked implementation notes	
+GAUDI	True	False	False	False	False	local		60.0	2400.0	Table S2 row 62; manuscript data and tuning sections; linked implementation notes	Check two-way versus multiway local-ancestry support before using a three-way admixed cohort.
+SDPR_admix	True	False	False	False	False	local		60.0	2100.0	Table S2 row 63; manuscript data and tuning sections; linked implementation notes	Check two-way versus multiway local-ancestry support before using a three-way admixed cohort.
+HAUDI	True	False	False	False	False	local		15.0	240.0	Table S2 row 64; manuscript data and tuning sections; linked implementation notes	
+Combine-R	True	True	False	False	False	local		1.0	10.0	Table S2 row 65; manuscript data and tuning sections; linked implementation notes	
+Combine-S	True	True	False	False	False	local		1.0	10.0	Table S2 row 66; manuscript data and tuning sections; linked implementation notes	
+DiscoDivas	False	True	False	True	True	continuous		1.0	10.0	Table S2 row 67; manuscript data and tuning sections; linked implementation notes	Ancestry-coordinate references and population-specific pretrained scores must be available and aligned.
+PRS-FHlog	True	False	False	True	False	discrete	family	1.0	10.0	Table S2 row 68; manuscript data and tuning sections; linked implementation notes	A no-separate-tuning label does not remove population-specific target parameter training.
+PRS-FHliab	True	False	False	True	False	discrete	family, prevalence	1.0	15.0	Table S2 row 69; manuscript data and tuning sections; linked implementation notes	A no-separate-tuning label does not remove population-specific target parameter training.
+RICE	True	True	True	False	False	discrete	annotations, rare	90.0	180.0	Table S2 row 70; manuscript data and tuning sections; linked implementation notes	

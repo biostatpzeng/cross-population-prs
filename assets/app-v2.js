@@ -12,14 +12,9 @@
  function setOptions(id,key,fallback=''){const v=params.get(key)||fallback;$(id).value=v;if($(id).value!==v)$(id).value=fallback}
  const nav=$('.nav-toggle');nav?.addEventListener('click',()=>{const open=nav.getAttribute('aria-expanded')!=='true';nav.setAttribute('aria-expanded',String(open));$('#navigation').classList.toggle('open',open)});
  $$('form').forEach(f=>f.addEventListener('submit',e=>e.preventDefault()));
- let theme=storage('local','prs-theme','system');
- function applyTheme(){document.documentElement.dataset.theme=theme==='system'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):theme;document.documentElement.style.colorScheme=document.documentElement.dataset.theme;const t=$('.theme-toggle');if(t){t.title='Color theme: '+theme+' (click to change)';t.setAttribute('aria-label','Color theme: '+theme+'. Change theme');t.textContent=theme==='dark'?'☾':theme==='light'?'☀':'◐'}}
- $('.theme-toggle')?.addEventListener('click',()=>{theme=({system:'dark',dark:'light',light:'system'})[theme]||'system';persist('local','prs-theme',theme);applyTheme()});applyTheme();
- window.__prsThemeListener&&matchMedia('(prefers-color-scheme: dark)').removeEventListener('change',window.__prsThemeListener);
- window.__prsThemeListener=()=>{if(theme==='system')applyTheme()};matchMedia('(prefers-color-scheme: dark)').addEventListener('change',window.__prsThemeListener);
  selected=storage('session','prs-compare',[]).filter(id=>methods.has(id)).slice(0,4);
  if($('#comparison')&&params.has('methods'))selected=params.get('methods').split(',').filter((id,i,a)=>methods.has(id)&&a.indexOf(id)===i).slice(0,4);
- function updateSelection(){persist('session','prs-compare',selected);$$('[data-compare]').forEach(el=>el.checked=selected.includes(el.dataset.compare));$('#compare-tray').hidden=!selected.length||!!$('#comparison');$('#compare-count').textContent=selected.length+' of 4 selected';$('#compare-go').href=base+'compare.html?methods='+selected.map(encodeURIComponent).join(',')}
+ function updateSelection(){persist('session','prs-compare',selected);$$('[data-compare]').forEach(el=>el.checked=selected.includes(el.dataset.compare));$('#compare-tray').hidden=!selected.length||!!$('#comparison');if($('#wizard-compare')) $('#wizard-compare').disabled=!selected.length;$('#compare-count').textContent=selected.length+' of 4 selected';$('#compare-go').href=base+'compare.html?methods='+selected.map(encodeURIComponent).join(',')}
  function bindCompare(){$$('[data-compare]').forEach(el=>{if(el.dataset.bound)return;el.dataset.bound='true';el.addEventListener('change',()=>{if(el.checked&&!selected.includes(el.dataset.compare)){if(selected.length>=4){el.checked=false;$('#compare-message').textContent='Choose at most four methods. Remove a selected method first.';return}selected.push(el.dataset.compare)}else if(!el.checked)selected=selected.filter(id=>id!==el.dataset.compare);$('#compare-message').textContent='';updateSelection()})});updateSelection()}
  $('#compare-clear').addEventListener('click',()=>{selected=[];updateSelection()});bindCompare();
 
@@ -63,13 +58,16 @@
  }
 
  if($('#evidence-search')){
-  const controls=[['#evidence-search','q'],['#evidence-ancestry','ancestry'],['#evidence-metric','metric'],['#evidence-year','year'],['#evidence-method','method']];controls.forEach(([id,key])=>setOptions(id,key));let filtered=[];
+  const controls=[['#evidence-search','q'],['#evidence-ancestry','ancestry'],['#evidence-metric','metric'],['#evidence-year','year'],['#evidence-method','method'],['#evidence-publication','publication'],['#evidence-setting','setting']];controls.forEach(([id,key])=>setOptions(id,key));let filtered=[];
   function filter(){const q=$('#evidence-search').value.trim().toLowerCase(),a=$('#evidence-ancestry').value,metric=$('#evidence-metric').value,year=$('#evidence-year').value,method=$('#evidence-method').value;filtered=[];
-   $$('[data-evidence]').forEach(el=>{const b=data.benchmarks[+el.dataset.evidence],show=(!q||q.split(/\s+/).every(w=>[b.study,b.methods,b.comparators,b.cohort,b.phenotypes,b.metrics,b.findings].join(' ').toLowerCase().includes(w)))&&(!a||b.ancestryTags.includes(a))&&(!metric||b.metricTags.includes(metric))&&(!year||String(b.year)===year)&&(!method||b.methodIds.includes(method));el.hidden=!show;if(show)filtered.push(b)});
+   $$('[data-evidence]').forEach(el=>{const b=data.benchmarks[+el.dataset.evidence];
+    const setting=$('#evidence-setting').value, publication=$('#evidence-publication').value;
+    const ancestry=setting==='cohort'?b.cohortAncestry:setting==='simulation'?b.simulationAncestry:b.ancestryTags;
+    const show=ancestry.length>0 && (!publication || publication===b.publicationType) && (!q||q.split(/\s+/).every(w=>[b.study,b.methods,b.comparators,b.cohort,b.phenotypes,b.metrics,b.findings].join(' ').toLowerCase().includes(w)))&&(!a||ancestry.includes(a))&&(!metric||b.metricTags.includes(metric))&&(!year||String(b.year)===year)&&(!method||b.methodIds.includes(method));el.hidden=!show;if(show)filtered.push(b)});
    $('#evidence-count').textContent=filtered.length+' of 37 studies'+(method?' · Exact method: '+methods.get(method).name:'');$('#evidence-empty').hidden=filtered.length>0;$('#evidence-empty').textContent=metric==='utility'?'No decision-curve or net-benefit metrics are recorded in the Table S4 metric column. This does not establish absence in the original literature.':'No studies match these conditions. Reset filters to inspect the complete snapshot.';
    const p=new URLSearchParams();controls.forEach(([id,key])=>{if($(id).value)p.set(key,$(id).value)});updateURL(p);
   }controls.forEach(([id])=>$(id).addEventListener(id==='#evidence-search'?'input':'change',filter));$('#evidence-reset').onclick=()=>{controls.forEach(([id])=>$(id).value='');filter()};filter();
-  $('#evidence-export').onclick=()=>download('cross-population-prs-filtered-evidence.tsv',engine.delimited([['Year','Study','DOI','Cohort','Traits','Methods','Comparators','Metrics','Findings'],...filtered.map(b=>[b.year,b.study,b.doi,b.cohort,b.phenotypes,b.methods,b.comparators,b.metrics,b.findings])],'\t'),'text/tab-separated-values;charset=utf-8');
+  $('#evidence-export').onclick=()=>download('cross-population-prs-filtered-evidence.tsv',engine.delimited([['Year','Study','DOI','Cohort','Traits','Methods','Comparators','Metrics','Findings','Observed cohort ancestry','Simulation ancestry','Publication type','Reviewed methods named in findings'],...filtered.map(b=>[b.year,b.study,b.doi,b.cohort,b.phenotypes,b.methods,b.comparators,b.metrics,b.findings,b.cohortAncestry.join(', '),b.simulationAncestry.join(', '),b.publicationType,b.summaryMethodIds.map(id=>methods.get(id).name).join(', ')])],'\t'),'text/tab-separated-values;charset=utf-8');
  }
  if($('#literature-search')){
   const lib=new Map(data.library.map(r=>[r.doi,r])),controls=[['#literature-search','q'],['#literature-category','category'],['#literature-year','year']];controls.forEach(([id,key])=>setOptions(id,key));
@@ -77,21 +75,41 @@
  }
 
  if($('#wizard-form')){
-  const defaults={data:'summary',tuning:false,sourceIndividual:false,weights:true,ancestry:'discrete',ancestries:'two',resources:[],sample:'unspecified',sharing:'unspecified',ld:'matched',budget:'any',language:'',order:'practical'};
-  const ids={data:'wizard-data',tuning:'wizard-tuning',sourceIndividual:'wizard-source',weights:'wizard-weights',ancestry:'wizard-ancestry',ancestries:'wizard-ancestries',sample:'wizard-sample',sharing:'wizard-sharing',ld:'wizard-ld',budget:'wizard-budget',language:'wizard-language',order:'wizard-order'};let state={...defaults},result;
+  const defaults={data:'summary',tuning:false,sourceIndividual:false,weights:false,gwas:'unknown',panel:'unknown',ancestry:'discrete',ancestries:'two',resources:[],sample:'unspecified',sharing:'unspecified',ld:'matched',budget:'any',language:'',order:'practical'};
+  const ids={data:'wizard-data',tuning:'wizard-tuning',sourceIndividual:'wizard-source',weights:'wizard-weights',gwas:'wizard-gwas',panel:'wizard-panel',ancestry:'wizard-ancestry',ancestries:'wizard-ancestries',sample:'wizard-sample',sharing:'wizard-sharing',ld:'wizard-ld',budget:'wizard-budget',language:'wizard-language',order:'wizard-order'};let state={...defaults},result;
   function read(){const s={};for(const [k,id]of Object.entries(ids)){const el=$('#'+id);s[k]=el.type==='checkbox'?el.checked:el.value}s.resources=$$('[name="wizard-resource"]:checked').map(e=>e.value);return s}
   function write(s){for(const [k,id]of Object.entries(ids)){const el=$('#'+id);if(el.type==='checkbox')el.checked=!!s[k];else{el.value=s[k]??defaults[k];if(!el.value&&defaults[k])el.value=defaults[k]}}$$('[name="wizard-resource"]').forEach(el=>el.checked=(s.resources||[]).includes(el.value))}
   for(const k of Object.keys(ids)){const v=params.get('w_'+k);if(v!==null)state[k]=typeof defaults[k]==='boolean'?v==='1':v}if(params.has('w_resources'))state.resources=params.get('w_resources').split(',').filter(k=>k in data.resources);write(state);
+  function studyGuidance(eligible, state) {
+   const groups = [];
+   function add(label, names) {
+    const matches = eligible.filter(row => names.includes(row.method.name));
+    if (matches.length) groups.push('<li>' + label + ' · ' + matches.map(({method}) =>
+     '<a href="methods/' + method.id + '.html">' + esc(method.name) + '</a>').join(', ') + '</li>');
+   }
+   if (state.ancestry === 'local') {
+    add('Local-ancestry models in the admixed-cohort example', ['HAUDI','Combine-R','Combine-S','slaPRS','SDPR_admix','GAUDI']);
+    add('Continuous or pooled comparators', ['SPLENDID','iPGS']);
+   } else {
+    if (state.budget === 'minutes' || state.sample === 'small' || state.sharing === 'shared')
+     add('Transfer approaches to compare with limited resources or a small target sample', ['TL-Multi','PTL-PRS','TL-GDES','BridgePRS']);
+    if (state.resources.includes('annotations') && state.ld === 'mismatch')
+     add('Annotation-informed approaches for divergent LD patterns', ['SBayesRC','PolyPred','PolyPred-S','PolyPred-P','PRISM']);
+    if (state.budget !== 'minutes' || state.sample === 'adequate' || state.sharing === 'uncertain')
+     add('Joint or ensemble models to benchmark when resources permit', ['PRS-CSx','PRS-CSx-auto','JointPRS-auto','MIXPRS','CT-SLEB','PROSPER']);
+   }
+   return groups.length ? '<h3>Comparisons suggested by Figure 2</h3><ul>' + groups.join('') + '</ul>' : '';
+  }
   function card(row){const m=row.method;return '<article class="wizard-candidate" data-candidate="'+m.id+'"><div class="method-titleline"><a href="methods/'+m.id+'.html">'+esc(m.name)+'</a>'+(m.preprint?'<span class="tag preprint">Preprint</span>':'')+'</div><p>'+esc(m.idea)+'</p><h4>Why it passes</h4><ul>'+row.reasons.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+(row.conditional.length?'<div class="candidate-caution">'+row.conditional.map(esc).join('<br>')+'</div>':'')+(row.warnings.length?'<details><summary>Assumptions & cautions ('+row.warnings.length+')</summary><ul>'+row.warnings.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></details>':'')+'<p class="small">'+esc(m.runtimeEstimate)+'<br>'+esc(m.languages.join(', ')||'Language not recorded')+' · Code: '+esc(m.softwareAvailability)+'</p><label class="compare-checkbox"><input type="checkbox" data-compare="'+m.id+'"><span>Add to comparison</span></label></article>'}
   function update(){state=read();$('#training-tuning-control').hidden=state.data!=='training';$('#wizard-ancestries').closest('label').hidden=state.ancestry!=='local';result=engine.select(data.methods,state);
    $('#wizard-summary').innerHTML='<strong>'+result.eligible.length+' eligible</strong><span>'+result.conditional.length+' conditional</span><span>'+result.excluded.length+' excluded</span>'+(state.ld==='mismatch'?'<p class="candidate-caution">LD compatibility is unresolved. Eligibility does not imply readiness to run or valid transfer.</p>':'');
    $('#wizard-results').innerHTML=result.eligible.map(card).join('')||'<p class="empty-state">No method passes these gates. Review the exclusions or change available resources.</p>';$('#wizard-conditional').hidden=!result.conditional.length;$('#wizard-conditional-list').innerHTML=result.conditional.map(card).join('');
    $('#wizard-excluded-title').textContent=result.excluded.length+' excluded methods: inspect the reasons';$('#wizard-excluded').innerHTML=result.excluded.map(r=>'<div class="exclusion-row"><a href="methods/'+r.method.id+'.html">'+esc(r.method.name)+'</a><ul>'+r.excluded.map(x=>'<li>'+esc(x.replace(/Missing additional resource: (\w+)\./,(_,k)=>'Missing resource: '+(data.resources[k]||k)+'.'))+'</li>').join('')+'</ul></div>').join('');
-   $('#wizard-compare').disabled=!result.eligible.length;bindCompare();const p=new URLSearchParams();for(const [k,v]of Object.entries(state)){if(k==='resources'){if(v.length)p.set('w_resources',v.join(','))}else if(v!==defaults[k])p.set('w_'+k,typeof v==='boolean'?(v?'1':'0'):v)}updateURL(p);
+   $('#study-guidance').innerHTML=studyGuidance(result.eligible,state);bindCompare();const p=new URLSearchParams();for(const [k,v]of Object.entries(state)){if(k==='resources'){if(v.length)p.set('w_resources',v.join(','))}else if(v!==defaults[k])p.set('w_'+k,typeof v==='boolean'?(v?'1':'0'):v)}updateURL(p);
   }
-  $('#wizard-form').addEventListener('change',update);$('#wizard-reset').onclick=()=>{write(defaults);update()};$('#wizard-compare').onclick=()=>{const ids=result.eligible.slice(0,4).map(r=>r.method.id);selected=ids;updateSelection();const a=document.createElement('a');a.href='compare.html?methods='+ids.join(',');document.body.appendChild(a);a.click();a.remove()};
+  $('#wizard-form').addEventListener('change',update);$('#wizard-reset').onclick=()=>{write(defaults);update()};$('#wizard-compare').onclick=()=>{const ids=selected;const a=document.createElement('a');a.href='compare.html?methods='+ids.join(',');document.body.appendChild(a);a.click();a.remove()};
   $('#wizard-export').onclick=()=>download('cross-population-prs-selection-report.md','# Cross-population PRS selection report\n\nReview snapshot: '+data.cutoff+'\nWebsite: '+data.reviewCitation.url+'\n\n## Conditions\n'+Object.entries(state).map(([k,v])=>'- '+k+': '+(Array.isArray(v)?v.map(x=>data.resources[x]).join('; '):v)).join('\n')+'\n\n## Eligible methods (display order, not accuracy ranking)\n'+result.eligible.map(r=>'### '+r.method.name+'\n'+r.reasons.map(x=>'- '+x).join('\n')+'\n'+r.warnings.map(x=>'- Caution: '+x).join('\n')+'\nSource: https://doi.org/'+r.method.doi).join('\n\n')+'\n\n## Conditional\n'+result.conditional.map(r=>'- '+r.method.name+': '+r.conditional.join('; ')).join('\n')+'\n\n## Excluded\n'+result.excluded.map(r=>'- '+r.method.name+': '+r.excluded.join('; ')).join('\n'));
-  const cases={eas:{...defaults,budget:'minutes'},afr:{...defaults,data:'tuning',sourceIndividual:false,resources:['annotations'],sample:'small',ld:'mismatch',sharing:'uncertain'},admixed:{...defaults,data:'training',tuning:true,sourceIndividual:true,ancestry:'local',ancestries:'multi',budget:'hours'}};
+  const cases={eas:{...defaults,gwas:'yes',panel:'yes',budget:'minutes'},afr:{...defaults,gwas:'yes',panel:'yes',data:'tuning',sourceIndividual:false,resources:['annotations'],sample:'small',ld:'mismatch',sharing:'uncertain'},admixed:{...defaults,data:'training',tuning:true,sourceIndividual:true,ancestry:'local',ancestries:'multi',budget:'hours'}};
   $$('[data-load-case]').forEach(b=>b.onclick=()=>{write(cases[b.dataset.loadCase]);update();$('#wizard').scrollIntoView({behavior:'smooth'});$('#wizard-data').focus({preventScroll:true})});const tabs=$$('[data-case-tab]');function showCase(id,focus=false){tabs.forEach(t=>{const yes=t.dataset.caseTab===id;t.setAttribute('aria-selected',String(yes));t.tabIndex=yes?0:-1;$('#case-'+t.dataset.caseTab).hidden=!yes;if(yes&&focus)t.focus()})}tabs.forEach((t,i)=>{t.onclick=()=>showCase(t.dataset.caseTab);t.onkeydown=e=>{if(['ArrowRight','ArrowLeft','Home','End'].includes(e.key)){e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;showCase(tabs[n].dataset.caseTab,true)}}});update();
  }
 

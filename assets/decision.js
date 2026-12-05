@@ -3,6 +3,20 @@
 function assess(method,state){
  const e=method.eligibility,excluded=[],conditional=[],reasons=[],warnings=[...e.warnings];
  const train=state.data==='training',tune=state.data==='tuning'||(train&&state.tuning===true);
+ // Alternative individual-level routes can meet some Table S2 requirements.
+ const targetUsesSummary = method.targetData.includes('GWAS summary statistics');
+ const individualAlternative = method.targetData.startsWith('Individual-level genotype and phenotype data or') && train;
+ const needsTargetSummary = targetUsesSummary && !individualAlternative;
+ const needsPanel = !individualAlternative && (method.targetData.includes('LD reference panel') ||
+   (method.sourceData.includes('LD reference panel') && !(method.sourceData.startsWith('Individual-level genotype and phenotype data or') && state.sourceIndividual)));
+ for (const [required, availability, label] of [
+  [needsTargetSummary, state.gwas, 'target-population GWAS summary statistics'],
+  [needsPanel, state.panel, 'an ancestry-matched LD reference panel']
+ ]) {
+  if (!required) continue;
+  if (availability === 'unknown') conditional.push('Confirm availability of ' + label + '.');
+  if (availability === 'no') excluded.push('The reviewed route requires ' + label + '.');
+ }
  if(e.targetTraining&&!train)excluded.push('Requires a target model-training cohort; a tuning-only cohort cannot substitute.');
  if(e.targetTuning&&!tune)excluded.push('Requires target tuning / model-selection data.');
  if(e.sourceIndividual&&!state.sourceIndividual&&!(train&&['pooled','continuous','tree'].includes(e.ancestry)))excluded.push('Requires source or pooled individual-level training data.');

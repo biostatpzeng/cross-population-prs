@@ -32,4 +32,11 @@ ok(!D.benchmarks.some(b=>b.cohort.includes('non-EUR')&&b.ancestryTags.includes('
 ok(E.bib([by['prs-csx'],by['prs-csx-auto']]).match(/@article/g).length===1,'BibTeX deduplicates source paper');
 ok(E.delimited([['=1+1','a,b','a"b']],',').includes("'=1+1"),'Export formula-injection protection');
 ok(E.markdown([['a|b'],['x\ny']]).includes('a\\|b')&&E.markdown([['a'],['x\ny']]).includes('x<br>y'),'Markdown cells escaped');
+for (const [gwas, panel, expected] of [
+ ['unknown','yes','conditional'], ['no','yes','excluded'], ['yes','no','excluded'], ['yes','yes','eligible']
+]) ok(E.assess(by['prs-csx-auto'], {...base,gwas,panel}).status===expected,'Target GWAS and LD requirements');
+ok(D.coverage.metrics.association===15,'Table S4 association metrics');
+ok(D.benchmarks.filter(b=>b.publicationType==='preprint').length===5,'Preprint filter');
+ok(!D.benchmarks[0].cohortAncestry.includes('AFR') && D.benchmarks[0].simulationAncestry.includes('AFR'),'Vietnam observed and simulated ancestry');
+ok(!D.benchmarks[0].summaryMethodIds.length,'Vietnam summary reports comparator results');
 console.log(JSON.stringify({passed:checks,scenarioCombinations:384,methods:68,exactCovered:covered}));

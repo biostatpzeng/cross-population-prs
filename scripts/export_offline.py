@@ -3,7 +3,7 @@ from pathlib import Path
 from lxml import html, etree
 from PIL import Image
 from urllib.parse import urlsplit, unquote
-import argparse, base64, concurrent.futures, hashlib, io, json, re, urllib.request
+import argparse, base64, hashlib, io, json, re
 
 SITE = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
@@ -14,21 +14,6 @@ def js(value): return json.dumps(value, ensure_ascii=False, separators=(',', ':'
 def serial(el): return etree.tostring(el, method='html', encoding='unicode', with_tail=False)
 mime = {'.webp':'image/webp', '.png':'image/png', '.svg':'image/svg+xml', '.json':'application/json', '.tsv':'text/tab-separated-values;charset=utf-8', '.bib':'application/x-bibtex', '.txt':'text/plain;charset=utf-8'}
 css = (SITE/'assets/site.css').read_text(encoding='utf8') + '\n' + (SITE/'assets/upgrade.css').read_text(encoding='utf8')
-cache = SITE/'.cache/offline-fonts.css'
-if cache.exists():
-    fontcss = cache.read_text(encoding='utf8')
-else:
-    font_url = re.search(r"@import url\('([^']+)'\);", css).group(1)
-    request = urllib.request.Request(font_url, headers={'User-Agent':'Mozilla/5.0 AppleWebKit/537.36 Chrome/130.0.0.0 Safari/537.36'})
-    with urllib.request.urlopen(request, timeout=30) as r: raw = r.read().decode('utf8')
-    fontcss = '\n'.join(re.findall(r'/\* latin \*/\s*(@font-face\s*\{.*?\})',raw,re.S))
-    if not fontcss: raise RuntimeError('No self-contained font definitions found')
-    def fetch(url):
-        with urllib.request.urlopen(url, timeout=30) as r: return url, 'data:font/woff2;base64,'+encoded(r.read())
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        for url, data in pool.map(fetch, set(re.findall(r'url\((https[^)]+)\)',fontcss))): fontcss=fontcss.replace(url,data)
-    cache.parent.mkdir(exist_ok=True); cache.write_text(fontcss, encoding='utf8')
-css = re.sub(r'@import[^;]+;',lambda _:fontcss,css,count=1)
 pages, assets, shared, aliases = {}, {}, {}, {}
 catalog = json.loads((SITE/'data/catalog.json').read_text(encoding='utf8'))
 def register(path):

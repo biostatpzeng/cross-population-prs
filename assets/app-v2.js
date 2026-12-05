@@ -67,6 +67,12 @@
    $('#evidence-count').textContent=filtered.length+' of 37 studies'+(method?' · Exact method: '+methods.get(method).name:'');$('#evidence-empty').hidden=filtered.length>0;$('#evidence-empty').textContent=metric==='utility'?'No decision-curve or net-benefit metrics are recorded in the Table S4 metric column. This does not establish absence in the original literature.':'No studies match these conditions. Reset filters to inspect the complete snapshot.';
    const p=new URLSearchParams();controls.forEach(([id,key])=>{if($(id).value)p.set(key,$(id).value)});updateURL(p);
   }controls.forEach(([id])=>$(id).addEventListener(id==='#evidence-search'?'input':'change',filter));$('#evidence-reset').onclick=()=>{controls.forEach(([id])=>$(id).value='');filter()};filter();
+  function openLinkedStudy() {
+   const study = document.getElementById(location.hash.slice(1));
+   if (study?.matches('details[data-evidence]') && !study.hidden) study.open = true;
+  }
+  openLinkedStudy();
+  window.addEventListener('hashchange', openLinkedStudy);
   $('#evidence-export').onclick=()=>download('cross-population-prs-filtered-evidence.tsv',engine.delimited([['Year','Study','DOI','Cohort','Traits','Methods','Comparators','Metrics','Findings','Observed cohort ancestry','Simulation ancestry','Publication type','Reviewed methods named in findings'],...filtered.map(b=>[b.year,b.study,b.doi,b.cohort,b.phenotypes,b.methods,b.comparators,b.metrics,b.findings,b.cohortAncestry.join(', '),b.simulationAncestry.join(', '),b.publicationType,b.summaryMethodIds.map(id=>methods.get(id).name).join(', ')])],'\t'),'text/tab-separated-values;charset=utf-8');
  }
  if($('#literature-search')){

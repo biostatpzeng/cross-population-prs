@@ -41,7 +41,7 @@ PolyPred-P+	False	True	False	False	True	discrete	annotations	600.0	1200.0	Table 
 PTRS	False	True	True	False	False	discrete	eqtl	60.0	360.0	Table S2 row 42; manuscript data and tuning sections; linked implementation notes	
 TITR	False	True	False	False	True	discrete	annotations	60.0	300.0	Table S2 row 43; manuscript data and tuning sections; linked implementation notes	
 HFS+LDAK	False	True	False	False	True	discrete	annotations, haplotypes	240.0	1440.0	Table S2 row 44; manuscript data and tuning sections; linked implementation notes	
-SBayesRC	False	False	False	False	True	discrete	annotations	30.0	120.0	Table S2 row 45; manuscript data and tuning sections; linked implementation notes	The original model also supports source-trained transfer without target GWAS; this guide follows the multi-population input scenario in Table S2.
+SBayesRC	False	False	False	False	True	discrete	annotations	30.0	120.0	Table S2 row 45; manuscript data and tuning sections; linked implementation notes	The original model also supports source-trained transfer without target GWAS. This guide screens the multi-population input route.
 PRISM	False	True	False	False	True	discrete	annotations	60.0	480.0	Table S2 row 46; manuscript data and tuning sections; linked implementation notes	
 PUMAS-ensemble	False	False	False	True	True	discrete		60.0	480.0	Table S2 row 47; manuscript data and tuning sections; linked implementation notes	Component-score construction has separate data and compute requirements.
 PRSmix	False	True	False	True	True	discrete		1.0	10.0	Table S2 row 48; manuscript data and tuning sections; linked implementation notes	Component-score construction has separate data and compute requirements.

@@ -2913,7 +2913,7 @@
       "idea": "Extends SSL by incorporating auxiliary-population GWAS effects and combining scores across parameter settings",
       "sourceData": "GWAS summary statistics",
       "targetData": "GWAS summary statistics and LD reference panel plus individual-level genotype and phenotype data",
-      "tuning": "Required for candidate selection and ensemble fitting (original preprint; corrected from Table S2)",
+      "tuning": "Required for candidate selection and ensemble fitting (as described in the original preprint)",
       "additional": "None",
       "strategy": "Source-to-target adaptation",
       "variants": "Genome-wide common variants",
@@ -4549,7 +4549,7 @@
           "annotations"
         ],
         "warnings": [
-          "The original model also supports source-trained transfer without target GWAS; this guide follows the multi-population input scenario in Table S2."
+          "The original model also supports source-trained transfer without target GWAS. This guide screens the multi-population input route."
         ],
         "source": "Table S2 row 45; manuscript data and tuning sections; linked implementation notes",
         "assumption": "Screening tags describe the reviewed route, not every software variant. Training and tuning are distinct."

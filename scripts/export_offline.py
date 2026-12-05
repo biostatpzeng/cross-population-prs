@@ -13,8 +13,7 @@ def encoded(data): return base64.b64encode(data).decode('ascii')
 def js(value): return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', '\u003c').replace('\u2028', '\u2028').replace('\u2029', '\u2029')
 def serial(el): return etree.tostring(el, method='html', encoding='unicode', with_tail=False)
 mime = {'.webp':'image/webp', '.png':'image/png', '.svg':'image/svg+xml', '.json':'application/json', '.tsv':'text/tab-separated-values;charset=utf-8', '.bib':'application/x-bibtex', '.txt':'text/plain;charset=utf-8'}
-css = '\n'.join((SITE / 'assets' / filename).read_text(encoding='utf8')
-                for filename in ('site.css', 'upgrade.css', 'sidebar.css'))
+css = (SITE/'assets/site.css').read_text(encoding='utf8') + '\n' + (SITE/'assets/upgrade.css').read_text(encoding='utf8')
 pages, assets, shared, aliases = {}, {}, {}, {}
 catalog = json.loads((SITE/'data/catalog.json').read_text(encoding='utf8'))
 def register(path):

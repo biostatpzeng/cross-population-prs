@@ -205,9 +205,9 @@
       "doi": "10.1016/j.ajhg.2017.06.015",
       "cohort": "WHI-SHARe (AFR)",
       "phenotypes": "3 lipid traits (LDL cholesterol, HDL cholesterol, triglycerides)",
-      "comparators": "Single-component GCTA BLUP, fixed-effect score using target-population index SNPs",
+      "comparators": "Standard linear mixed model (LMM), fixed-effect score using target-population index SNPs",
       "metrics": "Pearson r",
-      "findings": "XP-BLUP achieved Pearson r of 0.18, 0.22 and 0.17 for LDL cholesterol, HDL cholesterol and triglycerides, versus 0.095, 0.086 and 0.078 for single-component BLUP.",
+      "findings": "Among African American WHI-SHARe test participants, XP-BLUP had Pearson correlations of 0.18 for LDL cholesterol, 0.22 for HDL cholesterol and 0.17 for triglycerides, compared with 0.095, 0.086 and 0.078 for the standard linear mixed model (LMM).",
       "preprint": false,
       "sourceRow": 5,
       "language": "",
@@ -469,7 +469,7 @@
       "phenotypes": "Height and BMI",
       "comparators": "XPA, GCTA-BLUP, GCTA-bvBLUP, LASSO, XP-BLUP",
       "metrics": "R²",
-      "findings": "Compared with XPA, XPA+ increased height R² from 0.1892 to 0.1972. BMI R² was 0.0601 versus 0.0606. The top-1% height contrast increased from 8.04 to 8.27 cm).",
+      "findings": "Compared with XPA, XPA+ increased height R² from 0.1892 to 0.1972. BMI R² was 0.0601 versus 0.0606. The top-1% height contrast increased from 8.04 to 8.27 cm.",
       "preprint": false,
       "sourceRow": 8,
       "language": "C++",
@@ -2466,7 +2466,7 @@
       "phenotypes": "Simulated outcomes and South Asian disease risk",
       "comparators": "Target-only baseline, lassosum2, TL-Multi, PRS-CSx, PROSPER",
       "metrics": "R²",
-      "findings": "The study evaluated transfer from multiple auxiliary populations in simulations and a preliminary South Asian application.",
+      "findings": "In simulations, MPP-PRS+ improved South Asian prediction by 38% on average versus leading methods including SBayesRC-Multi and PROSPER. Across 16 UK Biobank quantitative and binary traits, it was within 5% of SBayesRC-Multi on 3 traits, higher on 7 and lower on 4 lipid traits; neither method meaningfully predicted the other 2.",
       "preprint": true,
       "sourceRow": 27,
       "language": "Jupyter Notebook",
@@ -2931,7 +2931,7 @@
       "phenotypes": "32 quantitative traits in Dongfeng–Tongji",
       "comparators": "SSL (target-only or EUR-only), PRS-CSx, CT-SLEB, PROSPER",
       "metrics": "R²",
-      "findings": "In Dongfeng–Tongji, pSSL ranked first for 71.9% of evaluated traits and improved mean R² by 12.3% relative to PRS-CSx.",
+      "findings": "In cross-ancestry prediction in the Dongfeng–Tongji cohort, pSSL ranked first for 71.9% of evaluated traits and yielded an average R² gain of 12.3% over PRS-CSx. The study also reports that SSL and pSSL reduced runtime to less than one-third of conventional Bayesian approaches.",
       "preprint": true,
       "sourceRow": 32,
       "language": "",
@@ -4692,7 +4692,7 @@
       "phenotypes": "Multiple quantitative and binary traits",
       "comparators": "Single-method scores (including lassosum, PRS-CS and LDpred2), individual-level ensemble",
       "metrics": "R²",
-      "findings": "PUMAS-ensemble was evaluated against single-score baselines within and across ancestries.",
+      "findings": "Recalculation of the published Figure 3 source data across 16 UK Biobank traits found PUMAS-EN above the best listed single-PRS result for all 16 traits, with relative R² gains of 0.2%–3.7%. PUMAS-SL was above the best listed single-score result for 13 of 16 traits.",
       "preprint": false,
       "sourceRow": 47,
       "language": "R",
@@ -5952,7 +5952,7 @@
       "phenotypes": "9 continuous traits",
       "comparators": "PRS-CSx, CT-SLEB, PROSPER, iPGS+refit",
       "metrics": "Partial R²",
-      "findings": "In UK Biobank, prediction differences varied across traits in the 7,706-person admixed evaluation.",
+      "findings": "Among the 7,706 UK Biobank participants with ancestry-prediction probability below 90%, SPLENDID had higher partial R² than PRS-CSx for all nine traits. The bootstrap 95% confidence intervals excluded zero for 8/9 traits versus CT-SLEB, 9/9 versus PROSPER and 7/9 versus iPGS + refit. For height, relative gains were 95.6%, 33.9% and 46.1% versus PRS-CSx, CT-SLEB and PROSPER; the 0.4% difference versus iPGS + refit was compatible with no difference.",
       "preprint": false,
       "sourceRow": 60,
       "language": "R",
@@ -8357,3084 +8357,592 @@
   ],
   "library": [
     {
-      "year": 2015,
-      "title": "Explicit Modeling of Ancestry Improves Polygenic Risk Scores and BLUP Prediction.",
-      "journal": "Genet Epidemiol",
-      "doi": "10.1002/gepi.21906",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2017,
-      "title": "Leveraging Multi-ethnic Evidence for Risk Assessment of Quantitative Traits in Minority Populations.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2017.06.015",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2017,
-      "title": "Multiethnic polygenic risk scores improve risk prediction in diverse populations.",
-      "journal": "Genet Epidemiol",
-      "doi": "10.1002/gepi.22083",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2020,
-      "title": "Ancestry deconvolution and partial polygenic score can improve susceptibility predictions in recently admixed individuals",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-020-15464-w",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2020,
-      "title": "Improving the trans-ancestry portability of polygenic risk scores by prioritizing variants in predicted cell-type-specific regulatory elements.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-020-00740-8",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2021,
-      "title": "A unified framework for cross-population trait prediction by leveraging the genetic correlation of polygenic traits.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2021.03.002",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2021,
-      "title": "PUMAS: fine-tuning polygenic risk scores with GWAS summary statistics.",
-      "journal": "Genome Biol",
-      "doi": "10.1186/s13059-021-02479-9",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2022,
-      "title": "Improving polygenic prediction in ancestrally diverse populations.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-022-01054-7",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2022,
-      "title": "Incorporating family history of disease improves polygenic risk scores in diverse populations.",
-      "journal": "Cell Genom",
-      "doi": "10.1016/j.xgen.2022.100152",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2022,
-      "title": "Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-022-01036-9",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2022,
-      "title": "Multiethnic polygenic risk prediction in diverse populations through transfer learning.",
-      "journal": "Front Genet",
-      "doi": "10.3389/fgene.2022.906965",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2022,
-      "title": "Polygenic transcriptome risk scores (PTRS) can improve portability of polygenic risk scores across ancestries.",
-      "journal": "Genome Biol",
-      "doi": "10.1186/s13059-021-02591-w",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2022,
-      "title": "The construction of cross-population polygenic risk scores using transfer learning.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2022.09.010",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2022,
-      "title": "XPXP: improving polygenic prediction by cross-population and cross-phenotype analysis.",
-      "journal": "Bioinformatics",
-      "doi": "10.1093/bioinformatics/btac029",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2023,
-      "title": "A new method for multiancestry polygenic prediction improves performance across diverse populations.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-023-01501-z",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2023,
-      "title": "Power of inclusion: Enhancing polygenic prediction with admixed individuals",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2023.09.013",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2023,
-      "title": "Quantifying portable genetic effects and improving cross-ancestry genetic prediction with GWAS summary statistics.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-023-36544-7",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2023,
-      "title": "SDPRX: A statistical method for cross-population prediction of complex traits.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2022.11.007",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "A Stacking Framework for Polygenic Risk Prediction in Admixed Individuals",
-      "journal": "medRxiv",
-      "doi": "10.1101/2024.01.31.24302103",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "An ensemble penalized regression method for multi-ancestry polygenic risk prediction.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-024-47357-7",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "BridgePRS leverages shared genetic effects across ancestries to increase polygenic risk score portability.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-023-01583-9",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "Enhancing portability of trans-ancestral polygenic risk scores through tissue-specific functional genomic data integration.",
-      "journal": "PLoS Genet",
-      "doi": "10.1371/journal.pgen.1011356",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "Haplotype function score improves biological interpretation and cross-ancestry polygenic prediction of human complex traits.",
-      "journal": "Elife",
-      "doi": "10.7554/elife.92574",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "Improving polygenic risk prediction in admixed populations by explicitly modeling ancestral-differential effects via GAUDI.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-024-45135-z",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "Integrative polygenic risk score improves the prediction accuracy of complex traits and diseases.",
-      "journal": "Cell Genom",
-      "doi": "10.1016/j.xgen.2024.100523",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "Leveraging functional genomic annotations and genome coverage to improve polygenic prediction of complex traits within and between ancestries.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-024-01704-y",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "Multi-ancestry polygenic risk scores using phylogenetic regularization.",
-      "journal": "bioRxiv",
-      "doi": "10.1101/2024.02.14.580313",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "MultiPopPred: A Trans-Ethnic Disease Risk Prediction Method, and its Application to the South Asian Population",
-      "journal": "bioRxiv",
-      "doi": "10.1101/2024.11.26.625410",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "MUSSEL: Enhanced Bayesian polygenic risk prediction leveraging information across multiple ancestry groups.",
-      "journal": "Cell Genom",
-      "doi": "10.1016/j.xgen.2024.100539",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2024,
-      "title": "shaPRS: Leveraging shared genetic effects across traits or ancestries improves accuracy of polygenic scores.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2024.04.009",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2025,
-      "title": "JointPRS: A data-adaptive framework for multi-population genetic risk prediction incorporating genetic correlation.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-025-59243-x",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2025,
-      "title": "Leveraging local ancestry and cross-ancestry genetic architecture to improve genetic prediction of complex traits in admixed populations.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2025.06.010",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2025,
-      "title": "MAP-PRS: Multi-Ancestry Portfolio-Based Polygenic Risk Scores.",
-      "journal": "bioRxiv",
-      "doi": "10.1101/2025.10.15.682516",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic prediction for underrepresented populations through transfer learning by utilizing genetic similarity shared with European populations.",
-      "journal": "Brief Bioinform",
-      "doi": "10.1093/bib/bbaf048",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2025,
-      "title": "PRISM: ancestry-aware integration of tissue-specific genomic annotations enhances the transferability of polygenic scores.",
-      "journal": "bioRxiv",
-      "doi": "10.1101/2025.11.13.688144",
-      "category": "Seed publications"
-    },
-    {
-      "year": 2025,
-      "title": "PTL-PRS: an R package for transfer learning of polygenic risk scores with pseudovalidation.",
-      "journal": "Bioinformatics",
-      "doi": "10.1093/bioinformatics/btaf540",
-      "category": "Seed publications"
-    },
-    {
       "year": 2026,
       "title": "An efficient LASSO framework for admixture-aware polygenic scores.",
       "journal": "HGG Adv",
       "doi": "10.1016/j.xhgg.2026.100628",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "Biobank-Scale Polygenic Prediction in Admixed Populations Using Local Ancestry via the Group Lasso.",
       "journal": "bioRxiv",
       "doi": "10.64898/2026.03.14.711808",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "DiscoDivas: Leveraging genetic-ancestry continuum information to interpolate PRS for admixed populations.",
       "journal": "Am J Hum Genet",
       "doi": "10.1016/j.ajhg.2026.05.006",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "Improving polygenic score prediction for underrepresented groups through transfer learning.",
       "journal": "Nat Commun",
       "doi": "10.1038/s41467-026-68696-7",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "Integrating common and rare variants improves polygenic risk prediction across diverse populations.",
       "journal": "Nat Commun",
       "doi": "10.1038/s41467-026-72185-2",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "MIXPRS enables multi-population and multi-method polygenic risk scores using summary statistics.",
       "journal": "Nat Genet",
       "doi": "10.1038/s41588-026-02637-4",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "Multi-trait and multi-ancestry genetic analysis of comorbid lung diseases and traits improves genetic discovery and polygenic risk prediction",
       "journal": "Nat Genet",
       "doi": "10.1038/s41588-025-02470-1",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "PRANA: A Deep Learning Method for Adapting Polygenic Risk Scores to Diverse Ethnic Groups",
       "journal": "medRxiv",
       "doi": "10.64898/2026.07.12.26357860",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "Regularized ensemble polygenic risk prediction with GWAS summary statistics",
       "journal": "Nat Genet",
       "doi": "10.1038/s41588-026-02844-z",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "S4-multi: Enhancing polygenic score prediction in ancestrally diverse populations.",
       "journal": "HGG Adv",
       "doi": "10.1016/j.xhgg.2025.100551",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "Scalable penalized regression boosts accuracy and computational efficiency for single- and cross-ancestry polygenic prediction",
       "journal": "Res Sq",
       "doi": "10.21203/rs.3.rs-10235713/v1",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "SPLENDID incorporates continuous genetic ancestry in biobank-scale data to improve polygenic risk prediction across diverse populations.",
       "journal": "Nat Methods",
       "doi": "10.1038/s41592-026-03235-2",
-      "category": "Seed publications"
+      "category": "Original method papers"
     },
     {
-      "year": 2022,
-      "title": "Assessing polygenic risk score models for applications in populations with under-represented genomics data: an example of Vietnam.",
-      "journal": "Brief Bioinform",
-      "doi": "10.1093/bib/bbac459",
-      "category": "Benchmarking and method comparisons"
+      "year": 2025,
+      "title": "JointPRS: A data-adaptive framework for multi-population genetic risk prediction incorporating genetic correlation.",
+      "journal": "Nat Commun",
+      "doi": "10.1038/s41467-025-59243-x",
+      "category": "Original method papers"
     },
     {
-      "year": 2022,
-      "title": "Polygenic risk scores for prediction of breast cancer risk in Asian populations.",
-      "journal": "Genet Med",
-      "doi": "10.1016/j.gim.2021.11.008",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2023,
-      "title": "Comparing Pruning and Thresholding with Continuous Shrinkage Polygenic Score Methods in a Large Sample of Ancestrally Diverse Adolescents from the ABCD Study®.",
-      "journal": "Behav Genet",
-      "doi": "10.1007/s10519-023-10139-w",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2023,
-      "title": "Evaluating approaches for constructing polygenic risk scores for prostate cancer in men of African and European ancestry.",
+      "year": 2025,
+      "title": "Leveraging local ancestry and cross-ancestry genetic architecture to improve genetic prediction of complex traits in admixed populations.",
       "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2023.05.010",
-      "category": "Benchmarking and method comparisons"
+      "doi": "10.1016/j.ajhg.2025.06.010",
+      "category": "Original method papers"
     },
     {
-      "year": 2023,
-      "title": "Evaluating the use of blood pressure polygenic risk scores across race/ethnic background groups.",
+      "year": 2025,
+      "title": "MAP-PRS: Multi-Ancestry Portfolio-Based Polygenic Risk Scores.",
+      "journal": "bioRxiv",
+      "doi": "10.1101/2025.10.15.682516",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2025,
+      "title": "Polygenic prediction for underrepresented populations through transfer learning by utilizing genetic similarity shared with European populations.",
+      "journal": "Brief Bioinform",
+      "doi": "10.1093/bib/bbaf048",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2025,
+      "title": "PRISM: ancestry-aware integration of tissue-specific genomic annotations enhances the transferability of polygenic scores.",
+      "journal": "bioRxiv",
+      "doi": "10.1101/2025.11.13.688144",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2025,
+      "title": "PTL-PRS: an R package for transfer learning of polygenic risk scores with pseudovalidation.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btaf540",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2024,
+      "title": "A Stacking Framework for Polygenic Risk Prediction in Admixed Individuals",
+      "journal": "medRxiv",
+      "doi": "10.1101/2024.01.31.24302103",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2024,
+      "title": "An ensemble penalized regression method for multi-ancestry polygenic risk prediction.",
       "journal": "Nat Commun",
-      "doi": "10.1038/s41467-023-38990-9",
-      "category": "Benchmarking and method comparisons"
+      "doi": "10.1038/s41467-024-47357-7",
+      "category": "Original method papers"
     },
     {
-      "year": 2023,
-      "title": "Evaluation of optimal methods and ancestries for calculating polygenic risk scores in East Asian population.",
-      "journal": "Sci Rep",
-      "doi": "10.1038/s41598-023-45859-w",
-      "category": "Benchmarking and method comparisons"
+      "year": 2024,
+      "title": "BridgePRS leverages shared genetic effects across ancestries to increase polygenic risk score portability.",
+      "journal": "Nat Genet",
+      "doi": "10.1038/s41588-023-01583-9",
+      "category": "Original method papers"
     },
     {
-      "year": 2023,
-      "title": "Polygenic prediction across populations is influenced by ancestry, genetic architecture, and methodology.",
+      "year": 2024,
+      "title": "Enhancing portability of trans-ancestral polygenic risk scores through tissue-specific functional genomic data integration.",
+      "journal": "PLoS Genet",
+      "doi": "10.1371/journal.pgen.1011356",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2024,
+      "title": "Haplotype function score improves biological interpretation and cross-ancestry polygenic prediction of human complex traits",
+      "journal": "eLife",
+      "doi": "10.7554/eLife.92574",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2024,
+      "title": "Improving polygenic risk prediction in admixed populations by explicitly modeling ancestral-differential effects via GAUDI.",
+      "journal": "Nat Commun",
+      "doi": "10.1038/s41467-024-45135-z",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2024,
+      "title": "Integrative polygenic risk score improves the prediction accuracy of complex traits and diseases.",
       "journal": "Cell Genom",
-      "doi": "10.1016/j.xgen.2023.100408",
-      "category": "Benchmarking and method comparisons"
+      "doi": "10.1016/j.xgen.2024.100523",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2024,
+      "title": "Leveraging functional genomic annotations and genome coverage to improve polygenic prediction of complex traits within and between ancestries.",
+      "journal": "Nat Genet",
+      "doi": "10.1038/s41588-024-01704-y",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2024,
+      "title": "Multi-ancestry polygenic risk scores using phylogenetic regularization.",
+      "journal": "bioRxiv",
+      "doi": "10.1101/2024.02.14.580313",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2024,
+      "title": "MultiPopPred: A Trans-Ethnic Disease Risk Prediction Method, and its Application to the South Asian Population",
+      "journal": "bioRxiv",
+      "doi": "10.1101/2024.11.26.625410",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2024,
+      "title": "MUSSEL: Enhanced Bayesian polygenic risk prediction leveraging information across multiple ancestry groups.",
+      "journal": "Cell Genom",
+      "doi": "10.1016/j.xgen.2024.100539",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2024,
+      "title": "shaPRS: Leveraging shared genetic effects across traits or ancestries improves accuracy of polygenic scores.",
+      "journal": "Am J Hum Genet",
+      "doi": "10.1016/j.ajhg.2024.04.009",
+      "category": "Original method papers"
     },
     {
       "year": 2023,
-      "title": "Polygenic risk scores for prediction of breast cancer in Korean women.",
-      "journal": "Int J Epidemiol",
-      "doi": "10.1093/ije/dyac206",
-      "category": "Benchmarking and method comparisons"
+      "title": "A new method for multiancestry polygenic prediction improves performance across diverse populations.",
+      "journal": "Nat Genet",
+      "doi": "10.1038/s41588-023-01501-z",
+      "category": "Original method papers"
     },
     {
-      "year": 2024,
-      "title": "Benchmarking multi-ancestry prostate cancer polygenic risk scores in a real-world cohort.",
-      "journal": "PLoS Comput Biol",
-      "doi": "10.1371/journal.pcbi.1011990",
-      "category": "Benchmarking and method comparisons"
+      "year": 2023,
+      "title": "Power of inclusion: Enhancing polygenic prediction with admixed individuals",
+      "journal": "Am J Hum Genet",
+      "doi": "10.1016/j.ajhg.2023.09.013",
+      "category": "Original method papers"
     },
     {
-      "year": 2024,
-      "title": "Multi-ancestry polygenic risk scores for venous thromboembolism.",
-      "journal": "Hum Mol Genet",
-      "doi": "10.1093/hmg/ddae097",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2024,
-      "title": "Polygenic risk score portability for common diseases across genetically diverse populations.",
-      "journal": "Hum Genomics",
-      "doi": "10.1186/s40246-024-00664-y",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2025,
-      "title": "Assessment of polygenic risk score performance in East Asian populations for ten common diseases.",
-      "journal": "Commun Biol",
-      "doi": "10.1038/s42003-025-07767-9",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2025,
-      "title": "Comparison of methods for building polygenic scores for diverse populations.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2024.100355",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2025,
-      "title": "Comparison of polygenic risk scores for type 2 diabetes developed from different ancestry groups.",
-      "journal": "NPJ Metab Health Dis",
-      "doi": "10.1038/s44324-025-00059-0",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2025,
-      "title": "Differential results of genetic risk scoring for multiple sclerosis in European and African American populations.",
-      "journal": "Mult Scler",
-      "doi": "10.1177/13524585251377607",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2025,
-      "title": "Evaluating Performance and Agreement of Coronary Heart Disease Polygenic Risk Scores.",
-      "journal": "JAMA",
-      "doi": "10.1001/jama.2024.23784",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2025,
-      "title": "Evaluating polygenic risk score prediction performance for Alzheimer's disease in a population-based Hispanic cohort using single- and multi-ancestry models.",
-      "journal": "Lancet Reg Health Am",
-      "doi": "10.1016/j.lana.2025.101198",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2025,
-      "title": "Evaluation of diverse polygenic risk score models for lung cancer in a small-scale Chinese cohort.",
-      "journal": "Front Genet",
-      "doi": "10.3389/fgene.2025.1646997",
-      "category": "Benchmarking and method comparisons"
-    },
-    {
-      "year": 2025,
-      "title": "Instability of high polygenic risk classification and mitigation by integrative scoring.",
+      "year": 2023,
+      "title": "Quantifying portable genetic effects and improving cross-ancestry genetic prediction with GWAS summary statistics.",
       "journal": "Nat Commun",
-      "doi": "10.1038/s41467-025-56945-0",
-      "category": "Benchmarking and method comparisons"
+      "doi": "10.1038/s41467-023-36544-7",
+      "category": "Original method papers"
     },
     {
-      "year": 2025,
-      "title": "Leveraging global genetics resources to enhance polygenic prediction across ancestrally diverse populations.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2025.100482",
-      "category": "Benchmarking and method comparisons"
+      "year": 2023,
+      "title": "SDPRX: A statistical method for cross-population prediction of complex traits.",
+      "journal": "Am J Hum Genet",
+      "doi": "10.1016/j.ajhg.2022.11.007",
+      "category": "Original method papers"
     },
     {
-      "year": 2025,
-      "title": "Optimization of multi-ancestry polygenic risk score disease prediction models.",
-      "journal": "Sci Rep",
-      "doi": "10.1038/s41598-025-02903-1",
-      "category": "Benchmarking and method comparisons"
+      "year": 2022,
+      "title": "Improving polygenic prediction in ancestrally diverse populations.",
+      "journal": "Nat Genet",
+      "doi": "10.1038/s41588-022-01054-7",
+      "category": "Original method papers"
     },
     {
-      "year": 2025,
-      "title": "Polygenic risk scores for prostate cancer: Comparative evaluations in UK and Australian cohorts.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2025.100477",
-      "category": "Benchmarking and method comparisons"
+      "year": 2022,
+      "title": "Incorporating family history of disease improves polygenic risk scores in diverse populations.",
+      "journal": "Cell Genom",
+      "doi": "10.1016/j.xgen.2022.100152",
+      "category": "Original method papers"
     },
     {
-      "year": 2025,
-      "title": "Risk score roulette: A cautionary tale of polygenic risk score reliability.",
-      "journal": "J Alzheimers Dis",
-      "doi": "10.1177/13872877251375098",
-      "category": "Benchmarking and method comparisons"
+      "year": 2022,
+      "title": "Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores.",
+      "journal": "Nat Genet",
+      "doi": "10.1038/s41588-022-01036-9",
+      "category": "Original method papers"
     },
     {
-      "year": 2025,
-      "title": "The accuracy of polygenic score models for BMI and Type II diabetes in the Native Hawaiian population.",
-      "journal": "Commun Biol",
-      "doi": "10.1038/s42003-025-08050-7",
-      "category": "Benchmarking and method comparisons"
+      "year": 2022,
+      "title": "Multiethnic polygenic risk prediction in diverse populations through transfer learning.",
+      "journal": "Front Genet",
+      "doi": "10.3389/fgene.2022.906965",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2022,
+      "title": "Polygenic transcriptome risk scores (PTRS) can improve portability of polygenic risk scores across ancestries.",
+      "journal": "Genome Biol",
+      "doi": "10.1186/s13059-021-02591-w",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2022,
+      "title": "The construction of cross-population polygenic risk scores using transfer learning.",
+      "journal": "Am J Hum Genet",
+      "doi": "10.1016/j.ajhg.2022.09.010",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2022,
+      "title": "XPXP: improving polygenic prediction by cross-population and cross-phenotype analysis.",
+      "journal": "Bioinformatics",
+      "doi": "10.1093/bioinformatics/btac029",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2021,
+      "title": "A unified framework for cross-population trait prediction by leveraging the genetic correlation of polygenic traits.",
+      "journal": "Am J Hum Genet",
+      "doi": "10.1016/j.ajhg.2021.03.002",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2020,
+      "title": "Ancestry deconvolution and partial polygenic score can improve susceptibility predictions in recently admixed individuals",
+      "journal": "Nat Commun",
+      "doi": "10.1038/s41467-020-15464-w",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2020,
+      "title": "Improving the trans-ancestry portability of polygenic risk scores by prioritizing variants in predicted cell-type-specific regulatory elements.",
+      "journal": "Nat Genet",
+      "doi": "10.1038/s41588-020-00740-8",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2017,
+      "title": "Leveraging Multi-ethnic Evidence for Risk Assessment of Quantitative Traits in Minority Populations.",
+      "journal": "Am J Hum Genet",
+      "doi": "10.1016/j.ajhg.2017.06.015",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2017,
+      "title": "Multiethnic polygenic risk scores improve risk prediction in diverse populations.",
+      "journal": "Genet Epidemiol",
+      "doi": "10.1002/gepi.22083",
+      "category": "Original method papers"
+    },
+    {
+      "year": 2015,
+      "title": "Explicit Modeling of Ancestry Improves Polygenic Risk Scores and BLUP Prediction.",
+      "journal": "Genet Epidemiol",
+      "doi": "10.1002/gepi.21906",
+      "category": "Original method papers"
     },
     {
       "year": 2026,
       "title": "A family-aware All of Us benchmark for polygenic prediction and genomic machine learning",
       "journal": "medRxiv",
       "doi": "10.64898/2026.10.22.26366229",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "All of Us diversity and scale yield context-dependent improvements in polygenic prediction.",
       "journal": "Nat Genet",
       "doi": "10.1038/s41588-026-02734-4",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "Alzheimer’s Polygenic Risk Scores Are Not Interchangeable: Evidence from 1,752 Models",
       "journal": "medRxiv",
       "doi": "10.64898/2026.09.02.26362060",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "An interpretable omnigenic neural network architecture for the human genome",
       "journal": "medRxiv",
       "doi": "10.64898/2026.07.28.26359187",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "Associations of polygenic risk scores for type 2 diabetes with metabolic measures in Pacific Islanders from Guam and Saipan.",
       "journal": "J Hum Genet",
       "doi": "10.1038/s10038-026-01474-x",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "Comprehensive benchmarking single and multi ancestry polygenic score methods with the PGS-hub platform.",
       "journal": "Nat Commun",
       "doi": "10.1038/s41467-026-68599-7",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "Cross-ancestry performance of Parkinson’s disease polygenic risk scores in admixed Latin American populations",
       "journal": "medRxiv",
       "doi": "10.64898/2026.03.02.26347226",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "Cross-Ancestry Polygenic Prediction: Comparing Methods and Assessing Transferability Across Traits.",
       "journal": "Genet Epidemiol",
       "doi": "10.1002/gepi.70029",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "Cross‐Ancestry Polygenic Prediction of Bipolar Disorder and Obsessive‐Compulsive Disorder in India",
       "journal": "Am J Med Genet B Neuropsychiatr Genet",
       "doi": "10.1002/ajmg.b.70037",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "Evaluating Individual Level Performance of Polygenic Risk Scores Using Early Onset High Genetic Risk Coronary Artery Disease as a Benchmark.",
       "journal": "medRxiv",
       "doi": "10.64898/2026.04.16.26350801",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "Evaluation of functional annotation-informed and ancestry-specific polygenic risk scores for ischemic stroke.",
       "journal": "Front Bioinform",
       "doi": "10.3389/fbinf.2026.1875388",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "Performance of different polygenic risk scores for breast cancer risk prediction: in-depth evaluations across large UK and Australian cohorts.",
       "journal": "Eur J Hum Genet",
       "doi": "10.1038/s41431-025-02003-8",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
       "year": 2026,
       "title": "Polygenic Risk Scores for Incident Dementia in the Multi-Ethnic Study of Atherosclerosis.",
       "journal": "Genet Epidemiol",
       "doi": "10.1002/gepi.70046",
-      "category": "Benchmarking and method comparisons"
+      "category": "Benchmark studies"
     },
     {
-      "year": 2016,
-      "title": "Polygenic risk scores for cigarettes smoked per day do not generalize to a Native American population.",
-      "journal": "Drug Alcohol Depend",
-      "doi": "10.1016/j.drugalcdep.2016.07.029",
-      "category": "Method applications"
-    },
-    {
-      "year": 2019,
-      "title": "Ancestry-specific polygenic scores and SNP heritability of 25(OH)D in African- and European-ancestry populations.",
-      "journal": "Hum Genet",
-      "doi": "10.1007/s00439-019-02049-x",
-      "category": "Method applications"
-    },
-    {
-      "year": 2019,
-      "title": "Comparative genetic architectures of schizophrenia in East Asian and European populations.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-019-0512-x",
-      "category": "Method applications"
-    },
-    {
-      "year": 2019,
-      "title": "Generalizing polygenic risk scores from Europeans to Hispanics/Latinos.",
-      "journal": "Genet Epidemiol",
-      "doi": "10.1002/gepi.22166",
-      "category": "Method applications"
-    },
-    {
-      "year": 2019,
-      "title": "Polygenic burden in focal and generalized epilepsies.",
-      "journal": "Brain",
-      "doi": "10.1093/brain/awz292",
-      "category": "Method applications"
-    },
-    {
-      "year": 2020,
-      "title": "Ancestry effects on type 2 diabetes genetic risk inference in Hispanic/Latino populations.",
-      "journal": "BMC Med Genet",
-      "doi": "10.1186/s12881-020-01068-0",
-      "category": "Method applications"
-    },
-    {
-      "year": 2020,
-      "title": "Comparison of Polygenic Risk for Schizophrenia between European and Korean Populations",
-      "journal": "Korean Journal of Schizophrenia Research",
-      "doi": "10.16946/kjsr.2020.23.2.65",
-      "category": "Method applications"
-    },
-    {
-      "year": 2020,
-      "title": "Depression polygenic scores are associated with major depressive disorder diagnosis and depressive episode in Mexican adolescents",
-      "journal": "J Affect Disord Rep",
-      "doi": "10.1016/j.jadr.2020.100028",
-      "category": "Method applications"
-    },
-    {
-      "year": 2020,
-      "title": "Genetic architecture of cardiometabolic risks in people living with HIV.",
-      "journal": "BMC Med",
-      "doi": "10.1186/s12916-020-01762-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2020,
-      "title": "Pathways Between a Polygenic Score for Educational Attainment and Higher Educational Attainment in an African American Sample.",
-      "journal": "Behav Genet",
-      "doi": "10.1007/s10519-019-09982-7",
-      "category": "Method applications"
-    },
-    {
-      "year": 2020,
-      "title": "Predictive Utility of Polygenic Risk Scores for Coronary Heart Disease in Three Major Racial and Ethnic Groups.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2020.04.002",
-      "category": "Method applications"
-    },
-    {
-      "year": 2020,
-      "title": "Serum Urate Polygenic Risk Score Can Improve Gout Risk Prediction: A Large-Scale Cohort Study.",
-      "journal": "Front Genet",
-      "doi": "10.3389/fgene.2020.604219",
-      "category": "Method applications"
-    },
-    {
-      "year": 2020,
-      "title": "Validation of a Genome-Wide Polygenic Score for Coronary Artery Disease in South Asians.",
-      "journal": "J Am Coll Cardiol",
-      "doi": "10.1016/j.jacc.2020.06.024",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Cell type-specific and cross-population polygenic risk score analyses of MIR137 gene pathway in schizophrenia.",
-      "journal": "iScience",
-      "doi": "10.1016/j.isci.2021.102785",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Common and Rare Variant Prediction and Penetrance of IBD in a Large, Multi-ethnic, Health System-based Biobank Cohort.",
-      "journal": "Gastroenterology",
-      "doi": "10.1053/j.gastro.2020.12.034",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Evaluating Polygenic Risk Scores for Breast Cancer in Women of African Ancestry.",
-      "journal": "J Natl Cancer Inst",
-      "doi": "10.1093/jnci/djab050",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Evaluation of Shared Genetic Susceptibility to High and Low Myopia and Hyperopia.",
-      "journal": "JAMA Ophthalmol",
-      "doi": "10.1001/jamaophthalmol.2021.0497",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Generalizability of Polygenic Risk Scores for Breast Cancer Among Women With European, African, and Latinx Ancestry.",
-      "journal": "JAMA Netw Open",
-      "doi": "10.1001/jamanetworkopen.2021.19084",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Genetic discovery and risk characterization in type 2 diabetes across diverse populations.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2021.100029",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Genetic propensity for risky behavior and depression and risk of lifetime suicide attempt among urban African Americans in adolescence and young adulthood.",
-      "journal": "Am J Med Genet B Neuropsychiatr Genet",
-      "doi": "10.1002/ajmg.b.32866",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Genetic Risk Prediction of COVID-19 Susceptibility and Severity in the Indian Population.",
-      "journal": "Front Genet",
-      "doi": "10.3389/fgene.2021.714185",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Incorporating European GWAS findings improve polygenic risk prediction accuracy of breast cancer among East Asians.",
-      "journal": "Genet Epidemiol",
-      "doi": "10.1002/gepi.22382",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Mapping Pathways by Which Genetic Risk Influences Adolescent Externalizing Behavior: The Interplay Between Externalizing Polygenic Risk Scores, Parental Knowledge, and Peer Substance Use.",
-      "journal": "Behav Genet",
-      "doi": "10.1007/s10519-021-10067-7",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Multi-ethnic polygenic risk modifies the association between APOL1 high risk genotypes and chronic kidney disease",
-      "journal": "medRxiv",
-      "doi": "10.1101/2021.11.12.21266238",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "New Polygenic Risk Score to Predict High Myopia in Singapore Chinese Children.",
-      "journal": "Transl Vis Sci Technol",
-      "doi": "10.1167/tvst.10.8.26",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "On cross-ancestry cancer polygenic risk scores.",
-      "journal": "PLoS Genet",
-      "doi": "10.1371/journal.pgen.1009670",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Polygenic risk score for alcohol drinking behavior improves prediction of inflammatory bowel disease risk.",
-      "journal": "Hum Mol Genet",
-      "doi": "10.1093/hmg/ddab045",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Polygenic Risk Score for Alzheimer's Disease in Caribbean Hispanics.",
-      "journal": "Ann Neurol",
-      "doi": "10.1002/ana.26131",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "Whole-genome sequencing of African Americans implicates differential genetic architecture in inflammatory bowel disease.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2021.02.001",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "A phenome-wide association study of polygenic scores for attention deficit hyperactivity disorder across two genetic ancestries in electronic health record data.",
-      "journal": "Am J Med Genet B Neuropsychiatr Genet",
-      "doi": "10.1002/ajmg.b.32911",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Development and validation of a trans-ancestry polygenic risk score for type 2 diabetes in diverse populations.",
-      "journal": "Genome Med",
-      "doi": "10.1186/s13073-022-01074-2",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Gene-based polygenic risk scores analysis of alcohol use disorder in African Americans.",
-      "journal": "Transl Psychiatry",
-      "doi": "10.1038/s41398-022-02029-2",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Genetic Analysis in African American Children Supports Ancestry-Specific Neuroblastoma Susceptibility.",
-      "journal": "Cancer Epidemiol Biomarkers Prev",
-      "doi": "10.1158/1055-9965.epi-21-0782",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Genetic risk of AUDs and childhood impulsivity: Examining the role of parenting and family environment",
-      "journal": "Dev Psychopathol",
-      "doi": "10.1017/s095457942200092x",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Genetic risk scores and dementia risk across different ethnic groups in UK Biobank.",
-      "journal": "PLoS One",
-      "doi": "10.1371/journal.pone.0277378",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Genome-wide risk prediction of common diseases across ancestries in one million people.",
-      "journal": "Cell Genom",
-      "doi": "10.1016/j.xgen.2022.100118",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "High Polygenic Risk Scores Are Associated With Early Age of Onset of Alcohol Use Disorder in Adolescents and Young Adults at Risk.",
-      "journal": "Biol Psychiatry Glob Open Sci",
-      "doi": "10.1016/j.bpsgos.2021.10.007",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Integrating polygenic risk scores in the prediction of type 2 diabetes risk and subtypes in British Pakistanis and Bangladeshis: A population-based cohort study.",
-      "journal": "PLoS Med",
-      "doi": "10.1371/journal.pmed.1003981",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Leveraging Multi-Ancestry Polygenic Risk Scores for Body Mass Index to Predict Antiretroviral Therapy-Induced Weight Gain",
-      "journal": "Pacific Symposium on Biocomputing",
-      "doi": "10.1142/9789811270611_0022",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Multi-ancestry genome-wide association analyses identify novel genetic mechanisms in rheumatoid arthritis.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-022-01213-w",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Multi-ancestry meta-analysis of asthma identifies novel associations and highlights the value of increased power and diversity.",
-      "journal": "Cell Genom",
-      "doi": "10.1016/j.xgen.2022.100212",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Multiancestral polygenic risk score for pediatric asthma.",
-      "journal": "J Allergy Clin Immunol",
-      "doi": "10.1016/j.jaci.2022.03.035",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Polygenic risk for prostate cancer: Decreasing relative risk with age but little impact on absolute risk.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2022.03.008",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Polygenic risk scores adaptation for Height in a Vietnamese population",
-      "journal": "2022 14th International Conference on Knowledge and Systems Engineering (KSE)",
-      "doi": "10.1109/kse56063.2022.9953620",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Polygenic risk scores for prediction of breast cancer risk in women of African ancestry: a cross-ancestry approach.",
-      "journal": "Hum Mol Genet",
-      "doi": "10.1093/hmg/ddac102",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Polygenic transcriptome risk scores for COPD and lung function improve cross-ethnic portability of prediction in the NHLBI TOPMed program.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2022.03.007",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Stability of polygenic scores across discovery genome-wide association studies.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2022.100091",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "The role of parental genotype in the intergenerational transmission of externalizing behavior: Evidence for genetic nurturance.",
-      "journal": "Dev Psychopathol",
-      "doi": "10.1017/s0954579422000700",
-      "category": "Method applications"
-    },
-    {
-      "year": 2022,
-      "title": "Transferability of genetic loci and polygenic scores for cardiometabolic traits in British Pakistani and Bangladeshi individuals.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-022-32095-5",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "A multi-ancestry polygenic risk score improves risk prediction for coronary artery disease.",
-      "journal": "Nat Med",
-      "doi": "10.1038/s41591-023-02429-x",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "A new polygenic score for refractive error improves detection of children at risk of high myopia but not the prediction of those at risk of myopic macular degeneration.",
-      "journal": "EBioMedicine",
-      "doi": "10.1016/j.ebiom.2023.104551",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "A polygenic risk score for Alzheimer’s disease constructed using APOE-region variants has stronger association than APOE alleles with mild cognitive impairment in Hispanic/Latino adults in the U.S.",
-      "journal": "Alzheimers Res Ther",
-      "doi": "10.1186/s13195-023-01298-3",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Alcohol Use Disorder Polygenic Risk Scores and Trajectories of Early Adolescent Externalizing Behaviors: Examining the Role of Parenting and Family Conflict in the Racially/Ethnically Diverse ABCD Sample",
-      "journal": "Behav Genet",
-      "doi": "10.1007/s10519-023-10155-w",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Alcohol use polygenic risk score, social support, and alcohol use among European American and African American adults.",
-      "journal": "Dev Psychopathol",
-      "doi": "10.1017/s0954579423001141",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Analysis across Taiwan Biobank, Biobank Japan, and UK Biobank identifies hundreds of novel loci for 36 quantitative traits.",
-      "journal": "Cell Genom",
-      "doi": "10.1016/j.xgen.2023.100436",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Ancestry-specific polygenic risk scores are risk enhancers for clinical cardiovascular disease assessments.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-023-42897-w",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Assessing the performance of European-derived cardiometabolic polygenic risk scores in South-Asians and their interplay with family history.",
-      "journal": "BMC Med Genomics",
-      "doi": "10.1186/s12920-023-01598-5",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Associations between polygenic risk score and covid-19 susceptibility and severity across ethnic groups: UK Biobank analysis.",
-      "journal": "BMC Med Genomics",
-      "doi": "10.1186/s12920-023-01584-x",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Biobank-scale methods and projections for sparse polygenic prediction from machine learning.",
-      "journal": "Sci Rep",
-      "doi": "10.1038/s41598-023-37580-5",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Bridging the diversity gap: Analytical and study design considerations for improving the accuracy of trans-ancestry genetic prediction.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2023.100214",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Can polygenic risk scores help explain disease prevalence differences around the world? A worldwide investigation.",
-      "journal": "BMC Genom Data",
-      "doi": "10.1186/s12863-023-01168-9",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Characterizing prostate cancer risk through multi-ancestry genome-wide discovery of 187 novel risk variants.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-023-01534-4",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Clinical utility of polygenic scores for cardiometabolic disease in Arabs.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-023-41985-1",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Combining Asian and European genome-wide association studies of colorectal cancer improves risk prediction across racial and ethnic populations.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-023-41819-0",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Combining polygenic risk scores and human leukocyte antigen variants for personalized risk assessment of type 1 diabetes in the Taiwanese population.",
-      "journal": "Diabetes Obes Metab",
-      "doi": "10.1111/dom.15187",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Construction and evaluation of the functional polygenic risk score for gastric cancer in a prospective cohort of the European population.",
-      "journal": "Chin Med J (Engl)",
-      "doi": "10.1097/cm9.0000000000002716",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Deconstructing the genetic architecture of treatment-resistant schizophrenia in East Asian ancestry.",
-      "journal": "Asian J Psychiatr",
-      "doi": "10.1016/j.ajp.2023.103826",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Differences and commonalities in the genetic architecture of protein quantitative trait loci in European and Arab populations.",
-      "journal": "Hum Mol Genet",
-      "doi": "10.1093/hmg/ddac243",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Evaluating genomic polygenic risk scores for childhood acute lymphoblastic leukemia in Latinos.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2023.100239",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Examining interactions between polygenic scores and interpersonal trauma exposure on alcohol consumption and use disorder in an ancestrally diverse college cohort.",
-      "journal": "Front Genet",
-      "doi": "10.3389/fgene.2023.1274381",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Founder population-specific weights yield improvements in performance of polygenic risk scores for Alzheimer disease in the Midwestern Amish.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2023.100241",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Genetic architecture of the inflammatory bowel diseases across East Asian and European ancestries.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-023-01384-0",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Genetically adjusted PSA levels for prostate cancer screening.",
-      "journal": "Nat Med",
-      "doi": "10.1038/s41591-023-02277-9",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Genome-wide association study meta-analysis of blood pressure traits and hypertension in sub-Saharan African populations: an AWI-Gen study.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-023-44079-0",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Genome-wide polygenic risk score for major osteoporotic fractures in postmenopausal women using associated single nucleotide polymorphisms.",
-      "journal": "J Transl Med",
-      "doi": "10.1186/s12967-023-03974-2",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Global Biobank analyses provide lessons for developing polygenic risk scores across diverse cohorts.",
-      "journal": "Cell Genom",
-      "doi": "10.1016/j.xgen.2022.100241",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Improving genetic risk prediction across diverse population by disentangling ancestry representations.",
+      "year": 2025,
+      "title": "Assessment of polygenic risk score performance in East Asian populations for ten common diseases.",
       "journal": "Commun Biol",
-      "doi": "10.1038/s42003-023-05352-6",
-      "category": "Method applications"
+      "doi": "10.1038/s42003-025-07767-9",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2023,
-      "title": "Individual Trajectories of Depressive Symptoms Within Racially-Ethnically Diverse Youth: Associations with Polygenic Risk for Depression and Substance Use Intent and Perceived Harm",
-      "journal": "Behav Genet",
-      "doi": "10.1007/s10519-023-10167-6",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Interplay of Mendelian and polygenic risk factors in Arab breast cancer patients.",
-      "journal": "Genome Med",
-      "doi": "10.1186/s13073-023-01220-4",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Multi-ancestry study of the genetics of problematic alcohol use in over 1 million individuals.",
-      "journal": "Nat Med",
-      "doi": "10.1038/s41591-023-02653-5",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Polygenic prediction of bipolar disorder in a Latin American sample",
-      "journal": "Am J Med Genet B Neuropsychiatr Genet",
-      "doi": "10.1002/ajmg.b.32936",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Polygenic risk score prediction of multiple sclerosis in individuals of South Asian ancestry.",
-      "journal": "Brain Commun",
-      "doi": "10.1093/braincomms/fcad041",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Polygenic scores for psychiatric disorders in a diverse postmortem brain tissue cohort.",
-      "journal": "Neuropsychopharmacology",
-      "doi": "10.1038/s41386-022-01524-w",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Predicting Breast Cancer Risk for Women Veterans of African Ancestry in the Million Veteran Program.",
-      "journal": "Health Equity",
-      "doi": "10.1089/heq.2023.0011",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Questionnaire-Based Polyexposure Assessment Outperforms Polygenic Scores for Classification of Type 2 Diabetes in a Multiancestry Cohort.",
-      "journal": "Diabetes Care",
-      "doi": "10.2337/dc22-0295",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Revealing polygenic pleiotropy using genetic risk scores for asthma.",
+      "year": 2025,
+      "title": "Comparison of methods for building polygenic scores for diverse populations.",
       "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2023.100233",
-      "category": "Method applications"
+      "doi": "10.1016/j.xhgg.2024.100355",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2023,
-      "title": "Risk assessment for colorectal cancer via polygenic risk score and lifestyle exposure: a large-scale association study of East Asian and European populations.",
-      "journal": "Genome Med",
-      "doi": "10.1186/s13073-023-01156-9",
-      "category": "Method applications"
+      "year": 2025,
+      "title": "Comparison of polygenic risk scores for type 2 diabetes developed from different ancestry groups.",
+      "journal": "NPJ Metab Health Dis",
+      "doi": "10.1038/s44324-025-00059-0",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2023,
-      "title": "The physical and psychiatric health conditions related to autism genetic scores, across genetic ancestries, sexes and age-groups in electronic health records",
-      "journal": "J Neurodev Disord",
-      "doi": "10.1186/s11689-023-09485-x",
-      "category": "Method applications"
+      "year": 2025,
+      "title": "Differential results of genetic risk scoring for multiple sclerosis in European and African American populations.",
+      "journal": "Mult Scler",
+      "doi": "10.1177/13524585251377607",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2023,
-      "title": "The power of TOPMed imputation for the discovery of Latino-enriched rare variants associated with type 2 diabetes.",
-      "journal": "Diabetologia",
-      "doi": "10.1007/s00125-023-05912-9",
-      "category": "Method applications"
+      "year": 2025,
+      "title": "Evaluating Performance and Agreement of Coronary Heart Disease Polygenic Risk Scores.",
+      "journal": "JAMA",
+      "doi": "10.1001/jama.2024.23784",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2023,
-      "title": "Trans-ancestry polygenic models for the prediction of LDL blood levels: an analysis of the United Kingdom Biobank and Taiwan Biobank.",
+      "year": 2025,
+      "title": "Evaluating polygenic risk score prediction performance for Alzheimer's disease in a population-based Hispanic cohort using single- and multi-ancestry models.",
+      "journal": "Lancet Reg Health Am",
+      "doi": "10.1016/j.lana.2025.101198",
+      "category": "Benchmark studies"
+    },
+    {
+      "year": 2025,
+      "title": "Evaluation of diverse polygenic risk score models for lung cancer in a small-scale Chinese cohort.",
       "journal": "Front Genet",
-      "doi": "10.3389/fgene.2023.1286561",
-      "category": "Method applications"
+      "doi": "10.3389/fgene.2025.1646997",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2023,
-      "title": "Trans‐ethnic polygenic risk scores for body mass index",
-      "journal": "Clin Transl Discov",
-      "doi": "10.1002/ctd2.228",
-      "category": "Method applications"
-    },
-    {
-      "year": 2023,
-      "title": "Transferability of the PRS estimates for height and BMI obtained from the European ethnic groups to the Western Russian populations.",
-      "journal": "Front Genet",
-      "doi": "10.3389/fgene.2023.1086709",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "A partitioned polygenic risk score reveals distinct contributions to psoriasis clinical phenotypes across a multi-ethnic cohort.",
-      "journal": "J Transl Med",
-      "doi": "10.1186/s12967-024-05591-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "AI-enhanced integration of genetic and medical imaging data for risk assessment of Type 2 diabetes.",
+      "year": 2025,
+      "title": "Instability of high polygenic risk classification and mitigation by integrative scoring.",
       "journal": "Nat Commun",
-      "doi": "10.1038/s41467-024-48618-1",
-      "category": "Method applications"
+      "doi": "10.1038/s41467-025-56945-0",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2024,
-      "title": "Ancestry-aligned polygenic scores combined with conventional risk factors improve prediction of cardiometabolic outcomes in African populations.",
-      "journal": "Genome Med",
-      "doi": "10.1186/s13073-024-01377-6",
-      "category": "Method applications"
+      "year": 2025,
+      "title": "Leveraging global genetics resources to enhance polygenic prediction across ancestrally diverse populations.",
+      "journal": "HGG Adv",
+      "doi": "10.1016/j.xhgg.2025.100482",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2024,
-      "title": "Ancestry-specific polygenic risk scores improve clinical assessments of breast cancer risk in diverse populations",
-      "journal": "Res Sq",
-      "doi": "10.21203/rs.3.rs-4022359/v1",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Assessing the predictive efficacy of European-based systolic blood pressure polygenic risk scores in diverse Brazilian cohorts.",
+      "year": 2025,
+      "title": "Optimization of multi-ancestry polygenic risk score disease prediction models.",
       "journal": "Sci Rep",
-      "doi": "10.1038/s41598-024-79683-7",
-      "category": "Method applications"
+      "doi": "10.1038/s41598-025-02903-1",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2024,
-      "title": "Assessing the Risk Stratification of Breast Cancer Polygenic Risk Scores in a Brazilian Cohort.",
-      "journal": "J Mol Diagn",
-      "doi": "10.1016/j.jmoldx.2024.06.002",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Body mass index stratification optimizes polygenic prediction of type 2 diabetes in cross-biobank analyses.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-024-01782-y",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Brugada syndrome in Japan and Europe: a genome-wide association study reveals shared genetic architecture and new risk loci.",
-      "journal": "Eur Heart J",
-      "doi": "10.1093/eurheartj/ehae251",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Correlates of Risk for Disinhibited Behaviors in the Million Veteran Program Cohort.",
-      "journal": "JAMA Psychiatry",
-      "doi": "10.1001/jamapsychiatry.2023.4141",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Cross-ancestry genetic architecture and prediction for cholesterol traits.",
-      "journal": "Hum Genet",
-      "doi": "10.1007/s00439-024-02660-7",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Developing an optimal stratification model for colorectal cancer screening and reducing racial disparities in multi-center population-based studies.",
-      "journal": "Genome Med",
-      "doi": "10.1186/s13073-024-01355-y",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Enhancing Suicide Risk Prediction With Polygenic Scores in Psychiatric Emergency Settings: Prospective Study",
-      "journal": "JMIR Bioinform Biotechnol",
-      "doi": "10.2196/58357",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Evaluating polygenic risk scores for predicting cardiometabolic traits and disease risks in the Taiwan Biobank.",
+      "year": 2025,
+      "title": "Polygenic risk scores for prostate cancer: Comparative evaluations in UK and Australian cohorts.",
       "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2023.100260",
-      "category": "Method applications"
+      "doi": "10.1016/j.xhgg.2025.100477",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2024,
-      "title": "Fish oil supplementation modifies the associations between genetically predicted and observed concentrations of blood lipids: a cross-sectional gene-diet interaction study in UK Biobank.",
-      "journal": "Am J Clin Nutr",
-      "doi": "10.1016/j.ajcnut.2024.07.009",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Forensic height estimation using polygenic score in Korean population.",
-      "journal": "Mol Genet Genomics",
-      "doi": "10.1007/s00438-024-02172-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Genome wide association study and genomic risk prediction of age related macular degeneration in Israel.",
-      "journal": "Sci Rep",
-      "doi": "10.1038/s41598-024-63065-0",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Genome-wide analysis in over 1 million individuals of European ancestry yields improved polygenic risk scores for blood pressure traits.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-024-01714-w",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Genome-wide association study and trans-ethnic meta-analysis identify novel susceptibility loci for type 2 diabetes mellitus.",
-      "journal": "BMC Med Genomics",
-      "doi": "10.1186/s12920-024-01855-1",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Genome-wide association study identifies novel susceptible loci and evaluation of polygenic risk score for chronic obstructive pulmonary disease in a Taiwanese population.",
-      "journal": "BMC Genomics",
-      "doi": "10.1186/s12864-024-10526-5",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Genomic insights for personalised care in lung cancer and smoking cessation: motivating at-risk individuals toward evidence-based health practices.",
-      "journal": "EBioMedicine",
-      "doi": "10.1016/j.ebiom.2024.105441",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "GWAS for systemic sclerosis identifies six novel susceptibility loci including one in the Fcγ receptor region.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-023-44541-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Impact of the trans-ancestry polygenic risk score on type 2 diabetes risk, onset age and progression among population in Taiwan.",
-      "journal": "Am J Physiol Endocrinol Metab",
-      "doi": "10.1152/ajpendo.00252.2023",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Implementation of type 1 diabetes genetic risk screening in children in diverse communities: the Virginia PrIMeD project.",
-      "journal": "Genome Med",
-      "doi": "10.1186/s13073-024-01305-8",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Integrated clinical risk prediction of type 2 diabetes with a multifactorial polygenic risk score.",
-      "journal": "medRxiv",
-      "doi": "10.1101/2024.08.22.24312440",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Latin American Trans-ancestry INitiative for OCD genomics (LATINO): Study protocol.",
-      "journal": "Am J Med Genet B Neuropsychiatr Genet",
-      "doi": "10.1002/ajmg.b.32962",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Multi-ancestry meta-analysis of tobacco use disorder identifies 461 potential risk genes and reveals associations with multiple health outcomes.",
-      "journal": "Nat Hum Behav",
-      "doi": "10.1038/s41562-024-01851-6",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Multi-Ancestry Polygenic Risk Score for Coronary Heart Disease Based on an Ancestrally Diverse Genome-Wide Association Study and Population-Specific Optimization.",
-      "journal": "Circ Genom Precis Med",
-      "doi": "10.1161/circgen.123.004272",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Multi-trait GWAS for diverse ancestries: mapping the knowledge gap.",
-      "journal": "BMC Genomics",
-      "doi": "10.1186/s12864-024-10293-3",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Multiancestry transferability of a polygenic risk score for diverticulitis.",
-      "journal": "BMJ Open Gastroenterol",
-      "doi": "10.1136/bmjgast-2024-001474",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Multivariate genomic analysis of 5 million people elucidates the genetic architecture of shared components of the metabolic syndrome.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-024-01933-1",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Polygenic risk for epigenetic aging and adverse life experiences interact to predict growth in adolescent depression in a racially/ethnically diverse sample.",
-      "journal": "Front Psychiatry",
-      "doi": "10.3389/fpsyt.2024.1499395",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Polygenic risk for suicide attempt is associated with lifetime suicide attempt in US soldiers independent of parental risk.",
-      "journal": "J Affect Disord",
-      "doi": "10.1016/j.jad.2024.01.254",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Polygenic Risk for Type 2 Diabetes in African Americans.",
-      "journal": "Diabetes",
-      "doi": "10.2337/db23-0232",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Polygenic Risk Score Reveals Genetic Heterogeneity of Alzheimer's Disease between the Chinese and European Populations.",
-      "journal": "J Prev Alzheimers Dis",
-      "doi": "10.14283/jpad.2024.29",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Polygenic Scores and Preclinical Cardiovascular Disease in Individuals With HIV: Insights From the REPRIEVE Trial.",
-      "journal": "J Am Heart Assoc",
-      "doi": "10.1161/jaha.123.033413",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Polygenic Scoring for Detection of Ascending Thoracic Aortic Dilation.",
-      "journal": "Circ Genom Precis Med",
-      "doi": "10.1161/circgen.123.004512",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Powerful mapping of cis -genetic effects on gene expression across diverse populations reveals novel disease-critical genes",
-      "journal": "medRxiv",
-      "doi": "10.1101/2024.09.25.24314410",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Predictive Analytics in Public Health Genomics",
-      "journal": "The Biosis Bulletin: Bioscience and Information science Journal",
-      "doi": "10.5281/zenodo.19549491",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Selection, optimization and validation of ten chronic disease polygenic risk scores for clinical implementation in diverse US populations.",
-      "journal": "Nat Med",
-      "doi": "10.1038/s41591-024-02796-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Shared genetic architectures of educational attainment in East Asian and European populations.",
-      "journal": "Nat Hum Behav",
-      "doi": "10.1038/s41562-023-01781-9",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "The clinical relevance of a polygenic risk score for type 2 diabetes mellitus in the Korean population",
-      "journal": "Sci Rep",
-      "doi": "10.1038/s41598-024-55313-0",
-      "category": "Method applications"
-    },
-    {
-      "year": 2024,
-      "title": "Trans-Ancestral Genetic Risk Factors for Treatment-Related Type 2 Diabetes Mellitus in Survivors of Childhood Cancer.",
-      "journal": "J Clin Oncol",
-      "doi": "10.1200/jco.23.02281",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Additive Value of Polygenic Risk Score to Family History for Type 2 Diabetes Prediction: Results From the All of Us Research Database.",
-      "journal": "Diabetes Care",
-      "doi": "10.2337/dc24-1537",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "An Integrative Polygenic and Epigenetic Risk Score for Overweight-related Hypertension in Chinese Population.",
-      "journal": "Genomics Proteomics Bioinformatics",
-      "doi": "10.1093/gpbjnl/qzaf048",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Analysis of left ventricular mass for African American individuals using multi-ancestry polygenic risk scores: the Jackson Heart Study.",
-      "journal": "Open Heart",
-      "doi": "10.1136/openhrt-2025-003501",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Ancestry-specific genetic effects on urinary 6-sulfatoxymelatonin: a multi-ancestry GWAS meta-analysis.",
-      "journal": "Res Sq",
-      "doi": "10.21203/rs.3.rs-7723851/v1",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Association of genetic scores related to insulin resistance with neurological outcomes in ancestrally diverse cohorts from the Trans-Omics for Precision Medicine (TOPMed) program.",
-      "journal": "Commun Biol",
-      "doi": "10.1038/s42003-025-08674-9",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Clinical validation of an integrated risk assessment test incorporating genomic and non-genomic data for sporadic breast cancer in Colombia.",
-      "journal": "Front Genet",
-      "doi": "10.3389/fgene.2025.1556907",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Constructing a multi-ancestry polygenic risk score for uterine fibroids using publicly available data highlights need for inclusive genetic research.",
-      "journal": "Pacific Symposium on Biocomputing",
-      "doi": "10.1142/9789819807024_0020",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Cross-population GWAS and proteomics improve risk prediction and reveal mechanisms in atrial fibrillation.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-025-61720-2",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Development and validation of a genetic probability for venous thromboembolism.",
-      "journal": "Res Pract Thromb Haemost",
-      "doi": "10.1016/j.rpth.2025.102876",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Development and Validation of Polygenic Risk Scores for Blood Pressure Traits in Continental African Populations.",
-      "journal": "Circ Genom Precis Med",
-      "doi": "10.1161/circgen.124.005048",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Development and Validation of Polygenic Scores for Retinal Vessel Calibers.",
-      "journal": "Invest Ophthalmol Vis Sci",
-      "doi": "10.1167/iovs.66.13.9",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Dissecting cross-population polygenic heterogeneity across respiratory and cardiometabolic diseases.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-025-58149-y",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Endophenotype Guided Genome-Wide Association Study to Enhance Genetic Risk Prediction of Primary Open-Angle Glaucoma in African Ancestry Populations.",
-      "journal": "medRxiv",
-      "doi": "10.1101/2025.09.29.25336758",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Enhancing polygenic scores for cardiometabolic traits through tissue- and cell-type-specific functional annotations.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2025.100427",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Environmental, Psychiatric, and Genetic Predictors of Alcohol Use Disorder Criterion Count: Analyses of African and European Ancestries.",
-      "journal": "Am J Psychiatry",
-      "doi": "10.1176/appi.ajp.20240893",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Evaluation of polygenic scores for hypertrophic cardiomyopathy in the general population and across clinical settings.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-025-02094-5",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Examining polygenic scores for depression, depressive symptoms from childhood to adolescence, and adolescent substance use in a diverse sample: The moderating impact of a family-centered intervention.",
-      "journal": "Dev Psychopathol",
-      "doi": "10.1017/s0954579425100709",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Exploring depression treatment response by using polygenic risk scoring across diverse populations.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2025.06.003",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Genetic analysis of psychosis Biotypes: shared Ancestry-adjusted polygenic risk and unique genomic associations.",
-      "journal": "Mol Psychiatry",
-      "doi": "10.1038/s41380-024-02876-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Genetic architecture in Greenland is shaped by demography, structure and selection.",
-      "journal": "Nature",
-      "doi": "10.1038/s41586-024-08516-4",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Genetic Architecture of Alcohol Use Disorder in Nepal.",
-      "journal": "medRxiv",
-      "doi": "10.64898/2025.12.13.25342207",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Genetics of Cholesterol and Coronary Disease Risk across Six Global Ancestries.",
-      "journal": "NEJM Evid",
-      "doi": "10.1056/evidoa2500105",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Genome-wide analysis in over 1.6 million participants uncovers 147 loci associated with obstructive sleep apnoea.",
-      "journal": "medRxiv",
-      "doi": "10.1101/2025.11.08.25339824",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Genome-wide association study of adolescent-onset depression.",
-      "journal": "medRxiv",
-      "doi": "10.1101/2025.09.26.25335972",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Genome-wide association study of prostate-specific antigen levels in 392,522 men identifies new loci and improves prediction across ancestry groups.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-024-02068-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Genome-Wide Meta-Analysis Identifies 47 Novel Loci and Links Essential Tremor to Ventral Diencephalon and Cerebellum Morphometry",
-      "journal": "medRxiv",
-      "doi": "10.1101/2025.11.10.25339873",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "GWAS for primary angle-closure glaucoma identifies loci related to ocular biometry and morphology.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-025-64949-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Identifying genetically predisposed type 1 diabetes mellitus individuals in a Southern Brazilian population: The construction of a genetic risk score.",
-      "journal": "Genet Mol Biol",
-      "doi": "10.1590/1678-4685-gmb-2023-0308",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Impact of Genetic Risk Factors on Coronary Heart Disease Risk Across the Age Spectrum in Three Major Race/Ethnicity Groups in the United States.",
-      "journal": "medRxiv",
-      "doi": "10.1101/2025.11.10.25339939",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Improving cross-ancestry generalizability of genetic risk prediction for short stature using a meta-polygenic risk score",
-      "journal": "medRxiv",
-      "doi": "10.64898/2025.12.16.25342408",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Incorporating Polygenic Liability and Family History for Predicting Psychiatric Diseases in the Taiwan Biobank.",
-      "journal": "Biol Psychiatry",
-      "doi": "10.1016/j.biopsych.2025.02.888",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Independent versus joint effects of polygenic or family-based schizophrenia risk in diverse ancestry youth in the ABCD study.",
-      "journal": "Psychol Med",
-      "doi": "10.1017/s0033291725102304",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Integrating polygenic and transcriptional risk scores improves risk prediction of nine common diseases in the underrepresented Vietnamese population",
-      "journal": "medRxiv",
-      "doi": "10.64898/2025.12.08.25341869",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Integration of Deep Learning Annotations with Functional Genomics Improves Identification of Causal Alzheimer's Disease Variants",
-      "journal": "medRxiv",
-      "doi": "10.1101/2025.03.07.25323578",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Interplay between polygenic risk and family processes in predicting trajectories of adolescent externalizing behaviors.",
-      "journal": "Front Psychiatry",
-      "doi": "10.3389/fpsyt.2025.1505035",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Investigating the role of neighborhood socioeconomic status and germline genetics on prostate cancer risk.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2025.100492",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Machine Learning-Based Prediction of Gout Using Polygenic Risk Scores and Clinical Variables: A Korean Cohort Study.",
-      "journal": "Lifestyle Genom",
-      "doi": "10.1159/000548169",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Massively parallel variant-to-function mapping determines functional regulatory variants of non-small cell lung cancer.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-025-56725-w",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Migraine Genetic Susceptibility Does Not Strongly Influence Migraine Characteristics and Outcomes in a Treated, Real-World, Community Cohort.",
-      "journal": "J Clin Med",
-      "doi": "10.3390/jcm14020536",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Multimodal Prediction of Primary Open-Angle Glaucoma Using Polygenic Risk Scores and Clinical Features in a High-Risk African Ancestry Cohort.",
-      "journal": "medRxiv",
-      "doi": "10.1101/2025.09.27.25336797",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Novel polygenic risk score associates with diverticulitis in a multi-institutional, ancestrally diverse cohort.",
-      "journal": "Sci Rep",
-      "doi": "10.1038/s41598-025-26455-6",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Obstructive sleep apnea mediates genetic risk of Diabetes Mellitus in Hispanic and Latino communities.",
-      "journal": "Commun Med (Lond)",
-      "doi": "10.1038/s43856-025-01107-y",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Phenotypic Versus Genetic Mismatch of BMI and Type 2 Diabetes: Evidence From Two Prospective Cohort Studies.",
-      "journal": "Diabetes",
-      "doi": "10.2337/db24-0736",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic and Polygene x Trauma Contributions to Alcohol Use and Problems Among Black Americans.",
-      "journal": "medRxiv",
-      "doi": "10.1101/2025.05.13.25327255",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic prediction of body mass index and obesity through the life course and across ancestries.",
-      "journal": "Nat Med",
-      "doi": "10.1038/s41591-025-03827-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic Prediction of Peripheral Artery Disease and Major Adverse Limb Events.",
-      "journal": "JAMA Cardiol",
-      "doi": "10.1001/jamacardio.2025.1182",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic risk and trajectories of depressive symptoms in diverse adolescents: Gene-environment interplay with family conflict and parental acceptance.",
-      "journal": "Dev Psychopathol",
-      "doi": "10.1017/s0954579425101028",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic Risk for Substance Use Disorders as Predictors of Substance Use Initiation Among African American Youth.",
-      "journal": "J Stud Alcohol Drugs",
-      "doi": "10.15288/jsad.23-00397",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic Risk Prediction for Normal-Tension Glaucoma.",
-      "journal": "Invest Ophthalmol Vis Sci",
-      "doi": "10.1167/iovs.66.9.4",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic risk score for breast cancer risk prediction in Asian BRCA1 and BRCA2 pathogenic variants carriers.",
-      "journal": "NPJ Breast Cancer",
-      "doi": "10.1038/s41523-025-00820-0",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic risk score for type 2 diabetes shows context-dependent effects across populations.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-025-63546-4",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic risk scores for pan-cancer risk prediction in the Chinese population: A population-based cohort study based on the China Kadoorie Biobank.",
-      "journal": "PLoS Med",
-      "doi": "10.1371/journal.pmed.1004534",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic risk scores improve CAD risk prediction in individuals at borderline and intermediate clinical risk.",
-      "journal": "NPJ Cardiovasc Health",
-      "doi": "10.1038/s44325-025-00049-7",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic scores for obstructive sleep apnoea reveal pathways contributing to cardiovascular disease.",
-      "journal": "EBioMedicine",
-      "doi": "10.1016/j.ebiom.2025.105790",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic Scores of Cardiometabolic Risk Factors in American Indian Adults.",
-      "journal": "JAMA Netw Open",
-      "doi": "10.1001/jamanetworkopen.2025.0535",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Polygenic scores of Core 1 Alzheimer's disease biomarkers predict early cognitive and pathological change.",
-      "journal": "Alzheimers Dement",
-      "doi": "10.1002/alz.70937",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Population-specific polygenic risk scores for people of Han Chinese ancestry.",
-      "journal": "Nature",
-      "doi": "10.1038/s41586-025-09350-y",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Post-traumatic stress and genetic interactions affect tobacco and alcohol use after trauma: findings from a multi-ancestry cohort.",
-      "journal": "Transl Psychiatry",
-      "doi": "10.1038/s41398-025-03593-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Precision Medicine in Cardiovascular Disease Prevention: Clinical Validation of Multi-Ancestry Polygenic Risk Scores in a U.S. Cohort.",
-      "journal": "Nutrients",
-      "doi": "10.3390/nu17050926",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Predicting Thoracic Aortic Dissection in a Diverse Biobank Using a Polygenic Risk Score.",
-      "journal": "JACC Adv",
-      "doi": "10.1016/j.jacadv.2025.101743",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Predictive capabilities of polygenic scores in an East-Asian population-based cohort: the Singapore Chinese health study.",
-      "journal": "Commun Biol",
-      "doi": "10.1038/s42003-025-08675-8",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Predictive Models for Type 2 Diabetes Mellitus in Han Chinese with Insights into Cross-Population Applicability and Demographic Specific Risk Factors.",
-      "journal": "Diabetes Metab J",
-      "doi": "10.4093/dmj.2024.0319",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Predictive Power of Polygenic Risk Scores for Intraocular Pressure or Vertical Cup-Disc Ratio.",
-      "journal": "JAMA Ophthalmol",
-      "doi": "10.1001/jamaophthalmol.2024.4856",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Recurrent Stroke Prediction by Applying a Stroke Polygenic Risk Score in the Japanese Population.",
-      "journal": "Stroke",
-      "doi": "10.1161/strokeaha.124.047786",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Stratifying lung adenocarcinoma risk with multi-ancestry polygenic risk scores in East Asian never-smokers.",
-      "journal": "J Natl Cancer Inst",
-      "doi": "10.1093/jnci/djaf272",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Superior performance of two combined polygenic scores for predicting skin cancer risk and differentiating risk of melanoma from keratinocyte carcinomas in two cohorts.",
-      "journal": "JAAD Int",
-      "doi": "10.1016/j.jdin.2025.03.004",
-      "category": "Method applications"
-    },
-    {
       "year": 2025,
-      "title": "The impact of the COVID-19 pandemic on alcohol use disorder symptoms: Testing interactions with polygenic risk.",
-      "journal": "J Am Coll Health",
-      "doi": "10.1080/07448481.2024.2308255",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "The roles of adverse childhood experiences and genetic liability in risk for suicidal thoughts and behaviors: A factor analytic approach",
-      "journal": "J Affect Disord",
-      "doi": "10.1016/j.jad.2025.04.136",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Trans-ancestry Genome-Wide Analyses in UK Biobank Yield Novel Risk Loci for Major Depression.",
-      "journal": "medRxiv",
-      "doi": "10.1101/2025.02.22.25322721",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Trans-ancestry genome-wide study of depression identifies 697 associations implicating cell types and pharmacotherapies.",
-      "journal": "Cell",
-      "doi": "10.1016/j.cell.2024.12.002",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Trans-ancestry GWAS identifies 59 loci and improves risk prediction and fine-mapping for kidney stone disease.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-025-58782-7",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Transcriptional and translational genetic control in blood contributes significantly to complex trait heritability and polygenic prediction",
-      "journal": "medRxiv",
-      "doi": "10.1101/2025.05.24.25328265",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Transdiagnostic and Disorder-Level Genome-Wide Association Studies Enhance Precision of Substance Use and Psychiatric Genetic Risk Profiles in African and European Ancestries",
-      "journal": "Biol Psychiatry",
-      "doi": "10.1016/j.biopsych.2025.04.021",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Transfer Learning Prediction of Early Exposures and Genetic Risk Score on Adult Obesity in Two Minority Cohorts.",
-      "journal": "Prev Sci",
-      "doi": "10.1007/s11121-025-01781-3",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Transferability of European-derived Alzheimer's disease polygenic risk scores across multiancestry populations.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-025-02227-w",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Whole-genome sequencing analysis of Japanese autism spectrum disorder trios.",
-      "journal": "Psychiatry Clin Neurosci",
-      "doi": "10.1111/pcn.13767",
-      "category": "Method applications"
-    },
-    {
-      "year": 2025,
-      "title": "Whole-genome sequencing identifies novel loci for keratoconus and facilitates risk stratification in a Han Chinese population.",
-      "journal": "Eye Vis (Lond)",
-      "doi": "10.1186/s40662-024-00421-1",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "A genetic association study of iron absorption in adults of East Asian or Northern European ancestry from the Iron Genes in East Asian and Northern European Adults Study (FeGenes).",
-      "journal": "Am J Clin Nutr",
-      "doi": "10.1016/j.ajcnut.2026.101298",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "A multi-ancestry polygenic risk score for body mass index predicts longitudinal weight change.",
-      "journal": "Genome Med",
-      "doi": "10.1186/s13073-026-01741-8",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "A multiancestry polygenic risk score for Alzheimer's disease is associated with cognitive decline and neuropathological hallmarks in diverse populations.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-026-02722-8",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "A multiancestry polygenic risk score improves stratification in patients with hypertrophic cardiomyopathy.",
-      "journal": "Nat Cardiovasc Res",
-      "doi": "10.1038/s44161-026-00866-8",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "A Polygenic Score for Smoking Persistence Captures Differences in Cessation Age",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.10.22.26366250",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Ancestry-Calibrated Polygenic Risk Scores Predict PTSD Trajectories in Recent Trauma Survivors and Interact with Neighborhood Resources.",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.07.17.26358149",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Association of polygenic risk scores with low-density lipoprotein cholesterol levels and control: findings from the Hispanic Community Health Study/Study of Latinos (HCHS/SOL)",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.09.16.26363269",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Autism Heterogeneity Related to Preterm Birth: Multi-Ancestry Results From the Simons Foundation Powering Autism Research for Knowledge Sample.",
-      "journal": "Biol Psychiatry Glob Open Sci",
-      "doi": "10.1016/j.bpsgos.2025.100614",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Bridging the Genomic Equity Gap with Context-Enhanced Risk Stratification in American Indians: the Strong Heart Study.",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.02.08.26345859",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Burden of Non-Communicable Diseases Attributable to Polygenic Risk and Its Association with Healthcare Utilization in Taiwan",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.10.07.26365010",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Can Depression Polygenic Risk Score Predict Postinfective Fatigue Syndrome (PIFS) in the Dubbo Infection Outcomes Study (DIOS)?",
-      "journal": "Twin Res Hum Genet",
-      "doi": "10.1017/thg.2026.10098",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Childhood Correlates of Genetic Propensity to Personality Traits.",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.09.10.26362760",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Contextualizing the Utility of Polygenic Risk Scores using Absolute Risk Models in Diverse Ancestry Populations.",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.06.03.26354842",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Cross-ancestry and cross-disorder transferability of polygenic risk scores for obsessive-compulsive disorder.",
-      "journal": "Transl Psychiatry",
-      "doi": "10.1038/s41398-026-04395-7",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Cross-ancestry genetic architecture reveals shared biological pathways of major psychiatric disorders.",
-      "journal": "Mol Psychiatry",
-      "doi": "10.1038/s41380-026-03541-3",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Cross-ancestry polygenic risk scores enhance Alzheimer's disease risk prediction in multiethnic cohorts.",
-      "journal": "Alzheimers Dement",
-      "doi": "10.1002/alz.71529",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Development and Validation of a Clinical Polygenic Risk Report in U.S.-Based Health Systems for 8 Cardiovascular Conditions.",
-      "journal": "J Am Coll Cardiol",
-      "doi": "10.1016/j.jacc.2026.03.035",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Development and validation of a multiancestry and multitrait polygenic risk score for lung cancer.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-026-74964-3",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Development and validation of a trans-ancestry polygenic risk score for type 1 diabetes.",
-      "journal": "Diabetologia",
-      "doi": "10.1007/s00125-026-06706-5",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Development and Validation of a Type 1 Diabetes Multi-Ancestry Polygenic Score.",
-      "journal": "Diabetes",
-      "doi": "10.2337/db25-0772",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Enhancing glaucoma prediction across ancestries: integrating functional annotation into multi-trait polygenic risk scores.",
-      "journal": "Front Genet",
-      "doi": "10.3389/fgene.2026.1842316",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Evaluating a Polygenic Risk Score for Hepatocellular Carcinoma in Multiethnic Cirrhosis Patients in Texas.",
-      "journal": "Cancer Med",
-      "doi": "10.1002/cam4.72375",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Evaluating the impact of family history and polygenic risk scores on cardiometabolic disease risk.",
-      "journal": "BMC Med",
-      "doi": "10.1186/s12916-026-04666-6",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Evidence of genetic susceptibility to immune-related dermatitis in patients with melanoma treated with immune checkpoint inhibitors.",
-      "journal": "Melanoma Res",
-      "doi": "10.1097/cmr.0000000000001118",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Exome-wide rare variant genetic load is associated with cognition, intellectual disability and psychiatric disorders in population-based cohorts",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.10.13.26365349",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Explicitly modeling genetic ancestry to improve polygenic prediction accuracy for height in a large, admixed cohort of US Latinos: Findings from HCHS/SOL.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2026.100597",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Gene by environment interaction effects on the metabolic subtype of Polycystic Ovary Syndrome in Hispanic Community Health Study/Study of Latinos.",
-      "journal": "Front Genet",
-      "doi": "10.3389/fgene.2026.1801152",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Generalisability of Maternal Genetic Risk Score for Birth Weight Across Racial Identity and Ancestry: A Secondary Analysis of a Prospective Cohort Study.",
-      "journal": "BJOG",
-      "doi": "10.1111/1471-0528.70088",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "GeneSIS: enhancing transferability of polygenic scores with variant-level gene-by-sex interaction effects.",
-      "journal": "bioRxiv",
-      "doi": "10.64898/2026.09.14.751452",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genetic and sociodemographic factors associated with trajectories of physical and mental health multimorbidity in a South Asian cohort in the UK: A multistate modelling analysis.",
-      "journal": "PLoS Med",
-      "doi": "10.1371/journal.pmed.1004844",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genetic architecture and polygenic prediction of self-reported response to selective serotonin reuptake inhibitors in individuals with depression: a genome-wide meta-analysis",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.11.11.26367161",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genetic architecture of social anxiety disorder: examining moderation by rural-urban residential environment",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.11.13.26367930",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genetic correlates of self-harm hospitalization: Insights from polygenic scores in the Taiwan Biobank.",
-      "journal": "J Affect Disord",
-      "doi": "10.1016/j.jad.2025.120464",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genetic drivers of etiologic heterogeneity in thyroid cancer.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-026-75111-8",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genetic nurture and direct genetic transmission effects on body mass index across age",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.08.31.26361795",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genetic prediction of colorectal cancer risk in six major ancestries provides insights to streamline practice screening guidelines",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.08.10.26360074",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genetic substructure in Latin American individuals reveals novel associations, mechanistic insights, and variable polygenic risk score transferability for alcohol traits",
-      "journal": "Res Sq",
-      "doi": "10.21203/rs.3.rs-8789707/v1",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genome-wide analysis of social behaviour across social domains, reporters and developmental stages: a meta-regression approach.",
-      "journal": "Nat Hum Behav",
-      "doi": "10.1038/s41562-026-02551-z",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genome-wide association analyses highlight the neuronal contribution to multiple sclerosis susceptibility.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-026-02731-7",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genome-wide association study and polygenic risk score analysis for bipolar disorder in the Korean population.",
-      "journal": "Asian J Psychiatr",
-      "doi": "10.1016/j.ajp.2026.105034",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genome-wide association study identifies novel and confirms established loci associated with serum lipids levels in Brazilians.",
-      "journal": "Hum Genet",
-      "doi": "10.1007/s00439-025-02811-4",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genome-Wide Association Study of Corneal Dystrophy Uncovers Novel Risk Loci and Enables Improved Polygenic Prediction of Fuchs Endothelial Corneal Dystrophy.",
-      "journal": "Invest Ophthalmol Vis Sci",
-      "doi": "10.1167/iovs.67.10.40",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genome-wide association study of myopia progression in Chinese adolescents and application of polygenic risk score prediction.",
-      "journal": "Front Chem",
-      "doi": "10.3389/fchem.2026.1778732",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genome-wide meta-analyses of cross substance use disorders in diverse populations.",
-      "journal": "Mol Psychiatry",
-      "doi": "10.1038/s41380-025-03294-5",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genome-wide meta-analysis across East Asian and European populations provides insights into the molecular basis of lung cancer.",
-      "journal": "Genome Med",
-      "doi": "10.1186/s13073-026-01666-2",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genome-wide meta-analysis of quantitatively measured generalized anxiety symptoms in individuals of European ancestry.",
-      "journal": "Nat Hum Behav",
-      "doi": "10.1038/s41562-026-02476-7",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Genomic insights into substance use and disinhibitory disorders.",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.02.09.26344198",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Improved polygenic risk prediction models for breast cancer subtypes in women of African ancestry.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-026-02501-5",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Improving Consistency in Colorectal Cancer Genetic Risk Assessment and Return of Results Through an Integrated Polygenic Risk Score",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.11.06.26367439",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Incorporating dietary information to enhance polygenic prediction models with applications to body mass index and type 2 diabetes.",
-      "journal": "Genes Nutr",
-      "doi": "10.1186/s12263-026-00811-1",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Inherited predisposition to increased systemic inflammation predicts a broad class of disease phenotypes.",
-      "journal": "HGG Adv",
-      "doi": "10.1016/j.xhgg.2026.100671",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Integrating Multi-Ancestry Polygenic Risk Scores and Wearable Data to Detect Depression and Gene-Environment Interactions in Youth",
-      "journal": "Biol Psychiatry",
-      "doi": "10.1016/j.biopsych.2026.03.354",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Integrating multi-polygenic scores for enhanced prediction of antidepressant treatment outcomes in an East Asian population.",
-      "journal": "Neuropsychopharmacology",
-      "doi": "10.1038/s41386-025-02269-y",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Integrating polygenic and transcriptional risk scores for detecting Alzheimer's disease.",
-      "journal": "Alzheimers Dement",
-      "doi": "10.1002/alz.71408",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Integrating Polygenic Scores and Family History for Type 2 Diabetes Prediction in an East Asian Population: Insights From the Taiwan Biobank.",
-      "journal": "Diabetes",
-      "doi": "10.2337/db25-0357",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Joint Longitudinal Hazard Modeling Distinguishes Polygenic Effects on Dementia via Premorbid Cognitive Function and Aging-Related Decline",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.11.06.26367441",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "KidneyGenAfrica multi-cohort Genome-wide association study and polygenic prediction of kidney function in 110,000 Africans.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-026-69367-3",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Limited transferability of European-based body mass index and blood pressure polygenic scores to admixed Brazilian cohorts.",
-      "journal": "Front Med (Lausanne)",
-      "doi": "10.3389/fmed.2026.1771205",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Longitudinal prediction of adolescent depression from environmental and polygenic risk scores.",
-      "journal": "Mol Psychiatry",
-      "doi": "10.1038/s41380-026-03934-4",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Machine learning prediction of hypertension integrating polygenic risk scores in inner Eurasian populations.",
-      "journal": "Front Cardiovasc Med",
-      "doi": "10.3389/fcvm.2026.1843103",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Machine Learning-Derived Subtypes of Autism Reveal Distinct Genetic Contributions from Common and Rare Variants",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.10.19.26365670",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Mapping the genetic landscape of the age at onset and severity of eating disorder symptoms.",
-      "journal": "Br J Psychiatry",
-      "doi": "10.1192/bjp.2026.10763",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Metabolic polygenic risk scores for prediction of obesity, type 2 diabetes, and related morbidities.",
-      "journal": "Cell Metab",
-      "doi": "10.1016/j.cmet.2026.02.009",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Multi-ancestry genetic analysis of lung function identifies candidate causal variants and improves polygenic prediction",
-      "journal": "Cell Rep",
-      "doi": "10.1016/j.celrep.2026.118310",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Multi-ancestry genome-wide association analyses of refractive error augment genetic discovery and polygenic prediction.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-026-02576-0",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Multi-ancestry genome-wide association study and meta-analysis of stimulant use disorder reveals biology and relationships to other psychiatric disorders",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.06.05.26354997",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Multi-ancestry polygenic risk scores for the prediction of type 2 diabetes and complications in diverse ancestries.",
-      "journal": "Lancet Diabetes Endocrinol",
-      "doi": "10.1016/s2213-8587(25)00405-x",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Multi-Ancestry, Multitrait Polygenic Risk Scores for Myopia: Improved Accuracy and Clinical Potential.",
-      "journal": "Twin Res Hum Genet",
-      "doi": "10.1017/thg.2026.10067",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Multi-Omics Integration Improves Polygenic Risk Prediction for Lipid Traits: A Multi-Ancestry Study in UK Biobank.",
-      "journal": "Genes (Basel)",
-      "doi": "10.3390/genes17070840",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Multi-trait polygenic risk scores improve genomic prediction of atrial fibrillation across diverse ancestries.",
-      "journal": "Nat Commun",
-      "doi": "10.1038/s41467-026-72708-x",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Multi-trait polygenic scores for COPD and COPD exacerbations implicate druggable proteins",
-      "journal": "JCI Insight",
-      "doi": "10.1172/jci.insight.199951",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Multimodal deep learning enhances genomic risk prediction for cardiometabolic diseases.",
-      "journal": "Brief Bioinform",
-      "doi": "10.1093/bib/bbag550",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Multimodal gene prioritization reveals nonlinear regulatory architecture in childhood-onset asthma",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.07.14.26357983",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Osteoporosis genetic risk prediction using bone mineral density polygenic scores in Japanese: TMM CommCohort study.",
-      "journal": "J Hum Genet",
-      "doi": "10.1038/s10038-026-01498-3",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Participant ascertainment is differentially related to phenotypic characteristics and alcohol-related genetic liability in a sample with severe alcohol use disorder.",
-      "journal": "Alcohol Clin Exp Res (Hoboken)",
-      "doi": "10.1111/acer.70276",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Pathway-specific polygenic risk scores for blood pressure traits in a West African cohort.",
-      "journal": "Front Cardiovasc Med",
-      "doi": "10.3389/fcvm.2026.1707809",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Performance of Polygenic Risk Scores for Atherosclerotic Cardiovascular Disease in the All of Us Program.",
-      "journal": "Circ Genom Precis Med",
-      "doi": "10.1161/circgen.125.005382",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Phenome-Wide Associations of Polygenic Scores for Schizophrenia and Major Depression in 100,000 Chinese Adults.",
-      "journal": "Biol Psychiatry Glob Open Sci",
-      "doi": "10.1016/j.bpsgos.2025.100681",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic Liability for Major Psychiatric Disorders and Clinical Features of Schizophrenia",
-      "journal": "Am J Med Genet B Neuropsychiatr Genet",
-      "doi": "10.1002/ajmg.b.70039",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic prediction of actinic keratosis identifies transplant recipients at risk of extreme lesion burden.",
-      "journal": "Am J Transplant",
-      "doi": "10.1016/j.ajt.2026.08.006",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic Prediction of Depression Liability Reveals Broad Genetic Associations Across Development, Families, and Populations",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.11.06.26367433",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic predisposition modifies the associations of fish oil supplementation with circulating omega-3 fatty acids: A cross-sectional gene-diet interaction study.",
-      "journal": "Clin Nutr",
-      "doi": "10.1016/j.clnu.2026.106774",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic Risk for Cardiometabolic and Cardiovascular Disease in a Multiethnic Cohort of Breast Cancer Survivors.",
-      "journal": "JACC CardioOncol",
-      "doi": "10.1016/j.jaccao.2025.10.004",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic risk score and phenome-wide association study of the Epstein-Barr virus antibody response.",
-      "journal": "Front Genet",
-      "doi": "10.3389/fgene.2026.1786510",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic risk score and risk of drug-induced liver injury after initiating antiretroviral therapy in people living with HIV.",
-      "journal": "Pharmacogenomics",
-      "doi": "10.1080/14622416.2026.2698921",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic risk score from steroid-sensitive nephrotic syndrome GWAS indicates overlapping genetic basis with steroid-resistant cases.",
-      "journal": "Sci Rep",
-      "doi": "10.1038/s41598-026-38189-0",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic risk scores and Parkinson's disease in South Africa advancing ancestry informed disease prediction.",
-      "journal": "PLoS Genet",
-      "doi": "10.1371/journal.pgen.1012064",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic Risk Scores for Breast Cancer Among African American Women With High Risk.",
-      "journal": "JAMA Netw Open",
-      "doi": "10.1001/jamanetworkopen.2026.19285",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic risk scores, adiposity, and disease transition in type 2 diabetes and colorectal cancer comorbidity: a population-based Chinese cohort study.",
-      "journal": "BMC Cancer",
-      "doi": "10.1186/s12885-026-16806-5",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic scores for risk of pancreatic ductal adenocarcinoma: evaluation of novel and published models.",
-      "journal": "NPJ Precis Oncol",
-      "doi": "10.1038/s41698-026-01479-x",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Population-specific polygenic risk for Alzheimer’s disease is associated with Mini-Mental State Examination-based cognitive decline in a Japanese cohort",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.03.26.26349120",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Quantifying the utility of type 2 diabetes polygenic risk score for predicting incident diabetes: an analysis of large US-based cohort studies.",
-      "journal": "BMC Med Genomics",
-      "doi": "10.1186/s12920-026-02386-7",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "S4-Oligo: optimizing polygenic score methods for clinical deployment",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.10.16.26365773",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Spatially-integrated Ancestry Polygenic Risk Mapping for Diabetes: A Geographic-adjusted Genetic Scoring Framework",
-      "journal": "Journal of Advanced Trends in Medical Research",
-      "doi": "10.4103/atmr.atmr_15_26",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Step change in glaucoma polygenic risk score performance enables clinical utility.",
-      "journal": "Ophthalmology",
-      "doi": "10.1016/j.ophtha.2026.10.013",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Temporal shifts in polygenic traits track major epidemics in Western Eurasia.",
-      "journal": "bioRxiv",
-      "doi": "10.64898/2026.04.07.717059",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Testing the performance of polygenic scores for multiple traits to explain cerebral palsy in two independent cohorts.",
-      "journal": "EBioMedicine",
-      "doi": "10.1016/j.ebiom.2026.106208",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "The Contributions of Multiple Polygenic Scores in Predicting Liability for Major Depressive Disorder and Its Comorbidity with Alcohol Use Disorder.",
-      "journal": "Behav Genet",
-      "doi": "10.1007/s10519-026-10263-3",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "The genetic risk of mental health disorders in children from diverse population-based cohorts is modulated by poverty.",
-      "journal": "Res Sq",
-      "doi": "10.21203/rs.3.rs-8592737/v1",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Toward Clinical Implementation of Polygenic Scores for Substance Use Disorders: A Multi-Ancestry Study",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.07.03.26357210",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Toward Population-Level Brain AVM Screening: Construction and Evaluation of a Two-Step Genetic Risk Model Incorporating Rare Mendelian Variants and a Novel Polygenic Risk Score",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.09.13.26362963",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Utility of polygenic risk scores in diagnostic genetic testing for dilated cardiomyopathy",
-      "journal": "medRxiv",
-      "doi": "10.64898/2026.01.20.26344484",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Validated Polygenic Risk Scores Complement Monogenic Testing in South Asian Patients With Familial Hypercholesterolemia.",
-      "journal": "JACC Asia",
-      "doi": "10.1016/j.jacasi.2026.06.007",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Validation of fracture-derived polygenic scores with FRAX for fracture risk prediction in postmenopausal women.",
-      "journal": "Arch Osteoporos",
-      "doi": "10.1007/s11657-026-01740-7",
-      "category": "Method applications"
-    },
-    {
-      "year": 2026,
-      "title": "Youth Correlates of Genetic Liability to Substance Use Disorders",
-      "journal": "Biol Psychiatry Glob Open Sci",
-      "doi": "10.1016/j.bpsgos.2026.100835",
-      "category": "Method applications"
-    },
-    {
-      "year": 2021,
-      "title": "The Propagation of Racial Disparities in Cardiovascular Genomics Research.",
-      "journal": "Circ Genom Precis Med",
-      "doi": "10.1161/circgen.121.003178",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "Challenges and Opportunities for Developing More Generalizable Polygenic Risk Scores.",
-      "journal": "Annu Rev Biomed Data Sci",
-      "doi": "10.1146/annurev-biodatasci-111721-074830",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "Construction and Application of Polygenic Risk Scores in Autoimmune Diseases.",
-      "journal": "Front Immunol",
-      "doi": "10.3389/fimmu.2022.889296",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "Cross-ancestry genomic research: time to close the gap.",
-      "journal": "Neuropsychopharmacology",
-      "doi": "10.1038/s41386-022-01365-7",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "Diversity in Polygenic Risk of Primary Open-Angle Glaucoma.",
-      "journal": "Genes (Basel)",
-      "doi": "10.3390/genes14010111",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "Polygenic Risk Score in African populations: progress and challenges.",
-      "journal": "F1000Res",
-      "doi": "10.12688/f1000research.76218.2",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "Polygenic Risk Scores for Cardiovascular Disease: A Scientific Statement From the American Heart Association.",
-      "journal": "Circulation",
-      "doi": "10.1161/cir.0000000000001077",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "Polygenic Risk Scores in Alzheimer's Disease Genetics: Methodology, Applications, Inclusion, and Diversity.",
+      "title": "Risk score roulette: A cautionary tale of polygenic risk score reliability.",
       "journal": "J Alzheimers Dis",
-      "doi": "10.3233/jad-220025",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "Polygenic risk, population structure and ongoing difficulties with race in human genetics.",
-      "journal": "Philos Trans R Soc Lond B Biol Sci",
-      "doi": "10.1098/rstb.2020.0427",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "The Danger of Genetic Risk Scores for Worsening Race-Based Disparities in Healthcare",
-      "journal": "Harv Med Stud Rev",
-      "doi": "10.65539/87xk2m02",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "Type 1 diabetes in diverse ancestries and the use of genetic risk scores.",
-      "journal": "Lancet Diabetes Endocrinol",
-      "doi": "10.1016/s2213-8587(22)00159-0",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2022,
-      "title": "Use of Polygenic Risk Scores for Coronary Heart Disease in Ancestrally Diverse Populations.",
-      "journal": "Curr Cardiol Rep",
-      "doi": "10.1007/s11886-022-01734-0",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2023,
-      "title": "Genetic heterogeneity in cardiovascular disease across ancestries: Insights for mechanisms and therapeutic intervention.",
-      "journal": "Camb Prism Precis Med",
-      "doi": "10.1017/pcm.2022.13",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2023,
-      "title": "Implementing Reporting Standards for Polygenic Risk Scores for Atherosclerotic Cardiovascular Disease.",
-      "journal": "Curr Atheroscler Rep",
-      "doi": "10.1007/s11883-023-01104-3",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2023,
-      "title": "Polygenic risk scores for disease risk prediction in Africa: current challenges and future directions.",
-      "journal": "Genome Med",
-      "doi": "10.1186/s13073-023-01245-9",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2023,
-      "title": "Strategies for the Genomic Analysis of Admixed Populations.",
-      "journal": "Annu Rev Biomed Data Sci",
-      "doi": "10.1146/annurev-biodatasci-020722-014310",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2023,
-      "title": "Transferability of polygenic risk score among diverse ancestries",
-      "journal": "Clin Transl Discov",
-      "doi": "10.1002/ctd2.226",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2024,
-      "title": "Advancements and limitations in polygenic risk score methods for genomic prediction: a scoping review.",
-      "journal": "Hum Genet",
-      "doi": "10.1007/s00439-024-02716-8",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2024,
-      "title": "Cross-population applications of genomics to understand the risk of multifactorial traits involving inflammation and immunity.",
-      "journal": "Camb Prism Precis Med",
-      "doi": "10.1017/pcm.2023.25",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2024,
-      "title": "Exploring the role of underrepresented populations in polygenic risk scores for neurodegenerative disease risk prediction.",
-      "journal": "Front Neurosci",
-      "doi": "10.3389/fnins.2024.1380860",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2024,
-      "title": "Polygenic Risk Scores and Genetically Complex Eye Disease.",
-      "journal": "Annu Rev Vis Sci",
-      "doi": "10.1146/annurev-vision-102122-103958",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2024,
-      "title": "Principles and methods for transferring polygenic risk scores across global populations.",
-      "journal": "Nat Rev Genet",
-      "doi": "10.1038/s41576-023-00637-2",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2024,
-      "title": "Promoting equity in polygenic risk assessment through global collaboration.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-024-01843-2",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2024,
-      "title": "Recent advances in polygenic scores: translation, equitability, methods and FAIR tools.",
-      "journal": "Genome Med",
-      "doi": "10.1186/s13073-024-01304-9",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2024,
-      "title": "Towards fair and clinically relevant polygenic predictions",
-      "journal": "Trends Genet",
-      "doi": "10.1016/j.tig.2024.04.002",
-      "category": "Reviews focused on cross-population PRSs"
+      "doi": "10.1177/13872877251375098",
+      "category": "Benchmark studies"
     },
     {
       "year": 2025,
-      "title": "Bridging Genomic Research Disparities in Osteoporosis GWAS: Insights for Diverse Populations.",
-      "journal": "Curr Osteoporos Rep",
-      "doi": "10.1007/s11914-025-00917-2",
-      "category": "Reviews focused on cross-population PRSs"
+      "title": "The accuracy of polygenic score models for BMI and Type II diabetes in the Native Hawaiian population.",
+      "journal": "Commun Biol",
+      "doi": "10.1038/s42003-025-08050-7",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2025,
-      "title": "Clinical use of polygenic scores in type 2 diabetes: challenges and possibilities.",
-      "journal": "Diabetologia",
-      "doi": "10.1007/s00125-025-06419-1",
-      "category": "Reviews focused on cross-population PRSs"
+      "year": 2024,
+      "title": "Benchmarking multi-ancestry prostate cancer polygenic risk scores in a real-world cohort.",
+      "journal": "PLoS Comput Biol",
+      "doi": "10.1371/journal.pcbi.1011990",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2025,
-      "title": "Diabetes mellitus polygenic risk scores: heterogeneity and clinical translation.",
-      "journal": "Nat Rev Endocrinol",
-      "doi": "10.1038/s41574-025-01132-w",
-      "category": "Reviews focused on cross-population PRSs"
+      "year": 2024,
+      "title": "Multi-ancestry polygenic risk scores for venous thromboembolism.",
+      "journal": "Hum Mol Genet",
+      "doi": "10.1093/hmg/ddae097",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2025,
-      "title": "Diversifying Psychiatric Genomics: Globally Inclusive Strategies Toward Health Equity.",
-      "journal": "Psychiatr Clin North Am",
-      "doi": "10.1016/j.psc.2025.01.003",
-      "category": "Reviews focused on cross-population PRSs"
+      "year": 2024,
+      "title": "Polygenic risk score portability for common diseases across genetically diverse populations.",
+      "journal": "Hum Genomics",
+      "doi": "10.1186/s40246-024-00664-y",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2025,
-      "title": "Opportunities and challenges of local ancestry in genetic association analyses.",
+      "year": 2023,
+      "title": "Comparing Pruning and Thresholding with Continuous Shrinkage Polygenic Score Methods in a Large Sample of Ancestrally Diverse Adolescents from the ABCD Study®.",
+      "journal": "Behav Genet",
+      "doi": "10.1007/s10519-023-10139-w",
+      "category": "Benchmark studies"
+    },
+    {
+      "year": 2023,
+      "title": "Evaluating approaches for constructing polygenic risk scores for prostate cancer in men of African and European ancestry.",
       "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2025.03.004",
-      "category": "Reviews focused on cross-population PRSs"
+      "doi": "10.1016/j.ajhg.2023.05.010",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2025,
-      "title": "Recommendations for responsible use of population descriptors in polygenic risk score development.",
-      "journal": "Nat Genet",
-      "doi": "10.1038/s41588-025-02395-9",
-      "category": "Reviews focused on cross-population PRSs"
+      "year": 2023,
+      "title": "Evaluating the use of blood pressure polygenic risk scores across race/ethnic background groups.",
+      "journal": "Nat Commun",
+      "doi": "10.1038/s41467-023-38990-9",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2026,
-      "title": "Clinical translation of polygenic scores for prostate cancer screening.",
-      "journal": "Nat Rev Urol",
-      "doi": "10.1038/s41585-025-01095-7",
-      "category": "Reviews focused on cross-population PRSs"
+      "year": 2023,
+      "title": "Evaluation of optimal methods and ancestries for calculating polygenic risk scores in East Asian population.",
+      "journal": "Sci Rep",
+      "doi": "10.1038/s41598-023-45859-w",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2026,
-      "title": "Development and application of type 1 diabetes polygenic scores across diverse populations.",
-      "journal": "Diabetologia",
-      "doi": "10.1007/s00125-026-06831-1",
-      "category": "Reviews focused on cross-population PRSs"
+      "year": 2023,
+      "title": "Polygenic prediction across populations is influenced by ancestry, genetic architecture, and methodology.",
+      "journal": "Cell Genom",
+      "doi": "10.1016/j.xgen.2023.100408",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2026,
-      "title": "Evidence standards for multi-ancestry polygenic prediction.",
-      "journal": "Genome Biol",
-      "doi": "10.1186/s13059-026-04187-8",
-      "category": "Reviews focused on cross-population PRSs"
+      "year": 2023,
+      "title": "Polygenic risk scores for prediction of breast cancer in Korean women.",
+      "journal": "Int J Epidemiol",
+      "doi": "10.1093/ije/dyac206",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2026,
-      "title": "From Monogenic Variants to Polygenic Risk Scores in Inherited Cardiomyopathies: Clinical Utility, Ancestry Gaps, and Future Implementation in Arab Populations.",
-      "journal": "Genes (Basel)",
-      "doi": "10.3390/genes17101312",
-      "category": "Reviews focused on cross-population PRSs"
+      "year": 2022,
+      "title": "Assessing polygenic risk score models for applications in populations with under-represented genomics data: an example of Vietnam.",
+      "journal": "Brief Bioinform",
+      "doi": "10.1093/bib/bbac459",
+      "category": "Benchmark studies"
     },
     {
-      "year": 2026,
-      "title": "Improving Polygenic Risk Prediction for Atherosclerotic Cardiovascular Disease in East Asian Populations.",
-      "journal": "JACC Asia",
-      "doi": "10.1016/j.jacasi.2026.04.038",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2026,
-      "title": "Incorporating polygenic risk scores and social determinants of health across populations: Considerations and best practices in research.",
-      "journal": "Am J Hum Genet",
-      "doi": "10.1016/j.ajhg.2026.02.007",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic Risk Score for Cancer in African Population: A Systematic Review.",
-      "journal": "Ann Hum Genet",
-      "doi": "10.1111/ahg.70016",
-      "category": "Reviews focused on cross-population PRSs"
-    },
-    {
-      "year": 2026,
-      "title": "Polygenic risk score translation across diverse populations.",
-      "journal": "Front Cardiovasc Med",
-      "doi": "10.3389/fcvm.2026.1870807",
-      "category": "Reviews focused on cross-population PRSs"
+      "year": 2022,
+      "title": "Polygenic risk scores for prediction of breast cancer risk in Asian populations.",
+      "journal": "Genet Med",
+      "doi": "10.1016/j.gim.2021.11.008",
+      "category": "Benchmark studies"
     }
   ],
   "cutoff": "2026-11-23",
@@ -11502,7 +9010,7 @@
       "stability": 4,
       "compute": 2
     },
-    "definition": "Counts are derived only from Table S4 coded cohort and metric fields. Categories overlap; absence of a tag is not proof the original article omitted it."
+    "definition": "Counts are based on coded cohort and metric fields in the benchmark evidence. Categories overlap; absence of a tag is not proof the original article omitted it."
   },
   "reviewCitation": {
     "title": "Methodological evaluation and guidance for selecting cross-population polygenic risk score prediction methods",

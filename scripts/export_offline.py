@@ -94,7 +94,7 @@ window.addEventListener('hashchange',()=>render(location.hash.startsWith('#/')?l
 render(location.hash.startsWith('#/')?location.hash.slice(2):'index.html');
 '''
 for key,value in [('__PAGES__',js(pages)),('__SHARED__',js(shared)),('__ASSETS__',js(assets)),('__ALIASES__',js(aliases)),('__CATALOG__',js(catalog)),('__DECISION__',decision),('__APP__',app)]: router=router.replace(key,value)
-favicon='data:image/svg+xml;base64,'+encoded((SITE/'assets/favicon.svg').read_bytes())
+favicon='data:image/png;base64,'+encoded((SITE/'assets/zenglab-favicon.png').read_bytes())
 result='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cross-population PRS — Offline</title><link rel="icon" href="'+favicon+'"><style>'+css+'</style></head><body><noscript>Enable JavaScript to use the offline website.</noscript><script>'+router+'</script></body></html>'
 target=args.output.resolve();temp=target.with_name(target.stem+'.tmp.html');temp.write_text(result,encoding='utf8');temp.replace(target)
 print(json.dumps({'file':str(target),'size_mb':round(target.stat().st_size/1024**2,2),'pages':len(pages),'shared_fragments':len(shared),'assets':len(assets),'image_mimes':[a['type'] for a in assets.values() if a['type'].startswith('image/')]}))

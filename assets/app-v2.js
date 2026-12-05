@@ -109,7 +109,7 @@
  }
  if($('#literature-search')){
   const lib=new Map(data.library.map(r=>[r.doi,r])),controls=[['#literature-search','q'],['#literature-category','category'],['#literature-year','year']];controls.forEach(([id,key])=>setOptions(id,key));
-  function filter(){const q=$('#literature-search').value.trim().toLowerCase(),cat=$('#literature-category').value,year=$('#literature-year').value;let n=0;$$('[data-literature]').forEach(el=>{const r=lib.get(el.dataset.literature),show=(!q||q.split(/\s+/).every(w=>[r.title,r.journal,r.doi].join(' ').toLowerCase().includes(w)))&&(!cat||r.category===cat)&&(!year||String(r.year)===year);el.hidden=!show;if(show)n++});$('#literature-count').textContent=n+' of 440 publications';$('#literature-empty').hidden=n!==0;const p=new URLSearchParams();controls.forEach(([id,key])=>{if($(id).value)p.set(key,$(id).value)});updateURL(p)}controls.forEach(([id])=>$(id).addEventListener(id==='#literature-search'?'input':'change',filter));filter();
+  function filter(){const q=$('#literature-search').value.trim().toLowerCase(),cat=$('#literature-category').value,year=$('#literature-year').value;let n=0;$$('[data-literature]').forEach(el=>{const r=lib.get(el.dataset.literature),show=(!q||q.split(/\s+/).every(w=>[r.title,r.journal,r.doi].join(' ').toLowerCase().includes(w)))&&(!cat||r.category===cat)&&(!year||String(r.year)===year);el.hidden=!show;if(show)n++});$('#literature-count').textContent=n+' papers';$('#literature-empty').hidden=n!==0;const p=new URLSearchParams();controls.forEach(([id,key])=>{if($(id).value)p.set(key,$(id).value)});updateURL(p)}controls.forEach(([id])=>$(id).addEventListener(id==='#literature-search'?'input':'change',filter));filter();
  }
 
  if($('#wizard-form')){

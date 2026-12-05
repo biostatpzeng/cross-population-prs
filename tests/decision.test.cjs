@@ -1,5 +1,9 @@
 const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const vm=require('node:vm');
 const D=require('../data/catalog.json'),E=require('../assets/decision.js');
+const catalogContext={window:{}};
+vm.runInNewContext(fs.readFileSync(require.resolve('../assets/catalog.js'),'utf8'),catalogContext);
 const by=Object.fromEntries(D.methods.map(m=>[m.id,m]));let checks=0;
 function ok(value,message){assert.ok(value,message);checks++}
 const base={data:'summary',tuning:false,sourceIndividual:false,weights:true,ancestry:'discrete',ancestries:'two',resources:[],budget:'any',language:'',order:'practical',sample:'unspecified',sharing:'unspecified',ld:'matched'};
@@ -25,7 +29,9 @@ for(const m of D.methods){ok(m.runtimeMinutes?.length===2,m.name+' runtime parse
  for(const id of m.benchmarkIds){const b=D.benchmarks.find(x=>x.id===id);ok(b?.methodIds.includes(m.id),'Evidence link is reciprocal');ok(b.methods.split(',').map(s=>s.trim()).includes(m.name),'Full name exact match');}
 }
 ok(covered===15,'Exact coverage 15');ok(D.methods.length-covered===53,'53 without exact records');
-ok(D.benchmarks.length===37&&D.library.length===440,'Review snapshot preserved');
+ok(D.benchmarks.length===37&&D.library.length===84,'Core evidence-source bibliography preserved');
+ok(new Set(D.library.map(p=>p.category)).size===2,'Bibliography is limited to method and benchmark papers');
+ok(JSON.stringify(catalogContext.window.PRS_DATA)===JSON.stringify(D),'Browser catalog matches source catalog');
 ok(by['pssl'].softwareAvailability==='unavailable','Known software status explicit');
 ok(by['tl-gdes'].runtimeMinutes[1]===.5,'Seconds correctly normalized');
 ok(!D.benchmarks.some(b=>b.cohort.includes('non-EUR')&&b.ancestryTags.includes('EUR')&&!/\bEUR\b/.test(b.cohort.replace(/non-EUR/g,''))),'non-EUR must not become EUR');
@@ -35,7 +41,7 @@ ok(E.markdown([['a|b'],['x\ny']]).includes('a\\|b')&&E.markdown([['a'],['x\ny']]
 for (const [gwas, panel, expected] of [
  ['unknown','yes','conditional'], ['no','yes','excluded'], ['yes','no','excluded'], ['yes','yes','eligible']
 ]) ok(E.assess(by['prs-csx-auto'], {...base,gwas,panel}).status===expected,'Target GWAS and LD requirements');
-ok(D.coverage.metrics.association===15,'Table S4 association metrics');
+ok(D.coverage.metrics.association===15,'association metrics');
 ok(D.benchmarks.filter(b=>b.publicationType==='preprint').length===5,'Preprint filter');
 ok(!D.benchmarks[0].cohortAncestry.includes('AFR') && D.benchmarks[0].simulationAncestry.includes('AFR'),'Vietnam observed and simulated ancestry');
 ok(!D.benchmarks[0].summaryMethodIds.length,'Vietnam summary reports comparator results');

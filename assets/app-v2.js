@@ -75,6 +75,38 @@
   window.addEventListener('hashchange', openLinkedStudy);
   $('#evidence-export').onclick=()=>download('cross-population-prs-filtered-evidence.tsv',engine.delimited([['Year','Study','DOI','Cohort','Traits','Methods','Comparators','Metrics','Findings','Observed cohort ancestry','Simulation ancestry','Publication type','Reviewed methods named in findings'],...filtered.map(b=>[b.year,b.study,b.doi,b.cohort,b.phenotypes,b.methods,b.comparators,b.metrics,b.findings,b.cohortAncestry.join(', '),b.simulationAncestry.join(', '),b.publicationType,b.summaryMethodIds.map(id=>methods.get(id).name).join(', ')])],'\t'),'text/tab-separated-values;charset=utf-8');
  }
+ if ($('#original-search')) {
+  const search = $('#original-search'), method = $('#original-method');
+  setOptions('#original-method','method');
+  search.value = params.get('q') || '';
+  function filterOriginal() {
+   const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+   let papers = 0, comparisons = 0;
+   for (const paper of $$('.original-paper')) {
+    const title = paper.querySelector('summary strong').textContent;
+    const citation = paper.querySelector('.evidence-body > a').textContent;
+    let matches = 0;
+    for (const row of paper.querySelectorAll('[data-original-method]')) {
+     const text = [title,citation,row.textContent].join(' ').toLowerCase();
+     row.hidden = (method.value && method.value !== row.dataset.originalMethod) || !words.every(w => text.includes(w));
+     if (!row.hidden) matches++;
+    }
+    paper.hidden = matches === 0;
+    if (method.value && matches) paper.open = true;
+    if (matches) papers++;
+    comparisons += matches;
+   }
+   $('#original-count').textContent = papers + (papers===1?' paper':' papers') + ' · ' + comparisons + (comparisons===1?' method comparison':' method comparisons');
+   $('#original-empty').hidden = comparisons > 0;
+   const query = new URLSearchParams();
+   if (method.value) query.set('method',method.value);
+   if (search.value) query.set('q',search.value);
+   updateURL(query);
+  }
+  search.addEventListener('input',filterOriginal);
+  method.addEventListener('change',filterOriginal);
+  filterOriginal();
+ }
  if($('#literature-search')){
   const lib=new Map(data.library.map(r=>[r.doi,r])),controls=[['#literature-search','q'],['#literature-category','category'],['#literature-year','year']];controls.forEach(([id,key])=>setOptions(id,key));
   function filter(){const q=$('#literature-search').value.trim().toLowerCase(),cat=$('#literature-category').value,year=$('#literature-year').value;let n=0;$$('[data-literature]').forEach(el=>{const r=lib.get(el.dataset.literature),show=(!q||q.split(/\s+/).every(w=>[r.title,r.journal,r.doi].join(' ').toLowerCase().includes(w)))&&(!cat||r.category===cat)&&(!year||String(r.year)===year);el.hidden=!show;if(show)n++});$('#literature-count').textContent=n+' of 440 publications';$('#literature-empty').hidden=n!==0;const p=new URLSearchParams();controls.forEach(([id,key])=>{if($(id).value)p.set(key,$(id).value)});updateURL(p)}controls.forEach(([id])=>$(id).addEventListener(id==='#literature-search'?'input':'change',filter));filter();
@@ -115,7 +147,12 @@
   }
   $('#wizard-form').addEventListener('change',update);$('#wizard-reset').onclick=()=>{write(defaults);update()};$('#wizard-compare').onclick=()=>{const ids=selected;const a=document.createElement('a');a.href='compare.html?methods='+ids.join(',');document.body.appendChild(a);a.click();a.remove()};
   $('#wizard-export').onclick=()=>download('cross-population-prs-selection-report.md','# Cross-population PRS selection report\n\nReview snapshot: '+data.cutoff+'\nWebsite: '+data.reviewCitation.url+'\n\n## Conditions\n'+Object.entries(state).map(([k,v])=>'- '+k+': '+(Array.isArray(v)?v.map(x=>data.resources[x]).join('; '):v)).join('\n')+'\n\n## Eligible methods (display order, not accuracy ranking)\n'+result.eligible.map(r=>'### '+r.method.name+'\n'+r.reasons.map(x=>'- '+x).join('\n')+'\n'+r.warnings.map(x=>'- Caution: '+x).join('\n')+'\nSource: https://doi.org/'+r.method.doi).join('\n\n')+'\n\n## Conditional\n'+result.conditional.map(r=>'- '+r.method.name+': '+r.conditional.join('; ')).join('\n')+'\n\n## Excluded\n'+result.excluded.map(r=>'- '+r.method.name+': '+r.excluded.join('; ')).join('\n'));
-  const cases={eas:{...defaults,gwas:'yes',panel:'yes',budget:'minutes'},afr:{...defaults,gwas:'yes',panel:'yes',data:'tuning',sourceIndividual:false,resources:['annotations'],sample:'small',ld:'mismatch',sharing:'uncertain'},admixed:{...defaults,data:'training',tuning:true,sourceIndividual:true,ancestry:'local',ancestries:'multi',budget:'hours'}};
+  const cases={eas:{...defaults,gwas:'yes',panel:'yes',budget:'minutes'},afr:{...defaults,gwas:'yes',panel:'yes',data:'tuning',sourceIndividual:false,resources:['annotations'],sample:'small',ld:'mismatch',sharing:'uncertain'},admixed:{...defaults,data:'training',tuning:true,sourceIndividual:true,ancestry:'local',ancestries:'multi',budget:'hours'},
+   scores:{...defaults,data:'tuning',weights:true,gwas:'no',panel:'no'},
+   family:{...defaults,data:'training',weights:true,gwas:'no',panel:'no',resources:['family','prevalence']},
+   rare:{...defaults,data:'training',tuning:true,sourceIndividual:true,resources:['annotations','rare']},
+   functional:{...defaults,gwas:'yes',panel:'yes',resources:['annotations']}
+  };
   $$('[data-load-case]').forEach(b=>b.onclick=()=>{write(cases[b.dataset.loadCase]);update();$('#wizard').scrollIntoView({behavior:'smooth'});$('#wizard-data').focus({preventScroll:true})});const tabs=$$('[data-case-tab]');function showCase(id,focus=false){tabs.forEach(t=>{const yes=t.dataset.caseTab===id;t.setAttribute('aria-selected',String(yes));t.tabIndex=yes?0:-1;$('#case-'+t.dataset.caseTab).hidden=!yes;if(yes&&focus)t.focus()})}tabs.forEach((t,i)=>{t.onclick=()=>showCase(t.dataset.caseTab);t.onkeydown=e=>{if(['ArrowRight','ArrowLeft','Home','End'].includes(e.key)){e.preventDefault();const n=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;showCase(tabs[n].dataset.caseTab,true)}}});update();
  }
 

@@ -117,3 +117,11 @@ h1, h2, h3, h4 { font-family: inherit; font-weight: 700; letter-spacing: -.025em
 .study-context { color: var(--muted); font-size: var(--interface-size); }
 .case-interpretation { border-top: 1px solid var(--line); padding-top: 14px; }
 .case-interpretation h4 { margin: 0; }
+
+.evidence-sources a[aria-current="page"] { color:var(--ink); font-weight:700; text-decoration-thickness:2px; }
+.original-controls { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:18px; }
+.original-controls label { display:grid; gap:6px; font-size:var(--interface-size); font-weight:700; }
+.original-controls select,.original-controls input { width:100%; min-width:0; color:var(--ink); border:1px solid var(--line); background:white; padding:10px; font:inherit; font-weight:400; }
+.original-paper article + article { margin-top:22px; border-top:1px solid var(--line); padding-top:18px; }
+.case-tabs { display:flex; flex-wrap:wrap; gap:8px; }
+.case-tabs button { white-space:normal; text-align:left; }

@@ -198,8 +198,8 @@
       "ancestry": "Discrete source and target populations",
       "unit": "Whole-genome",
       "compute": "Estimated runtime: ~5–15 min† per trait under the reference scenario. Published benchmark: <10 min CPU time and <10 GB in the 0.1–0.3M-SNP simulations (16 threads, Fig. 1B,C) (Cai et al., 2021).¹",
-      "software": "https://med.stanford.edu/tanglab/software/XPBLUP.html",
-      "softwareNote": "https://med.stanford.edu/tanglab/software/XPBLUP.html",
+      "software": "https://github.com/tanglab/XP-BLUP",
+      "softwareNote": "https://github.com/tanglab/XP-BLUP",
       "study": "Leveraging multi-ethnic evidence for risk assessment of quantitative traits in minority populations",
       "journal": "Am J Hum Genet",
       "doi": "10.1016/j.ajhg.2017.06.015",
@@ -213,7 +213,7 @@
       "language": "",
       "paperVerified": true,
       "fulltext": "",
-      "softwareStatus": null,
+      "softwareStatus": 200,
       "paperTitle": "Leveraging Multi-ethnic Evidence for Risk Assessment of Quantitative Traits in Minority Populations",
       "paperJournal": "The American Journal of Human Genetics",
       "paperAuthors": [
@@ -233,10 +233,10 @@
       "pmid": "28757202",
       "tuningOriginal": "None",
       "implementation": {
-        "text": "The original paper uses information from well-powered association studies to guide prediction in minority populations. Its target individual-level estimation distinguishes this approach from a fully summary-statistics-only predictor. The review’s Stanford software link could not be confirmed in this check; the original publication remains the primary reference.",
+        "text": "The original paper uses information from well-powered association studies to guide prediction in minority populations. Its target individual-level estimation distinguishes this approach from a fully summary-statistics-only predictor. The original paper links to the Tang Lab XP-BLUP scripts on GitHub.",
         "sources": [
           "https://doi.org/10.1016/j.ajhg.2017.06.015",
-          "https://med.stanford.edu/tanglab/software/XPBLUP.html"
+          "https://github.com/tanglab/XP-BLUP"
         ]
       },
       "tuningClass": "none",
@@ -252,7 +252,7 @@
       ],
       "languages": [],
       "languageSource": "Author documentation and repository primary language; not a complete dependency inventory",
-      "softwareAvailability": "unconfirmed",
+      "softwareAvailability": "available",
       "eligibility": {
         "targetTraining": true,
         "targetTuning": false,
@@ -6718,8 +6718,8 @@
       "ancestry": "Discrete source and target populations",
       "unit": "Score-level integration with family history",
       "compute": "Estimated runtime: ~1–10 min† per trait under the reference scenario. Published benchmark: ~1–10 min per model for logistic fitting with the PRS and family history supplied (Hujoel et al., 2022).¹",
-      "software": "https://hsph.harvard.edu/research/price-lab/software/",
-      "softwareNote": "https://hsph.harvard.edu/research/price-lab/software/",
+      "software": "https://zenodo.org/records/6598868",
+      "softwareNote": "https://zenodo.org/records/6598868",
       "study": "Incorporating family history of disease improves polygenic risk scores in diverse populations",
       "journal": "Cell Genom",
       "doi": "10.1016/j.xgen.2022.100152",
@@ -6755,7 +6755,7 @@
         "text": "The original paper fits population-specific family-history model parameters using a target training sample. Its no-separate-tuning label does not remove that target-training requirement. The logistic and liability formulations use different model parameters, and disease prevalence is central to the liability model.",
         "sources": [
           "https://doi.org/10.1016/j.xgen.2022.100152",
-          "https://hsph.harvard.edu/research/price-lab/software/"
+          "https://zenodo.org/records/6598868"
         ]
       },
       "tuningClass": "none",
@@ -6811,8 +6811,8 @@
       "ancestry": "Discrete source and target populations",
       "unit": "Score-level integration with family history",
       "compute": "Estimated runtime: ~1–15 min† per trait under the reference scenario. Published benchmark: ~1–15 min per model for liability modeling and cross-validation with the PRS and family history supplied (Hujoel et al., 2022).¹",
-      "software": "https://hsph.harvard.edu/research/price-lab/software/",
-      "softwareNote": "https://hsph.harvard.edu/research/price-lab/software/",
+      "software": "https://zenodo.org/records/6598868",
+      "softwareNote": "https://zenodo.org/records/6598868",
       "study": "Incorporating family history of disease improves polygenic risk scores in diverse populations",
       "journal": "Cell Genom",
       "doi": "10.1016/j.xgen.2022.100152",
@@ -6848,7 +6848,7 @@
         "text": "The original paper fits population-specific family-history model parameters using a target training sample. Its no-separate-tuning label does not remove that target-training requirement. The logistic and liability formulations use different model parameters, and disease prevalence is central to the liability model.",
         "sources": [
           "https://doi.org/10.1016/j.xgen.2022.100152",
-          "https://hsph.harvard.edu/research/price-lab/software/"
+          "https://zenodo.org/records/6598868"
         ]
       },
       "tuningClass": "none",

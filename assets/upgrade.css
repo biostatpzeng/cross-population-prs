@@ -359,3 +359,22 @@ details[open] > summary .study-disclosure::before { transform: rotate(45deg); }
 details[open] > summary .hide-results { display: inline; }
 .publication-list .evidence-item > summary { display: block; }
 .publication-list .evidence-item > summary:hover .study-disclosure { text-decoration: underline; }
+
+.method-resource { min-width: 0; overflow-wrap: anywhere; font-size: var(--interface-size); }
+.method-resource a { text-decoration: underline; text-underline-offset: 2px; }
+.resource-label { display: none; }
+@media (min-width: 761px) {
+ .directory .method-list-head, .directory .method-row {
+   grid-template-columns: minmax(0,2.1fr) minmax(0,1.15fr) minmax(0,1.4fr) minmax(0,1fr) 72px;
+   gap: 14px;
+ }
+}
+@media (max-width: 760px) {
+ .directory .method-list-head { display: none; }
+ .directory .method-row { grid-template-columns: minmax(0,1fr) auto; gap: 8px 12px; }
+ .directory .method-main { grid-column: 1/-1; }
+ .directory .method-family { grid-column: 1; grid-row: 2; }
+ .directory .method-row > .compare-checkbox { grid-column: 2; grid-row: 2; }
+ .directory .method-resource { grid-column: 1/-1; }
+ .resource-label { display: block; color: var(--muted); font-weight: 700; }
+}

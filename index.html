@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="An introduction to cross-population polygenic risk scores, their development, and seven methodological families."><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff"><title>Cross-population polygenic risk scores · ZengLab</title><link rel="icon" href="assets/zenglab-favicon.png" type="image/png"><link rel="stylesheet" href="assets/site.css?v=evidence11"><link rel="canonical" href="https://biostatpzeng.github.io/cross-population-prs/index.html"><script src="assets/catalog.js?v=nlm17" defer></script><script src="assets/decision.js?v=nlm17" defer></script><script src="assets/app-v2.js?v=evidence11" defer></script><link rel="stylesheet" href="assets/upgrade.css?v=nlm17"><link rel="stylesheet" href="assets/lab-shell.css?v=1"><link rel="preload" as="image" href="assets/logo-zenglab-loader.png"><link rel="preload" as="image" href="assets/logo-zenglab-web.png"></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="An introduction to cross-population polygenic risk scores, their development, and seven methodological families."><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff"><title>Cross-population polygenic risk scores · ZengLab</title><link rel="icon" href="assets/zenglab-favicon.png" type="image/png"><link rel="stylesheet" href="assets/site.css?v=evidence11"><link rel="canonical" href="https://biostatpzeng.github.io/cross-population-prs/index.html"><script src="assets/catalog.js?v=nlm17" defer></script><script src="assets/decision.js?v=nlm17" defer></script><script src="assets/app-v2.js?v=evidence11" defer></script><link rel="stylesheet" href="assets/upgrade.css?v=homewidth18"><link rel="stylesheet" href="assets/lab-shell.css?v=1"><link rel="preload" as="image" href="assets/logo-zenglab-loader.png"><link rel="preload" as="image" href="assets/logo-zenglab-web.png"></head>
 
 
 
@@ -39,12 +39,16 @@
 
 <main id="main" data-page="index.html" class="journal-home">
   <section class="home-overview" aria-labelledby="home-title">
+    <div class="overview-intro">
     <h1 id="home-title">Cross-population polygenic risk scores</h1>
     <p>A polygenic risk score (PRS) combines the effects of many genetic variants into a single score for a trait or disease. Each variant contributes according to the number of effect alleles a person carries and the weight assigned to that allele.</p>
     <p>Cross-population PRS research asks how well a score developed in one population predicts the same outcome in another, and how evidence from several populations can improve prediction. A marker can track a causal variant closely in one population and only weakly in another because linkage disequilibrium patterns differ. Allele frequencies, the precision of GWAS estimates and differences in genetic effects can also influence how well a score transfers.</p>
-    <h2>How the field has developed</h2>
+    </div>
+    <div class="overview-development">
+      <h2>How the field has developed</h2>
     <p>Early work adjusted scores for ancestry or combined scores trained separately in different populations. Joint models such as PRS-CSx now estimate variant effects across populations together, borrowing information where effects are shared while allowing estimates to differ. Transfer-learning methods approach the same problem by adapting a model trained in one population to another.</p>
     <p>Recent work also models ancestry within populations and along the genome. SPLENDID represents ancestry as a continuum, while methods such as HAUDI use local ancestry to distinguish chromosomal segments with different ancestral origins. Other approaches incorporate functional annotations, family history or rare variants. Their relative performance varies across traits and study populations.</p>
+    </div>
   </section>
   <figure class="manuscript-graphic" id="figure-1">
   <figcaption><h2>Publication trends and method families</h2><p>The search identified <strong>440 distinct publications</strong> from May 2015 through 23 November 2026. The method directory covers <strong>68 methods and variants</strong> across <a href="families.html">seven methodological families</a>. The final bar covers only the part of 2026 included in the search.</p></figcaption>

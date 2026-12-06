@@ -345,7 +345,7 @@ main .publication-section { padding-top: 0; }
 }
 
 .input-help { font-size: 17px; line-height: 1.45; color: var(--muted); margin: 4px 0 12px 24px; }
-.home-overview { padding: 36px 0 4px; max-width: 78ch; }
+.home-overview { padding: 36px 0 4px; }
 main.journal-home .home-overview h1 { font-size: 36px; line-height: 1.2; margin-bottom: 16px; }
 .home-overview h2 { margin-top: 26px; }
 .home-overview p { margin: 0 0 14px; }
@@ -415,4 +415,15 @@ main .mechanism-matrix :is(th,td) { padding: 7px 10px; }
   .directory .method-titleline { display: inline; }
   .directory .method-titleline .year { margin-inline: 5px; white-space: nowrap; }
   .directory .method-main > p { display: inline; }
+}
+
+.journal-home .manuscript-graphic figcaption p { max-width: none; }
+@media (min-width: 1200px) {
+  .home-overview {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    column-gap: clamp(28px, 3vw, 60px);
+    align-items: start;
+  }
+  .home-overview h2 { margin-top: 0; }
 }

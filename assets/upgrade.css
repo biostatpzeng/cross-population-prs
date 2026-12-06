@@ -352,13 +352,31 @@ main.journal-home .home-overview h1 { font-size: 36px; line-height: 1.2; margin-
 .full-graphic { display: block; cursor: zoom-in; }
 .full-graphic img { display: block; max-width: 100%; width: 100%; height: auto; }
 .full-graphic span { display: inline-block; margin-top: 8px; font: 700 16px/1.4 Arial, sans-serif; }
-.study-disclosure { display: block; width: fit-content; margin-top: 4px; color: var(--teal-dark); font: 700 16px/1.5 Arial, sans-serif; }
-.study-disclosure::before { content: ""; display: inline-block; width: 7px; height: 7px; margin: 0 8px 2px 1px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(-45deg); }
-details[open] > summary .study-disclosure::before { transform: rotate(45deg); }
-.hide-results, details[open] > summary .show-results { display: none; }
-details[open] > summary .hide-results { display: inline; }
-.publication-list .evidence-item > summary { display: block; }
-.publication-list .evidence-item > summary:hover .study-disclosure { text-decoration: underline; }
+.publication-list .evidence-item > summary {
+  display: block;
+  position: relative;
+  padding-right: 32px;
+}
+.study-disclosure {
+  position: absolute;
+  bottom: .5em;
+  right: 8px;
+  width: 9px;
+  height: 9px;
+  border: solid var(--teal-dark);
+  border-width: 0 2px 2px 0;
+  transform: rotate(-45deg);
+  transition: transform 160ms ease;
+}
+details[open] > summary .study-disclosure { transform: rotate(45deg); }
+@media (prefers-reduced-motion: reduce) {
+  .study-disclosure { transition: none; }
+}
+.review-credit .review-reference { color: var(--body); }
+.review-reference sup { font-size: .72em; line-height: 0; }
+.review-reference em { color: var(--ink); font-weight: 600; }
+.review-credit .author-key { font-size: 17px; }
+
 
 .method-resource { min-width: 0; overflow-wrap: anywhere; font-size: var(--interface-size); }
 .method-resource a { text-decoration: underline; text-underline-offset: 2px; }

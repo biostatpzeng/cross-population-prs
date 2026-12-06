@@ -13,7 +13,7 @@ def encoded(data): return base64.b64encode(data).decode('ascii')
 def js(value): return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', '\u003c').replace('\u2028', '\u2028').replace('\u2029', '\u2029')
 def serial(el): return etree.tostring(el, method='html', encoding='unicode', with_tail=False)
 mime = {'.webp':'image/webp', '.png':'image/png', '.svg':'image/svg+xml', '.json':'application/json', '.tsv':'text/tab-separated-values;charset=utf-8', '.bib':'application/x-bibtex', '.txt':'text/plain;charset=utf-8'}
-css = (SITE/'assets/site.css').read_text(encoding='utf8') + '\n' + (SITE/'assets/upgrade.css').read_text(encoding='utf8')
+css = '\n'.join((SITE/'assets'/name).read_text(encoding='utf8') for name in ('site.css', 'upgrade.css', 'lab-shell.css'))
 pages, assets, shared, aliases = {}, {}, {}, {}
 catalog = json.loads((SITE/'data/catalog.json').read_text(encoding='utf8'))
 def register(path):
@@ -52,7 +52,7 @@ for file in sorted(SITE.rglob('*.html')):
                     el.set('download','figure-'+re.search(r'figure-(\d)',p.name).group(1)+'.webp')
                     original=html.fragment_fromstring('<a class="small" target="_blank" rel="noopener">Original-resolution PNG (requires internet) ↗</a>')
                     original.set('href','https://biostatpzeng.github.io/cross-population-prs/'+p.relative_to(SITE).as_posix());el.addnext(original)
-    for el in body.xpath('./header | ./footer | ./div[@id="compare-tray"] | .//details[contains(@class,"note-details")]'):
+    for el in body.xpath('./div[@class="launch-screen"] | ./header | ./footer | ./div[@id="compare-tray"] | .//details[contains(@class,"note-details")]'):
         text=serial(el);ident=hashlib.sha256(text.encode()).hexdigest()[:16];shared[ident]=text
         stub=html.fragment_fromstring('<template data-shared="'+ident+'"></template>');stub.tail=el.tail;el.getparent().replace(el,stub)
     pages[key]={'title':doc.findtext('.//title'),'base':body.get('data-base',''),'body':''.join(serial(c)+(c.tail or '') for c in body)}
@@ -95,6 +95,6 @@ render(location.hash.startsWith('#/')?location.hash.slice(2):'index.html');
 '''
 for key,value in [('__PAGES__',js(pages)),('__SHARED__',js(shared)),('__ASSETS__',js(assets)),('__ALIASES__',js(aliases)),('__CATALOG__',js(catalog)),('__DECISION__',decision),('__APP__',app)]: router=router.replace(key,value)
 favicon='data:image/png;base64,'+encoded((SITE/'assets/zenglab-favicon.png').read_bytes())
-result='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cross-population PRS — Offline</title><link rel="icon" href="'+favicon+'"><style>'+css+'</style></head><body><noscript>Enable JavaScript to use the offline website.</noscript><script>'+router+'</script></body></html>'
+result='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cross-population PRS — Offline</title><link rel="icon" href="'+favicon+'"><style>'+css+'</style></head><body id="top"><noscript>Enable JavaScript to use the offline website.</noscript><script>'+router+'</script></body></html>'
 target=args.output.resolve();temp=target.with_name(target.stem+'.tmp.html');temp.write_text(result,encoding='utf8');temp.replace(target)
 print(json.dumps({'file':str(target),'size_mb':round(target.stat().st_size/1024**2,2),'pages':len(pages),'shared_fragments':len(shared),'assets':len(assets),'image_mimes':[a['type'] for a in assets.values() if a['type'].startswith('image/')]}))

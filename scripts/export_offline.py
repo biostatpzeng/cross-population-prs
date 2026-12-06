@@ -1,9 +1,8 @@
 """Build the complete offline edition; raw manuscript sources are not required."""
 from pathlib import Path
 from lxml import html, etree
-from PIL import Image
 from urllib.parse import urlsplit, unquote
-import argparse, base64, hashlib, io, json, re
+import argparse, base64, hashlib, json
 
 SITE = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
@@ -19,15 +18,7 @@ catalog = json.loads((SITE/'data/catalog.json').read_text(encoding='utf8'))
 def register(path):
     rel = path.relative_to(SITE).as_posix()
     if rel in aliases: return aliases[rel]
-    match = re.fullmatch(r'figure-([12])(?:-thumb)?\.(?:png|webp)', path.name)
-    if match:
-        key='figure-'+match.group(1)+'.webp'
-        if key not in assets:
-            im=Image.open(SITE/'assets'/('figure-'+match.group(1)+'.png')).convert('RGB')
-            im.thumbnail((1800,1800),Image.Resampling.LANCZOS)
-            buf=io.BytesIO();im.save(buf,format='WEBP',quality=92,method=6)
-            assets[key]={'type':'image/webp','data':encoded(buf.getvalue()),'name':key}
-    elif rel=='data/catalog.json':
+    if rel=='data/catalog.json':
         key=rel;assets[key]={'type':'application/json','kind':'catalog','name':'catalog.json'}
     else:
         key=rel;assets[key]={'type':mime.get(path.suffix,'application/octet-stream'),'data':encoded(path.read_bytes()),'name':path.name}
@@ -47,11 +38,6 @@ for file in sorted(SITE.rglob('*.html')):
             p=(file.parent/unquote(parsed.path)).resolve()
             if p.is_file() and p.suffix!='.html':
                 register(p)
-                if p.name.startswith('figure-') and p.suffix=='.png':
-                    el.text='Download offline figure (WebP, up to 1800 px) ↓'
-                    el.set('download','figure-'+re.search(r'figure-(\d)',p.name).group(1)+'.webp')
-                    original=html.fragment_fromstring('<a class="small" target="_blank" rel="noopener">Original-resolution PNG (requires internet) ↗</a>')
-                    original.set('href','https://biostatpzeng.github.io/cross-population-prs/'+p.relative_to(SITE).as_posix());el.addnext(original)
     for el in body.xpath('./div[@class="launch-screen"] | ./header | ./footer | ./div[@id="compare-tray"] | .//details[contains(@class,"note-details")]'):
         text=serial(el);ident=hashlib.sha256(text.encode()).hexdigest()[:16];shared[ident]=text
         stub=html.fragment_fromstring('<template data-shared="'+ident+'"></template>');stub.tail=el.tail;el.getparent().replace(el,stub)

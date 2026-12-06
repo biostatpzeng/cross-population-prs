@@ -50,14 +50,14 @@ h1, h2, h3, h4 { font-family: inherit; font-weight: 700; letter-spacing: -.025em
 .method-row p, .spec-row dd, .finding p, .library-entry p, .wizard-candidate p {
   line-height: 1.55;
 }
-.directory .method-row { padding-block: 9px; line-height: 1.4; }
+.directory .method-row { padding-block: 6px; line-height: 1.4; }
 .directory .method-titleline { margin-bottom: 2px; gap: 3px 8px; line-height: 1.25; }
 .directory .method-main > p { line-height: 1.42; }
 .directory .method-family, .directory .compare-checkbox { padding-top: 1px; }
-main[data-page^="methods/"] .spec-row { padding-block: 7px; line-height: 1.45; }
-main[data-page^="methods/"] .spec-row dd { line-height: 1.45; }
+main[data-page^="methods/"] .spec-row, .evidence-directory .spec-row { padding-block: 5px; line-height: 1.45; }
+main[data-page^="methods/"] .spec-row dd, .evidence-directory .spec-row dd { line-height: 1.45; }
 @media (max-width: 560px) {
-  main[data-page^="methods/"] .spec-row { row-gap: 2px; }
+  main[data-page^="methods/"] .spec-row, .evidence-directory .spec-row { row-gap: 1px; }
 }
 .spec-row dt, .spec-row dd, .method-tuning, .method-family, summary { overflow-wrap: anywhere; }
 .wizard-candidate { min-width: 0; }
@@ -108,7 +108,7 @@ main[data-page^="methods/"] .spec-row dd { line-height: 1.45; }
 .original-controls { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:18px; }
 .original-controls label { display:grid; gap:6px; font-size:var(--interface-size); font-weight:700; }
 .original-controls select,.original-controls input { width:100%; min-width:0; color:var(--ink); border:1px solid var(--line); background:white; padding:10px; font:inherit; font-weight:400; }
-.original-paper article + article { margin-top:22px; border-top:1px solid var(--line); padding-top:18px; }
+.original-paper article + article { margin-top:14px; border-top:1px solid var(--line); padding-top:12px; }
 .case-tabs { display:flex; flex-wrap:wrap; gap:8px; }
 .case-tabs button { white-space:normal; text-align:left; }
 
@@ -315,7 +315,7 @@ main .case-tabs button { min-width: 0; padding: 11px 12px; }
 .publication-list .evidence-item > summary::marker { color: var(--muted); font-size: .7em; }
 main .pub-year-block .pub-year { color: var(--rust); font: 700 16px/1.7 Arial, Helvetica, sans-serif; letter-spacing: .08em; }
 .publication-tabs .publication-tab:hover { text-decoration: none; }
-.publication-list .evidence-body { margin: 12px 0 20px; padding: 12px 0 0; }
+.publication-list .evidence-body { margin: 8px 0 12px; padding: 6px 0 0; }
 .publication-list .evidence-body a { white-space: normal; }
 .ancestry-overview { margin-block: 12px 6px; max-width: 640px; }
 .ancestry-overview summary { cursor: pointer; color: var(--teal-dark); }
@@ -391,7 +391,7 @@ details[open] > summary .study-disclosure { transform: rotate(45deg); }
 .resource-label { display: none; }
 @media (min-width: 761px) {
  .directory .method-list-head, .directory .method-row {
-   grid-template-columns: minmax(0,2.4fr) minmax(0,1.1fr) minmax(0,1.35fr) minmax(0,1fr) 72px;
+   grid-template-columns: minmax(0,3fr) minmax(0,1.1fr) minmax(0,1.35fr) minmax(0,.9fr) max-content;
    gap: 14px;
  }
 }
@@ -403,4 +403,16 @@ details[open] > summary .study-disclosure { transform: rotate(45deg); }
  .directory .method-row > .compare-checkbox { grid-column: 2; grid-row: 2; }
  .directory .method-resource { grid-column: 1/-1; display: grid; grid-template-columns: 3em minmax(0,1fr); gap: 8px; }
  .resource-label { display: block; color: var(--muted); font-weight: 700; }
+}
+
+.evidence-directory .spec-list { margin-block: 6px 10px; }
+.evidence-directory .finding { margin-top: 8px; padding: 10px 14px; }
+.evidence-directory .finding :last-child { margin-bottom: 0; }
+.evidence-directory .finding h3 { margin: 0 0 6px; }
+main .comparison-table :is(th,td), main .comparison-table tr > th:first-child { padding: 7px 10px; line-height: 1.45; }
+main .mechanism-matrix :is(th,td) { padding: 7px 10px; }
+@media (min-width: 761px) {
+  .directory .method-titleline { display: inline; }
+  .directory .method-titleline .year { margin-inline: 5px; white-space: nowrap; }
+  .directory .method-main > p { display: inline; }
 }

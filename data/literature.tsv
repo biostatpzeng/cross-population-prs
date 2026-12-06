@@ -1,4 +1,4 @@
-Year	Title	Journal	DOI	Category
+﻿Year	Title	Journal	DOI	Category
 2026	An efficient LASSO framework for admixture-aware polygenic scores.	HGG Adv	10.1016/j.xhgg.2026.100628	Original method papers
 2026	Biobank-Scale Polygenic Prediction in Admixed Populations Using Local Ancestry via the Group Lasso.	bioRxiv	10.64898/2026.03.14.711808	Original method papers
 2026	DiscoDivas: Leveraging genetic-ancestry continuum information to interpolate PRS for admixed populations.	Am J Hum Genet	10.1016/j.ajhg.2026.05.006	Original method papers
@@ -9,7 +9,7 @@ Year	Title	Journal	DOI	Category
 2026	PRANA: A Deep Learning Method for Adapting Polygenic Risk Scores to Diverse Ethnic Groups	medRxiv	10.64898/2026.07.12.26357860	Original method papers
 2026	Regularized ensemble polygenic risk prediction with GWAS summary statistics	Nat Genet	10.1038/s41588-026-02844-z	Original method papers
 2026	S4-multi: Enhancing polygenic score prediction in ancestrally diverse populations.	HGG Adv	10.1016/j.xhgg.2025.100551	Original method papers
-2026	Scalable penalized regression boosts accuracy and computational efficiency for single- and cross-ancestry polygenic prediction	Res Sq	10.21203/rs.3.rs-10235713/v1	Original method papers
+2026	Scalable penalized regression boosts accuracy and computational efficiency for single- and cross-ancestry polygenic prediction	Research Square	10.21203/rs.3.rs-10235713/v1	Original method papers
 2026	SPLENDID incorporates continuous genetic ancestry in biobank-scale data to improve polygenic risk prediction across diverse populations.	Nat Methods	10.1038/s41592-026-03235-2	Original method papers
 2025	JointPRS: A data-adaptive framework for multi-population genetic risk prediction incorporating genetic correlation.	Nat Commun	10.1038/s41467-025-59243-x	Original method papers
 2025	Leveraging local ancestry and cross-ancestry genetic architecture to improve genetic prediction of complex traits in admixed populations.	Am J Hum Genet	10.1016/j.ajhg.2025.06.010	Original method papers
@@ -21,7 +21,7 @@ Year	Title	Journal	DOI	Category
 2024	An ensemble penalized regression method for multi-ancestry polygenic risk prediction.	Nat Commun	10.1038/s41467-024-47357-7	Original method papers
 2024	BridgePRS leverages shared genetic effects across ancestries to increase polygenic risk score portability.	Nat Genet	10.1038/s41588-023-01583-9	Original method papers
 2024	Enhancing portability of trans-ancestral polygenic risk scores through tissue-specific functional genomic data integration.	PLoS Genet	10.1371/journal.pgen.1011356	Original method papers
-2024	Haplotype function score improves biological interpretation and cross-ancestry polygenic prediction of human complex traits	eLife	10.7554/eLife.92574	Original method papers
+2024	Haplotype function score improves biological interpretation and cross-ancestry polygenic prediction of human complex traits	Elife	10.7554/eLife.92574	Original method papers
 2024	Improving polygenic risk prediction in admixed populations by explicitly modeling ancestral-differential effects via GAUDI.	Nat Commun	10.1038/s41467-024-45135-z	Original method papers
 2024	Integrative polygenic risk score improves the prediction accuracy of complex traits and diseases.	Cell Genom	10.1016/j.xgen.2024.100523	Original method papers
 2024	Leveraging functional genomic annotations and genome coverage to improve polygenic prediction of complex traits within and between ancestries.	Nat Genet	10.1038/s41588-024-01704-y	Original method papers

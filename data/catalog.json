@@ -35,7 +35,7 @@
       "fulltext": "",
       "softwareStatus": null,
       "paperTitle": "Explicit Modeling of Ancestry Improves Polygenic Risk Scores and BLUP Prediction",
-      "paperJournal": "Genetic Epidemiology",
+      "paperJournal": "Genet Epidemiol",
       "paperAuthors": [
         "Chia‐Yen Chen",
         "Jiali Han",
@@ -125,7 +125,7 @@
       "fulltext": "",
       "softwareStatus": null,
       "paperTitle": "Explicit Modeling of Ancestry Improves Polygenic Risk Scores and BLUP Prediction",
-      "paperJournal": "Genetic Epidemiology",
+      "paperJournal": "Genet Epidemiol",
       "paperAuthors": [
         "Chia‐Yen Chen",
         "Jiali Han",
@@ -215,7 +215,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Leveraging Multi-ethnic Evidence for Risk Assessment of Quantitative Traits in Minority Populations",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Marc A. Coram",
         "Huaying Fang",
@@ -384,7 +384,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "A unified framework for cross-population trait prediction by leveraging the genetic correlation of polygenic traits",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Mingxuan Cai",
         "Jiashun Xiao",
@@ -477,7 +477,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "A unified framework for cross-population trait prediction by leveraging the genetic correlation of polygenic traits",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Mingxuan Cai",
         "Jiashun Xiao",
@@ -570,7 +570,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "A unified framework for cross-population trait prediction by leveraging the genetic correlation of polygenic traits",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Mingxuan Cai",
         "Jiashun Xiao",
@@ -666,7 +666,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "A unified framework for cross-population trait prediction by leveraging the genetic correlation of polygenic traits",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Mingxuan Cai",
         "Jiashun Xiao",
@@ -852,7 +852,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Improving polygenic prediction in ancestrally diverse populations",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Yunfeng Ruan",
         "Yen-Feng Lin",
@@ -1027,7 +1027,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Improving polygenic prediction in ancestrally diverse populations",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Yunfeng Ruan",
         "Yen-Feng Lin",
@@ -1190,7 +1190,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Quantifying portable genetic effects and improving cross-ancestry genetic prediction with GWAS summary statistics",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Jiacheng Miao",
         "Hanmin Guo",
@@ -1287,7 +1287,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "SDPRX: A statistical method for cross-population prediction of complex traits",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Geyu Zhou",
         "Tianqi Chen",
@@ -1543,7 +1543,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "MUSSEL: Enhanced Bayesian polygenic risk prediction leveraging information across multiple ancestry groups",
-      "paperJournal": "Cell Genomics",
+      "paperJournal": "Cell Genom",
       "paperAuthors": [
         "Jin Jin",
         "Jianan Zhan",
@@ -1702,7 +1702,7 @@
       "fulltext": "PMC11271575",
       "softwareStatus": 200,
       "paperTitle": "An ensemble penalized regression method for multi-ancestry polygenic risk prediction",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Jingning Zhang",
         "Jianan Zhan",
@@ -1804,7 +1804,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "JointPRS: A data-adaptive framework for multi-population genetic risk prediction incorporating genetic correlation",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Leqi Xu",
         "Geyu Zhou",
@@ -1903,7 +1903,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "JointPRS: A data-adaptive framework for multi-population genetic risk prediction incorporating genetic correlation",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Leqi Xu",
         "Geyu Zhou",
@@ -2000,7 +2000,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "JointPRS: A data-adaptive framework for multi-population genetic risk prediction incorporating genetic correlation",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Leqi Xu",
         "Geyu Zhou",
@@ -2098,7 +2098,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "S4-multi: Enhancing polygenic score prediction in ancestrally diverse populations",
-      "paperJournal": "Human Genetics and Genomics Advances",
+      "paperJournal": "HGG Adv",
       "paperAuthors": [
         "John Baierl",
         "Jonathan P. Tyrer",
@@ -2193,7 +2193,7 @@
       "fulltext": "PMC9438789",
       "softwareStatus": 200,
       "paperTitle": "Multiethnic polygenic risk prediction in diverse populations through transfer learning",
-      "paperJournal": "Frontiers in Genetics",
+      "paperJournal": "Front Genet",
       "paperAuthors": [
         "Peixin Tian",
         "Tsai Hor Chan",
@@ -2289,7 +2289,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "The construction of cross-population polygenic risk scores using transfer learning",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Zhangchen Zhao",
         "Lars G. Fritsche",
@@ -2382,7 +2382,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "The construction of cross-population polygenic risk scores using transfer learning",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Zhangchen Zhao",
         "Lars G. Fritsche",
@@ -2474,7 +2474,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "MultiPopPred: A Trans-Ethnic Disease Risk Prediction Method, and its Application to the South Asian Population",
-      "paperJournal": "",
+      "paperJournal": "bioRxiv",
       "paperAuthors": [
         "Ritwiz Kamal",
         "Manikandan Narayanan"
@@ -2563,7 +2563,7 @@
       "fulltext": "PMC11794457",
       "softwareStatus": 200,
       "paperTitle": "Polygenic prediction for underrepresented populations through transfer learning by utilizing genetic similarity shared with European populations",
-      "paperJournal": "Briefings in Bioinformatics",
+      "paperJournal": "Brief Bioinform",
       "paperAuthors": [
         "Yiyang Zhu",
         "Wenying Chen",
@@ -2747,7 +2747,7 @@
       "fulltext": "PMC12932743",
       "softwareStatus": 200,
       "paperTitle": "Improving polygenic score prediction for underrepresented groups through transfer learning",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Hao Wu",
         "Paulino Pérez-Rodríguez",
@@ -2843,7 +2843,7 @@
       "fulltext": "PMC12932743",
       "softwareStatus": 200,
       "paperTitle": "Improving polygenic score prediction for underrepresented groups through transfer learning",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Hao Wu",
         "Paulino Pérez-Rodríguez",
@@ -2925,7 +2925,7 @@
       "software": "https://github.com/hongji-wu/pSSL",
       "softwareNote": "https://github.com/hongji-wu/pSSL",
       "study": "Scalable penalized regression boosts accuracy and computational efficiency for single- and cross-ancestry polygenic prediction",
-      "journal": "Res Sq",
+      "journal": "Research Square",
       "doi": "10.21203/rs.3.rs-10235713/v1",
       "cohort": "Dongfeng–Tongji cohort (EAS); UK Biobank (non-EUR)",
       "phenotypes": "32 quantitative traits in Dongfeng–Tongji",
@@ -2939,7 +2939,7 @@
       "fulltext": "",
       "softwareStatus": 404,
       "paperTitle": "Scalable penalized regression boosts accuracy and computational efficiency for single- and cross-ancestry polygenic prediction",
-      "paperJournal": "",
+      "paperJournal": "Research Square",
       "paperAuthors": [
         "Chaolong Wang",
         "Hongji Wu",
@@ -3036,7 +3036,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "PRANA: A Deep Learning Method for Adapting Polygenic Risk Scores to Diverse Ethnic Groups",
-      "paperJournal": "",
+      "paperJournal": "medRxiv",
       "paperAuthors": [
         "Hagai Levi",
         "Qin Wang",
@@ -3226,7 +3226,7 @@
       "fulltext": "PMC12932743",
       "softwareStatus": 200,
       "paperTitle": "Improving polygenic score prediction for underrepresented groups through transfer learning",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Hao Wu",
         "Paulino Pérez-Rodríguez",
@@ -3322,7 +3322,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Improving the trans-ancestry portability of polygenic risk scores by prioritizing variants in predicted cell-type-specific regulatory elements",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Tiffany Amariuta",
         "Kazuyoshi Ishigaki",
@@ -3425,7 +3425,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Omer Weissbrod",
         "Masahiro Kanai",
@@ -3554,7 +3554,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Omer Weissbrod",
         "Masahiro Kanai",
@@ -3684,7 +3684,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Omer Weissbrod",
         "Masahiro Kanai",
@@ -3810,7 +3810,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Omer Weissbrod",
         "Masahiro Kanai",
@@ -3936,7 +3936,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Omer Weissbrod",
         "Masahiro Kanai",
@@ -4062,7 +4062,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Leveraging fine-mapping and multipopulation training data to improve cross-population polygenic risk scores",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Omer Weissbrod",
         "Masahiro Kanai",
@@ -4188,7 +4188,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Polygenic transcriptome risk scores (PTRS) can improve portability of polygenic risk scores across ancestries",
-      "paperJournal": "Genome Biology",
+      "paperJournal": "Genome Biol",
       "paperAuthors": [
         "Yanyu Liang",
         "Milton Pividori",
@@ -4285,7 +4285,7 @@
       "fulltext": "PMC11333000",
       "softwareStatus": 200,
       "paperTitle": "Enhancing portability of trans-ancestral polygenic risk scores through tissue-specific functional genomic data integration",
-      "paperJournal": "PLOS Genetics",
+      "paperJournal": "PLoS Genet",
       "paperAuthors": [
         "Bradley Crone",
         "Alan P. Boyle"
@@ -4377,7 +4377,7 @@
       "fulltext": "PMC11031082",
       "softwareStatus": 200,
       "paperTitle": "Haplotype function score improves biological interpretation and cross-ancestry polygenic prediction of human complex traits",
-      "paperJournal": "eLife",
+      "paperJournal": "Elife",
       "paperAuthors": [
         "Weichen Song",
         "Yongyong Shi",
@@ -4474,7 +4474,7 @@
       "fulltext": "PMC11096109",
       "softwareStatus": 200,
       "paperTitle": "Leveraging functional genomic annotations and genome coverage to improve polygenic prediction of complex traits within and between ancestries",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Zhili Zheng",
         "Shouye Liu",
@@ -4604,7 +4604,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "PRISM: ancestry-aware integration of tissue-specific genomic annotations enhances the transferability of polygenic scores",
-      "paperJournal": "",
+      "paperJournal": "bioRxiv",
       "paperAuthors": [
         "Xiaohe Tian",
         "Tabassum Fabiha",
@@ -4700,7 +4700,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Regularized ensemble polygenic risk prediction with GWAS summary statistics",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Zijie Zhao",
         "Stephen Dorn",
@@ -4797,7 +4797,7 @@
       "fulltext": "PMC11019356",
       "softwareStatus": 200,
       "paperTitle": "Integrative polygenic risk score improves the prediction accuracy of complex traits and diseases",
-      "paperJournal": "Cell Genomics",
+      "paperJournal": "Cell Genom",
       "paperAuthors": [
         "Buu Truong",
         "Leland E. Hull",
@@ -4901,7 +4901,7 @@
       "fulltext": "PMC11019356",
       "softwareStatus": 200,
       "paperTitle": "Integrative polygenic risk score improves the prediction accuracy of complex traits and diseases",
-      "paperJournal": "Cell Genomics",
+      "paperJournal": "Cell Genom",
       "paperAuthors": [
         "Buu Truong",
         "Leland E. Hull",
@@ -5006,7 +5006,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Multi-trait and multi-ancestry genetic analysis of comorbid lung diseases and traits improves genetic discovery and polygenic risk prediction",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Yixuan He",
         "Wenhan Lu",
@@ -5114,7 +5114,7 @@
       "fulltext": "PMC11179256",
       "softwareStatus": 200,
       "paperTitle": "shaPRS: Leveraging shared genetic effects across traits or ancestries improves accuracy of polygenic scores",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Martin Kelemen",
         "Elena Vigorito",
@@ -5206,7 +5206,7 @@
       "fulltext": "",
       "softwareStatus": null,
       "paperTitle": "MAP-PRS: Multi-Ancestry Portfolio-Based Polygenic Risk Scores",
-      "paperJournal": "",
+      "paperJournal": "bioRxiv",
       "paperAuthors": [
         "Lokendra S. Thakur",
         "Nilanchali Singh",
@@ -5294,7 +5294,7 @@
       "fulltext": "PMC13364660",
       "softwareStatus": 200,
       "paperTitle": "MIXPRS enables multi-population and multi-method polygenic risk scores using summary statistics",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Leqi Xu",
         "Yikai Dong",
@@ -5391,7 +5391,7 @@
       "fulltext": "PMC13364660",
       "softwareStatus": 200,
       "paperTitle": "MIXPRS enables multi-population and multi-method polygenic risk scores using summary statistics",
-      "paperJournal": "Nature Genetics",
+      "paperJournal": "Nat Genet",
       "paperAuthors": [
         "Leqi Xu",
         "Yikai Dong",
@@ -5491,7 +5491,7 @@
       "fulltext": "PMC7118071",
       "softwareStatus": 200,
       "paperTitle": "Ancestry deconvolution and partial polygenic score can improve susceptibility predictions in recently admixed individuals",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Davide Marnetto",
         "Katri Pärna",
@@ -5587,7 +5587,7 @@
       "fulltext": "PMC7118071",
       "softwareStatus": 200,
       "paperTitle": "Ancestry deconvolution and partial polygenic score can improve susceptibility predictions in recently admixed individuals",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Davide Marnetto",
         "Katri Pärna",
@@ -5683,7 +5683,7 @@
       "fulltext": "PMC10645553",
       "softwareStatus": 200,
       "paperTitle": "Power of inclusion: Enhancing polygenic prediction with admixed individuals",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Yosuke Tanigawa",
         "Manolis Kellis"
@@ -5774,7 +5774,7 @@
       "fulltext": "PMC10645553",
       "softwareStatus": 200,
       "paperTitle": "Power of inclusion: Enhancing polygenic prediction with admixed individuals",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Yosuke Tanigawa",
         "Manolis Kellis"
@@ -5866,7 +5866,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Multi-ancestry polygenic risk scores using phylogenetic regularization",
-      "paperJournal": "",
+      "paperJournal": "bioRxiv",
       "paperAuthors": [
         "Elliot Layne",
         "Shadi Zabad",
@@ -5960,7 +5960,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "SPLENDID incorporates continuous genetic ancestry in biobank-scale data to improve polygenic risk prediction across diverse populations",
-      "paperJournal": "Nature Methods",
+      "paperJournal": "Nat Methods",
       "paperAuthors": [
         "Tony Chen",
         "Haoyu Zhang",
@@ -6052,7 +6052,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "A Stacking Framework for Polygenic Risk Prediction in Admixed Individuals",
-      "paperJournal": "",
+      "paperJournal": "medRxiv",
       "paperAuthors": [
         "Kevin Liao",
         "Sebastian Zöllner"
@@ -6142,7 +6142,7 @@
       "fulltext": "PMC10838303",
       "softwareStatus": 200,
       "paperTitle": "Improving polygenic risk prediction in admixed populations by explicitly modeling ancestral-differential effects via GAUDI",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Quan Sun",
         "Bryce T. Rowland",
@@ -6250,7 +6250,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Leveraging local ancestry and cross-ancestry genetic architecture to improve genetic prediction of complex traits in admixed populations",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Geyu Zhou",
         "Israel Yolou",
@@ -6343,7 +6343,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "An efficient LASSO framework for admixture-aware polygenic scores",
-      "paperJournal": "Human Genetics and Genomics Advances",
+      "paperJournal": "HGG Adv",
       "paperAuthors": [
         "Franklin Ockerman",
         "Brian D. Chen",
@@ -6454,7 +6454,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Biobank-Scale Polygenic Prediction in Admixed Populations Using Local Ancestry via the Group Lasso",
-      "paperJournal": "",
+      "paperJournal": "bioRxiv",
       "paperAuthors": [
         "David Bonet",
         "James Yang",
@@ -6545,7 +6545,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "Biobank-Scale Polygenic Prediction in Admixed Populations Using Local Ancestry via the Group Lasso",
-      "paperJournal": "",
+      "paperJournal": "bioRxiv",
       "paperAuthors": [
         "David Bonet",
         "James Yang",
@@ -6636,7 +6636,7 @@
       "fulltext": "",
       "softwareStatus": 200,
       "paperTitle": "DiscoDivas: Leveraging genetic-ancestry continuum information to interpolate PRS for admixed populations",
-      "paperJournal": "The American Journal of Human Genetics",
+      "paperJournal": "Am J Hum Genet",
       "paperAuthors": [
         "Yunfeng Ruan",
         "Rohan Bhukar",
@@ -6735,7 +6735,7 @@
       "fulltext": "PMC9351615",
       "softwareStatus": 200,
       "paperTitle": "Incorporating family history of disease improves polygenic risk scores in diverse populations",
-      "paperJournal": "Cell Genomics",
+      "paperJournal": "Cell Genom",
       "paperAuthors": [
         "Margaux L.A. Hujoel",
         "Po-Ru Loh",
@@ -6828,7 +6828,7 @@
       "fulltext": "PMC9351615",
       "softwareStatus": 200,
       "paperTitle": "Incorporating family history of disease improves polygenic risk scores in diverse populations",
-      "paperJournal": "Cell Genomics",
+      "paperJournal": "Cell Genom",
       "paperAuthors": [
         "Margaux L.A. Hujoel",
         "Po-Ru Loh",
@@ -6922,7 +6922,7 @@
       "fulltext": "PMC13323733",
       "softwareStatus": 200,
       "paperTitle": "Integrating common and rare variants improves polygenic risk prediction across diverse populations",
-      "paperJournal": "Nature Communications",
+      "paperJournal": "Nat Commun",
       "paperAuthors": [
         "Jacob Williams",
         "Tony Chen",
@@ -8429,7 +8429,7 @@
     {
       "year": 2026,
       "title": "Scalable penalized regression boosts accuracy and computational efficiency for single- and cross-ancestry polygenic prediction",
-      "journal": "Res Sq",
+      "journal": "Research Square",
       "doi": "10.21203/rs.3.rs-10235713/v1",
       "category": "Original method papers"
     },
@@ -8513,7 +8513,7 @@
     {
       "year": 2024,
       "title": "Haplotype function score improves biological interpretation and cross-ancestry polygenic prediction of human complex traits",
-      "journal": "eLife",
+      "journal": "Elife",
       "doi": "10.7554/eLife.92574",
       "category": "Original method papers"
     },

@@ -38,7 +38,7 @@ function assess(method,state){
  if(method.softwareAvailability==='not-listed')warnings.push('No public method-specific code URL was identified in the review.');
  if(method.softwareAvailability==='unconfirmed')warnings.push('Software-link availability has not been confirmed.');
  if(state.ld==='mismatch')warnings.push('Resolve LD-reference and variant harmonization mismatch before trusting estimates; method choice does not remove this issue.');
- if(state.sharing==='uncertain')warnings.push('Compare borrowing assumptions in Dim 3; predictive mixing weights are not necessarily genetic correlations.');
+ if(state.sharing==='uncertain')warnings.push('Compare borrowing assumptions when cross-population effect sharing is uncertain. Predictive mixing weights are not genetic correlations.');
  if(state.sample==='small'&&e.targetTuning)warnings.push('With a small tuning cohort, use a leakage-free tuning design and assess selection stability.');
  const max=state.budget==='minutes'?60:state.budget==='hours'?480:Infinity;
  if(method.runtimeMinutes&&method.runtimeMinutes[1]>max)warnings.push('The upper planning estimate exceeds the selected time budget; actual runtime depends on workload and hardware.');
@@ -62,7 +62,7 @@ const fields=[['familyName','Method family',null],['idea','Core idea',null],['so
 function value(m,key){if(key==='software')return (m.software||'Not listed')+' ['+m.softwareAvailability+']';if(key==='languages')return m.languages.join(', ')||'Not recorded';return String(m[key]??'')}
 function delimited(rows,sep){const cell=v=>'"'+String(v??'').replace(/^([=+@-])/,'\u0027$1').replace(/"/g,'""')+'"';return '\ufeff'+rows.map(r=>r.map(cell).join(sep)).join('\r\n')}
 function markdown(rows){const cell=v=>String(v??'').replace(/\|/g,'\\|').replace(/\r?\n/g,'<br>');return rows.map((r,i)=>'| '+r.map(cell).join(' | ')+' |'+(i===0?'\n| '+r.map(()=>'---').join(' | ')+' |':'')).join('\n')}
-function compareRows(ms){return [['Dimension',...ms.map(m=>m.name)],...fields.map(([k,t,dim])=>[(dim?'Dim '+dim+' · ':'')+t,...ms.map(m=>value(m,k))])];}
+function compareRows(ms){return [['Comparison item',...ms.map(m=>m.name)],...fields.map(([k,t])=>[t,...ms.map(m=>value(m,k))])];}
 function bib(ms){const seen=new Set();return ms.filter(m=>!seen.has(m.doi)&&seen.add(m.doi)).map(m=>{const clean=s=>String(s||'').replace(/[{}]/g,'').replace(/\s+/g,' ');return '@'+(m.preprint?'misc':'article')+'{'+m.id.replace(/-/g,'')+m.year+',\n  title = {'+clean(m.paperTitle||m.study)+'},\n'+(m.paperAuthors?.length?'  author = {'+m.paperAuthors.map(clean).join(' and ')+'},\n':'')+'  year = {'+m.year+'},\n  doi = {'+m.doi+'},\n  url = {https://doi.org/'+m.doi+'}'+(m.preprint?',\n  note = {Preprint; review snapshot}':',\n  journal = {'+clean(m.journal)+'}')+'\n}'}).join('\n\n')}
 root.PRSDecision={assess,select,fields,value,delimited,markdown,compareRows,bib};
 if(typeof module!=='undefined')module.exports=root.PRSDecision;

@@ -18,14 +18,14 @@
  $('#compare-clear').addEventListener('click',()=>{selected=[];updateSelection()});bindCompare();
 
  if($('#method-list')){
-  const controls=[['#method-search','q'],['#family-filter','family'],['#tuning-filter','tuning'],['#status-filter','status'],['#sort-methods','sort','family'],['#target-filter','target'],['#ancestry-filter','ancestry'],['#code-filter','code'],['#language-filter','language'],['#unit-filter','unit'],['#compute-filter','compute']];
+  const controls=[['#method-search','q'],['#family-filter','family'],['#status-filter','status'],['#sort-methods','sort','family'],['#target-filter','target'],['#ancestry-filter','ancestry'],['#code-filter','code'],['#language-filter','language'],['#unit-filter','unit'],['#compute-filter','compute']];
   controls.forEach(([id,key,fallback])=>setOptions(id,key,fallback||''));const rows=$$('[data-method]');let filtered=[];
   function filter(){const v=Object.fromEntries(controls.map(([id,key])=>[key,$(id).value])),q=v.q.trim().toLowerCase().replace(/[–—]/g,'-');filtered=[];
    for(const row of rows){const m=methods.get(row.dataset.method),e=m.eligibility;
     const hay=[m.name,m.idea,m.familyName,m.sourceData,m.targetData,m.additional,m.ancestry,m.variants,m.strategy,m.sharing,m.compute,m.unit,m.languages.join(' ')].join(' ').toLowerCase().replace(/[–—]/g,'-');
-    const target=!v.target||(v.target==='summary'&&e.summaryRoute&&!e.targetTuning)||(v.target==='tuning'&&e.targetTuning)||(v.target==='training'&&e.targetTraining)||(v.target==='flexible'&&e.flexibleTraining);
+    const target=!v.target||(v.target==='summary'&&e.summaryRoute&&!e.targetTuning)||(v.target==='training'&&e.targetTraining)||(v.target==='flexible'&&e.flexibleTraining);
     const time=!v.compute||(v.compute==='minutes'&&m.runtimeMinutes&&m.runtimeMinutes[1]<=60)||(v.compute==='hours'&&m.runtimeMinutes&&m.runtimeMinutes[1]<=480)||(v.compute==='hpc'&&m.runtimeMinutes&&m.runtimeMinutes[1]>480)||(v.compute==='unknown'&&!m.runtimeMinutes);
-    const show=(!q||q.split(/\s+/).every(w=>hay.includes(w)))&&(!v.family||m.family===v.family)&&(!v.tuning||m.tuningClass===v.tuning)&&(!v.status||(v.status==='preprint'?m.preprint:!m.preprint))&&target&&(!v.ancestry||e.ancestry===v.ancestry)&&(!v.code||m.softwareAvailability===v.code)&&(!v.language||m.languages.includes(v.language))&&(!v.unit||m.executionTags.includes(v.unit))&&time;
+    const show=(!q||q.split(/\s+/).every(w=>hay.includes(w)))&&(!v.family||m.family===v.family)&&(!v.status||(v.status==='preprint'?m.preprint:!m.preprint))&&target&&(!v.ancestry||e.ancestry===v.ancestry)&&(!v.code||m.softwareAvailability===v.code)&&(!v.language||m.languages.includes(v.language))&&(!v.unit||m.executionTags.includes(v.unit))&&time;
     row.hidden=!show;if(show)filtered.push(m);
    }
    const order=rows.slice();if(v.sort==='name')order.sort((a,b)=>methods.get(a.dataset.method).name.localeCompare(methods.get(b.dataset.method).name));if(['newest','oldest'].includes(v.sort))order.sort((a,b)=>(methods.get(a.dataset.method).year-methods.get(b.dataset.method).year)*(v.sort==='newest'?-1:1));order.forEach(r=>$('#method-list').appendChild(r));
@@ -56,61 +56,76 @@
   }render();
  }
 
- if($('#evidence-search')){
-  const controls=[['#evidence-search','q'],['#evidence-ancestry','ancestry'],['#evidence-metric','metric'],['#evidence-year','year'],['#evidence-method','method'],['#evidence-publication','publication'],['#evidence-setting','setting']];controls.forEach(([id,key])=>setOptions(id,key));let filtered=[];
-  function filter(){const q=$('#evidence-search').value.trim().toLowerCase(),a=$('#evidence-ancestry').value,metric=$('#evidence-metric').value,year=$('#evidence-year').value,method=$('#evidence-method').value;filtered=[];
-   $$('[data-evidence]').forEach(el=>{const b=data.benchmarks[+el.dataset.evidence];
-    const setting=$('#evidence-setting').value, publication=$('#evidence-publication').value;
-    const ancestry=setting==='cohort'?b.cohortAncestry:setting==='simulation'?b.simulationAncestry:b.ancestryTags;
-    const show=ancestry.length>0 && (!publication || publication===b.publicationType) && (!q||q.split(/\s+/).every(w=>[b.study,b.methods,b.comparators,b.cohort,b.phenotypes,b.metrics,b.findings].join(' ').toLowerCase().includes(w)))&&(!a||ancestry.includes(a))&&(!metric||b.metricTags.includes(metric))&&(!year||String(b.year)===year)&&(!method||b.methodIds.includes(method));el.hidden=!show;if(show)filtered.push(b)});
-   $('#evidence-count').textContent=filtered.length+' of 37 studies'+(method?' · Exact method: '+methods.get(method).name:'');$('#evidence-empty').hidden=filtered.length>0;$('#evidence-empty').textContent=metric==='utility'?'No decision-curve or net-benefit metrics are recorded in the reviewed metric records. This does not establish absence in the original literature.':'No studies match these conditions. Reset filters to inspect the complete snapshot.';
-   const p=new URLSearchParams();controls.forEach(([id,key])=>{if($(id).value)p.set(key,$(id).value)});updateURL(p);
-  }controls.forEach(([id])=>$(id).addEventListener(id==='#evidence-search'?'input':'change',filter));$('#evidence-reset').onclick=()=>{controls.forEach(([id])=>$(id).value='');filter()};filter();
-  function openLinkedStudy() {
-   const study = document.getElementById(location.hash.slice(1));
-   if (study?.matches('details[data-evidence]') && !study.hidden) study.open = true;
+ if ($('#evidence-search')) {
+  const controls = new Map(['q','setting','publication','ancestry','metric','year','method'].map(key =>
+   [key, document.getElementById('evidence-' + (key === 'q' ? 'search' : key))]));
+  for (const [key, control] of controls) {
+   control.value = params.get(key) || '';
+   if (control.selectedIndex === -1) control.selectedIndex = 0;
   }
-  openLinkedStudy();
-  window.addEventListener('hashchange', openLinkedStudy);
-  $('#evidence-export').onclick=()=>download('cross-population-prs-filtered-evidence.tsv',engine.delimited([['Year','Study','DOI','Cohort','Traits','Methods','Comparators','Metrics','Findings','Observed cohort ancestry','Simulation ancestry','Publication type','Reviewed methods named in findings'],...filtered.map(b=>[b.year,b.study,b.doi,b.cohort,b.phenotypes,b.methods,b.comparators,b.metrics,b.findings,b.cohortAncestry.join(', '),b.simulationAncestry.join(', '),b.publicationType,b.summaryMethodIds.map(id=>methods.get(id).name).join(', ')])],'\t'),'text/tab-separated-values;charset=utf-8');
- }
- if ($('#original-search')) {
-  const search = $('#original-search'), method = $('#original-method');
-  setOptions('#original-method','method');
-  search.value = params.get('q') || '';
-  function filterOriginal() {
-   const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-   let papers = 0, comparisons = 0;
-   for (const paper of $$('.original-paper')) {
-    const title = paper.querySelector('summary strong').textContent;
-    const citation = paper.querySelector('.evidence-body > a').textContent;
-    let matches = 0;
-    for (const row of paper.querySelectorAll('[data-original-method]')) {
-     const text = [title,citation,row.textContent].join(' ').toLowerCase();
-     row.hidden = (method.value && method.value !== row.dataset.originalMethod) || !words.every(w => text.includes(w));
-     if (!row.hidden) matches++;
+  const studies = $$('details[data-doi]').map(paper => {
+   const citation = paper.querySelector('summary').textContent + ' ' + paper.dataset.doi;
+   const comparisons = [...paper.querySelectorAll('[data-original-method]')];
+   return {paper, rows: (comparisons.length ? comparisons : [paper]).map(row => ({
+    row, text: (citation + ' ' + row.textContent).toLowerCase(),
+    tags: Object.fromEntries(['methods','metrics','cohort','simulation'].map(k => [k, row.dataset[k].split('|').filter(Boolean)]))
+   }))};
+  });
+  let matches = [];
+  function filterEvidence() {
+   const values = Object.fromEntries([...controls].map(([k, el]) => [k, el.value]));
+   const words = values.q.toLowerCase().trim().split(/\s+/).filter(Boolean);
+   matches = [];
+   let count = 0;
+   for (const {paper,rows} of studies) {
+    const eligible = (!values.year || values.year === paper.dataset.year) &&
+      (!values.publication || values.publication === paper.dataset.publication);
+    let any = false;
+    for (const {row,text,tags} of rows) {
+     const populations = values.setting ? tags[values.setting] : [...tags.cohort, ...tags.simulation];
+     const show = eligible && populations.length > 0 && (!values.ancestry || populations.includes(values.ancestry)) &&
+       (!values.metric || tags.metrics.includes(values.metric)) && (!values.method || tags.methods.includes(values.method)) &&
+       words.every(word => text.includes(word));
+     row.hidden = !show;
+     if (show) { any = true; matches.push({paper,row}); }
     }
-    paper.hidden = matches === 0;
-    if (method.value && matches) paper.open = true;
-    if (matches) papers++;
-    comparisons += matches;
+    paper.closest('li').hidden = paper.hidden = !any;
+    if (any) count++;
    }
-   $('#original-count').textContent = papers + (papers===1?' paper':' papers') + ' · ' + comparisons + (comparisons===1?' method comparison':' method comparisons');
-   $('#original-empty').hidden = comparisons > 0;
+   for (const group of $$('.pub-year-block')) group.hidden = !group.querySelector('li:not([hidden])');
    const query = new URLSearchParams();
-   if (method.value) query.set('method',method.value);
-   if (search.value) query.set('q',search.value);
+   for (const [key,value] of Object.entries(values)) if (value) query.set(key,value);
+   $('#evidence-count').textContent = query.size ? count + (count === 1 ? ' matching study' : ' matching studies') : '';
+   $('#evidence-empty').hidden = count > 0;
+   $('#evidence-export').disabled = count === 0;
+   for (const link of $$('.publication-tabs a')) {
+    link.href = link.getAttribute('href').split('?')[0] + (query.size ? '?' + query : '');
+   }
    updateURL(query);
   }
-  search.addEventListener('input',filterOriginal);
-  method.addEventListener('change',filterOriginal);
-  filterOriginal();
+  for (const [key,el] of controls) el.addEventListener(key === 'q' ? 'input' : 'change', filterEvidence);
+  $('#evidence-reset').onclick = () => { for (const el of controls.values()) el.value = ''; filterEvidence(); };
+  filterEvidence();
+  function openStudy() {
+   const target = document.getElementById(location.hash.slice(1));
+   const study = target?.closest('details[data-doi]');
+   if (study && !study.hidden) study.open = true;
+  }
+  openStudy();
+  window.addEventListener('hashchange',openStudy);
+  $('#evidence-export').onclick = () => {
+   const header = ['Year','Study','DOI','Cohort','Traits','Methods','Comparators','Metrics','Findings','Observed cohort ancestry','Simulation ancestry','Publication type','Reviewed methods named in findings'];
+   const table = matches.map(({paper,row}) => {
+    const original = row.dataset.originalMethod;
+    const record = original ? methods.get(original) : data.benchmarks[Number(paper.dataset.evidence)];
+    return [record.year,record.study,record.doi,record.cohort,record.phenotypes,original ? record.name : record.methods,
+     record.comparators,record.metrics,record.findings,row.dataset.cohort.split('|').join(', '),
+     row.dataset.simulation.split('|').join(', '),paper.dataset.publication,
+     original ? record.name : record.summaryMethodIds.map(id=>methods.get(id).name).join(', ')];
+   });
+   download('filtered-'+document.querySelector('main').dataset.page.replace('.html','.tsv'),engine.delimited([header,...table],'\t'),'text/tab-separated-values;charset=utf-8');
+  };
  }
- if($('#literature-search')){
-  const lib=new Map(data.library.map(r=>[r.doi,r])),controls=[['#literature-search','q'],['#literature-category','category'],['#literature-year','year']];controls.forEach(([id,key])=>setOptions(id,key));
-  function filter(){const q=$('#literature-search').value.trim().toLowerCase(),cat=$('#literature-category').value,year=$('#literature-year').value;let n=0;$$('[data-literature]').forEach(el=>{const r=lib.get(el.dataset.literature),show=(!q||q.split(/\s+/).every(w=>[r.title,r.journal,r.doi].join(' ').toLowerCase().includes(w)))&&(!cat||r.category===cat)&&(!year||String(r.year)===year);el.hidden=!show;if(show)n++});$('#literature-count').textContent=n+' papers';$('#literature-empty').hidden=n!==0;const p=new URLSearchParams();controls.forEach(([id,key])=>{if($(id).value)p.set(key,$(id).value)});updateURL(p)}controls.forEach(([id])=>$(id).addEventListener(id==='#literature-search'?'input':'change',filter));filter();
- }
-
  if($('#wizard-form')){
   const defaults={data:'summary',tuning:false,sourceIndividual:false,weights:false,gwas:'unknown',panel:'unknown',ancestry:'discrete',ancestries:'two',resources:[],sample:'unspecified',sharing:'unspecified',ld:'matched',budget:'any',language:'',order:'practical'};
   const ids={data:'wizard-data',tuning:'wizard-tuning',sourceIndividual:'wizard-source',weights:'wizard-weights',gwas:'wizard-gwas',panel:'wizard-panel',ancestry:'wizard-ancestry',ancestries:'wizard-ancestries',sample:'wizard-sample',sharing:'wizard-sharing',ld:'wizard-ld',budget:'wizard-budget',language:'wizard-language',order:'wizard-order'};let state={...defaults},result;

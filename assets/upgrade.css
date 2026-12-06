@@ -172,3 +172,166 @@ main .case-tabs button { min-width: 0; padding: 11px 12px; }
   .launch-screen, .site-header, .site-footer, .compare-tray { display: none !important; }
   body main { margin: 0; width: 100%; }
 }
+
+/* Category navigation and citations from the ZengLab publications page. */
+.publication-tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 16px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1px;
+}
+
+.publication-tab {
+  position: relative;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 8px 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.publication-tab + .publication-tab {
+  margin-left: 18px;
+}
+
+.publication-tab::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -2px;
+  left: 0;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 160ms ease;
+}
+
+.publication-tab:hover,
+.publication-tab.active {
+  color: var(--teal-dark);
+}
+
+.publication-tab:hover::after,
+.publication-tab.active::after {
+  transform: scaleX(1);
+}
+
+.publication-section {
+  padding: 18px 0 38px;
+  border-bottom: 1px solid var(--line);
+}
+
+.publication-panel[hidden] {
+  display: none;
+}
+
+.pub-year-block {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: 26px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.pub-year-block:first-child {
+  border-top: 0;
+}
+
+.pub-year {
+  margin: 0;
+  color: var(--rust);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.publication-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.publication-list li {
+  margin-bottom: 16px;
+  padding-left: 8px;
+  color: var(--body);
+  font-size: 19px;
+  line-height: 1.7;
+}
+
+.publication-list li:last-child {
+  margin-bottom: 0;
+}
+
+.publication-list em {
+  color: var(--ink);
+  font-style: italic;
+  font-weight: 600;
+}
+
+.publication-list strong {
+  color: #000;
+  font-weight: 700;
+}
+
+.publication-list a {
+  white-space: nowrap;
+}
+
+.publication-list sup {
+  font-size: 0.72em;
+}
+
+.pub-link {
+  border-bottom: 0;
+  font-weight: 600;
+}
+
+.pub-link:hover {
+  border-bottom-color: transparent;
+}
+
+.evidence-directory .evidence-item { border: 0; margin: 0; }
+.publication-list .evidence-item > summary {
+  display: list-item; list-style-position: inside; padding: 0;
+  color: var(--body); font: inherit; cursor: pointer;
+}
+.publication-list .evidence-item > summary::marker { color: var(--muted); font-size: .7em; }
+main .pub-year-block .pub-year { color: var(--rust); font: 700 16px/1.7 Arial, Helvetica, sans-serif; letter-spacing: .08em; }
+.publication-tabs .publication-tab:hover { text-decoration: none; }
+.publication-list .evidence-body { margin: 12px 0 20px; padding: 12px 0 0; }
+.publication-list .evidence-body a { white-space: normal; }
+.ancestry-overview { margin-block: 12px 6px; max-width: 640px; }
+.ancestry-overview summary { cursor: pointer; color: var(--teal-dark); }
+.ancestry-overview table { border-collapse: collapse; margin-top: 10px; width: 100%; font-size: var(--interface-size); }
+.ancestry-overview :is(th,td) { padding: 4px 8px; border-bottom: 1px solid var(--line); text-align: right; }
+.ancestry-overview th:first-child { text-align: left; }
+.evidence-directory .evidence-controls { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px 20px; }
+.evidence-directory .evidence-controls .search-field { grid-column: 1 / -1; }
+.evidence-directory .results-bar { margin-top: 12px; }
+main .publication-section { padding-top: 0; }
+@media (max-width: 900px) {
+ .pub-year-block { grid-template-columns: 1fr; gap: 10px; }
+}
+@media (max-width: 650px) {
+ .evidence-directory .evidence-controls { grid-template-columns: repeat(2,minmax(0,1fr)); }
+
+}
+@media (max-width: 560px) {
+ .ancestry-overview table { table-layout: fixed; }
+ .ancestry-overview th:first-child { width: 31%; }
+ .ancestry-overview :is(th,td) { padding-inline: 2px; overflow-wrap: anywhere; }
+}
+
+@media (max-width: 560px) {
+ .publication-list { padding-left: 19px; }
+ .publication-list li { padding-left: 5px; font-size: 19px; }
+}
